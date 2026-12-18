@@ -124,15 +124,20 @@ def serialize_gsub(font: TTFont) -> list[str]:
     lines = ["# --- Recovered GSUB Lookups ---"]
     valid_lookups = set()
 
-    # Emit non-contextual lookups (types 1..4) first so contextual lookups (types 5,6)
-    # referencing them via `lookup GSUB_L<n>` always see them already declared.
-    ordered_indices = sorted(
-        range(len(gsub.LookupList.Lookup)),
-        key=lambda i: (
-            1 if any(unwrap_subtable(s).LookupType in (5, 6) for s in gsub.LookupList.Lookup[i].SubTable) else 0,
-            i,
-        ),
-    )
+    # Identify lookups referenced directly by any GSUB feature vs. helper-only lookups
+    # invoked solely via contextual SubstLookupRecord. Emit helper-only lookups first so
+    # contextual lookups can reference them without forward-reference errors, while
+    # preserving the EXACT original LookupList execution order of every feature lookup!
+    feature_referenced = {
+        li
+        for fr in gsub.FeatureList.FeatureRecord
+        for li in fr.Feature.LookupListIndex
+    }
+    ordered_indices = [
+        i for i in range(len(gsub.LookupList.Lookup)) if i not in feature_referenced
+    ] + [
+        i for i in range(len(gsub.LookupList.Lookup)) if i in feature_referenced
+    ]
 
     for idx in ordered_indices:
         lookup = gsub.LookupList.Lookup[idx]

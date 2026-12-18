@@ -12,8 +12,9 @@ All official BC Sans 2.0 binaries are preserved unchanged under `reference/` wit
   - Print ZIP: `https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/policies-procedures-standards/web-content-development-guides/corporate-identity-assets/bcsansfont_print.zip`
   - Web ZIP: `https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/policies-procedures-standards/web-content-development-guides/corporate-identity-assets/bcsansfont_web.zip`
   - Guide: `https://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/bc-visual-identity/bc-sans`
-- **Upstream web-font package:** `https://github.com/bcgov/bc-sans`
-- **Unicode glyph test data:** [`reference/docs/bcsans_version2.csv`](reference/docs/bcsans_version2.csv) (from `bcgov/inclusive-names-service`)
+- **Upstream web-font package:** `https://github.com/bcgov/bc-sans` (also published on npm as [`@bcgov/bc-sans`](https://www.npmjs.com/package/@bcgov/bc-sans))
+- **Official glyph set chart:** [`reference/docs/bcsans-glyphset-2023.pdf`](reference/docs/bcsans-glyphset-2023.pdf) (`bcsans-glyphset-2023.pdf` from gov.bc.ca)
+- **Unicode glyph test data:** [`reference/docs/bcsans_version2.csv`](reference/docs/bcsans_version2.csv) (from `bcgov/inclusive-names-service`; note: matches `BCSans-Light` — 443 of its 3,493 codepoints are absent from the other 5 styles, and it starts at `U+0028` so ASCII `U+0020`–`U+0027` are omitted)
 - **Verified Noto Sans ancestry:** `notofonts/noto-source` commit `90ef993387c0254a34356fbb762ccecfbb5bc5bc` (`2017-09-15`, `Version 2.000;GOOG;noto-source:20170915:90ef993387c0`; see [`reports/noto_baseline.md`](reports/noto_baseline.md))
 
 ## Repository Layout
@@ -30,7 +31,8 @@ bc-sans-source/
 │   └── BCSans-BoldItalic.ufo/
 ├── fonts/              # Rebuilt TrueType (.ttf) fonts compiled via fontmake
 ├── scripts/            # Reproducible inventory, baseline, UFO/FEA reconstruction scripts
-├── tests/              # Automated font-table and HarfBuzz shaping regression tests
+├── tests/              # Automated font-table, hinting, and HarfBuzz shaping regression tests
+│   └── corpora/        # Authoritative FPCC, FirstVoices, and BCGNIS Indigenous text corpora
 ├── reports/            # Phase 1 inventory, Phase 2 Noto baseline, Phase 7 QA reports
 ├── build.sh            # POSIX reproducible build script
 ├── build.ps1           # Windows PowerShell reproducible build script
@@ -42,7 +44,7 @@ bc-sans-source/
 ## What Was Reconstructed vs. Unavailable
 
 - **Reconstructed:**
-  - Six independent static UFO 3 sources (`sources/BCSans-*.ufo/`) preserving original quadratic TrueType outlines (`qcurve`), contour directions, glyph order, Unicode `cmap`, advance widths (`hmtx`), and `OS/2` / `hhea` / `head` / `post` metrics.
+  - Six independent static UFO 3 sources (`sources/BCSans-*.ufo/`) preserving original quadratic TrueType outlines (`qcurve`), contour directions, glyph order, Unicode `cmap`, advance widths (`hmtx`), `OS/2` / `hhea` / `head` / `post` metrics, and legacy TrueType hinting programs (`fpgm`, `prep`, `cvt `, `gasp`, and per-glyph instructions via UFO `public.truetype.*` lib keys).
   - Human-readable OpenType layout features (`features.fea`) recovered from `GSUB`, `GPOS` (`kern`, `mark`, `mkmk`), and `GDEF` (`GlyphClassDef`, `MarkAttachClassDef`).
 - **Unavailable upstream:**
   - Original FontLab 8.0.1 (`.vfc`) editable masters, design notes, and any variable-font interpolation setup. (As recommended, the six static styles are kept as independent UFO 3 sources rather than fabricating variable-font masters.)
@@ -71,9 +73,13 @@ pytest tests/test_regression.py -v
 ## Known Differences from Official Binaries
 
 Because `fontmake` / `ufo2ft` compiles from UFO 3 rather than FontLab 8.0.1:
-- Binary table layout, checksums, and `name` table serialization differ from the FontLab binaries.
-- Legacy TrueType hinting instructions (`cvt `, `fpgm`, `prep`) and empty `DSIG` tables are not carried through raw UFO 3 compilation (autohinting can be applied separately if needed).
-- Unicode coverage, advance widths, vertical metrics, glyph bounding boxes, OpenType feature sets, and HarfBuzz shaping across Latin, extended Latin, Greek, Cyrillic, Vietnamese, Unified Canadian Aboriginal Syllabics, combining marks, and all 36 B.C. First Nations language names are verified equivalent by `tests/test_regression.py`.
+- **Binary layout & timestamps:** Binary table ordering, checksums, `head.modified` timestamps, and compiled `GSUB`/`GPOS` subtable packing differ from the FontLab binaries.
+- **Dropped `DSIG` table:** The legacy empty `DSIG` table from the reference binaries is intentionally omitted (matching current OpenType and Google Fonts recommendations).
+- **Composite component flag `0x1000` (`UNSCALED_COMPONENT_OFFSET`):** On the five non-Regular styles (`Light`, `LightItalic`, `Italic`, `Bold`, `BoldItalic`), FontLab sets the redundant `0x1000` flag on unscaled composite components while `ufo2ft` emits `0x0000` (all component glyph references and `(x, y)` offsets are identical, and rendering is unaffected).
+- **Verified exact parity across all 6 styles:**
+  - **Outlines & geometry:** Zero point coordinate, contour-endpoint, on/off-curve flag, or composite `(x, y)` offset differences across all glyphs.
+  - **TrueType hinting:** `fpgm`, `prep`, `cvt `, `gasp`, and every per-glyph hinting instruction bytecode are preserved byte-for-byte (`0` differences across all 6 styles).
+  - **Tables & shaping:** Unicode `cmap`, `name` records, `OS/2` (`fsSelection` and metrics), `hhea`/`head`/`hmtx` advance widths and vertical metrics, OpenType `GSUB`/`GPOS` feature sets, and HarfBuzz shaping across Latin, extended Latin, Greek, Cyrillic, Vietnamese, Unified Canadian Aboriginal Syllabics, combining marks, all 36 B.C. First Nations language names, and the authoritative FPCC / FirstVoices / BCGNIS Indigenous corpora in [`tests/corpora/`](tests/corpora/README.md) are verified identical by `tests/test_regression.py`.
 
 ## Licensing & Google Fonts Submission Notes
 

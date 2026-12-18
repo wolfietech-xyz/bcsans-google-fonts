@@ -13,12 +13,6 @@ languagesystem latn ROM ;
 
 
 # --- Recovered GSUB Lookups ---
-lookup GSUB_L0 {
-  sub uni03D0 by uni03D0.alt;
-} GSUB_L0;
-lookup GSUB_L1 {
-  sub Eng from [Eng.alt1 Eng.alt2 Eng.alt3];
-} GSUB_L1;
 lookup GSUB_L2 {
   sub i by dotlessi;
   sub iogonek by iogonekdotless;
@@ -94,12 +88,40 @@ lookup GSUB_L9 {
   sub a by ordfeminine;
   sub o by ordmasculine;
 } GSUB_L9;
+lookup GSUB_L40 {
+  sub uni0315 by uni0315_1;
+} GSUB_L40;
+lookup GSUB_L41 {
+  sub uni0313 by uni0313_2;
+  sub uni0315 by uni0315_2;
+} GSUB_L41;
+lookup GSUB_L0 {
+  sub uni03D0 by uni03D0.alt;
+} GSUB_L0;
+lookup GSUB_L1 {
+  sub Eng from [Eng.alt1 Eng.alt2 Eng.alt3];
+} GSUB_L1;
 lookup GSUB_L10 {
   sub zero uniFE00 by zero.slash;
 } GSUB_L10;
+lookup GSUB_L11 {
+  sub [k] [uni0315]' lookup GSUB_L40;
+  sub [K] [uni0315]' lookup GSUB_L40;
+  sub [T] [uni0315]' lookup GSUB_L40;
+  sub [t] [uni0315]' lookup GSUB_L40 [lslash];
+  sub [t] [uni0315]' lookup GSUB_L40 [l];
+  sub [t] [uni0315]' lookup GSUB_L41 [s];
+  sub [ccaron] [uni0313]' lookup GSUB_L41;
+  sub [Ccaron] [uni0313]' lookup GSUB_L41;
+  sub [uni030C] [uni0313]' lookup GSUB_L41;
+} GSUB_L11;
 lookup GSUB_L12 {
   sub uni0313 by uni0313_1;
 } GSUB_L12;
+lookup GSUB_L13 {
+  sub [i j iogonek uni0249 uni0268 uni029D uni02B2 uni03F3 uni0456 uni0458 uni1D62 uni1D96 uni1DA4 uni1DA8 uni1E2D uni1ECB]' lookup GSUB_L2 [gravecomb acutecomb uni0302 tildecomb uni0304 uni0305 uni0306 uni0307 uni0308 hookabovecomb uni030A uni030B uni030C uni030D uni030E uni030F uni0310 uni0311 uni0312 uni0313 uni0314 uni033D uni033E uni033F uni0340 uni0341 uni0342 uni0343 uni0344 uni0346 uni034A uni034B uni034C uni0350 uni0351 uni0352 uni0357 uni035B uni0360 uni0363 uni0364 uni0365 uni0366 uni0367 uni0368 uni0369 uni036A uni036B uni036C uni036D uni036E uni036F];
+  sub [i j iogonek uni0249 uni0268 uni029D uni02B2 uni03F3 uni0456 uni0458 uni1D62 uni1D96 uni1DA4 uni1DA8 uni1E2D uni1ECB]' lookup GSUB_L3 [uni0316 uni0317 uni0318 uni0319 uni031B uni031C uni031D uni031E uni031F uni0320 uni0321 uni0322 dotbelowcomb uni0324 uni0325 uni0326 uni0327 uni0328 uni0329 uni032A uni032B uni032C uni032D uni032E uni032F uni0330 uni0331 uni0332 uni0333 uni0334 uni0335 uni0336 uni0337 uni0338 uni0339 uni033A uni033B uni033C uni0345 uni0347 uni0348 uni0349 uni034D uni034E uni034F uni0353 uni0354 uni0355 uni0356 uni0358 uni0359 uni035A uni035C uni035D uni035E uni035F uni0361 uni0362] [gravecomb acutecomb uni0302 tildecomb uni0304 uni0305 uni0306 uni0307 uni0308 hookabovecomb uni030A uni030B uni030C uni030D uni030E uni030F uni0310 uni0311 uni0312 uni0313 uni0314 uni033D uni033E uni033F uni0340 uni0341 uni0342 uni0343 uni0344 uni0346 uni034A uni034B uni034C uni0350 uni0351 uni0352 uni0357 uni035B uni0360 uni0363 uni0364 uni0365 uni0366 uni0367 uni0368 uni0369 uni036A uni036B uni036C uni036D uni036E uni036F];
+} GSUB_L13;
 lookup GSUB_L14 {
   sub A uni0328 by Aogonek;
   sub E uni0328 by Eogonek;
@@ -359,6 +381,11 @@ lookup GSUB_L20 {
   sub uni0162 by uni021A;
   sub uni0163 by uni021B;
 } GSUB_L20;
+lookup GSUB_L21 {
+  sub [l]' lookup GSUB_L4 [periodcentered]' [l];
+  sub [L]' lookup GSUB_L5 [periodcentered]' [L];
+  sub [l.sc]' lookup GSUB_L6 [periodcentered]' [l.sc];
+} GSUB_L21;
 lookup GSUB_L22 {
   sub Aogonek by Aogonek.loclNAV;
   sub Eogonek by Eogonek.loclNAV;
@@ -450,6 +477,14 @@ lookup GSUB_L28 {
   sub two by two.numr;
   sub zero by zero.numr;
 } GSUB_L28;
+lookup GSUB_L29 {
+  sub [fraction] [zero.numr one.numr two.numr three.numr four.numr five.numr six.numr seven.numr eight.numr nine.numr]' lookup GSUB_L7;
+  sub [zero.dnom one.dnom two.dnom three.dnom four.dnom five.dnom six.dnom seven.dnom eight.dnom nine.dnom] [zero.numr one.numr two.numr three.numr four.numr five.numr six.numr seven.numr eight.numr nine.numr]' lookup GSUB_L8;
+} GSUB_L29;
+lookup GSUB_L30 {
+  sub [zero one two three four five six seven eight nine] [A a]' lookup GSUB_L9;
+  sub [zero one two three four five six seven eight nine] [O o]' lookup GSUB_L9;
+} GSUB_L30;
 lookup GSUB_L31 {
   sub eight.osf by eight.lf;
   sub five.osf by five.lf;
@@ -879,41 +914,6 @@ lookup GSUB_L38 {
 lookup GSUB_L39 {
   sub zero by zero.slash;
 } GSUB_L39;
-lookup GSUB_L40 {
-  sub uni0315 by uni0315_1;
-} GSUB_L40;
-lookup GSUB_L41 {
-  sub uni0313 by uni0313_2;
-  sub uni0315 by uni0315_2;
-} GSUB_L41;
-lookup GSUB_L11 {
-  sub [k] [uni0315]' lookup GSUB_L40;
-  sub [K] [uni0315]' lookup GSUB_L40;
-  sub [T] [uni0315]' lookup GSUB_L40;
-  sub [t] [uni0315]' lookup GSUB_L40 [lslash];
-  sub [t] [uni0315]' lookup GSUB_L40 [l];
-  sub [t] [uni0315]' lookup GSUB_L41 [s];
-  sub [ccaron] [uni0313]' lookup GSUB_L41;
-  sub [Ccaron] [uni0313]' lookup GSUB_L41;
-  sub [uni030C] [uni0313]' lookup GSUB_L41;
-} GSUB_L11;
-lookup GSUB_L13 {
-  sub [i j iogonek uni0249 uni0268 uni029D uni02B2 uni03F3 uni0456 uni0458 uni1D62 uni1D96 uni1DA4 uni1DA8 uni1E2D uni1ECB]' lookup GSUB_L2 [gravecomb acutecomb uni0302 tildecomb uni0304 uni0305 uni0306 uni0307 uni0308 hookabovecomb uni030A uni030B uni030C uni030D uni030E uni030F uni0310 uni0311 uni0312 uni0313 uni0314 uni033D uni033E uni033F uni0340 uni0341 uni0342 uni0343 uni0344 uni0346 uni034A uni034B uni034C uni0350 uni0351 uni0352 uni0357 uni035B uni0360 uni0363 uni0364 uni0365 uni0366 uni0367 uni0368 uni0369 uni036A uni036B uni036C uni036D uni036E uni036F];
-  sub [i j iogonek uni0249 uni0268 uni029D uni02B2 uni03F3 uni0456 uni0458 uni1D62 uni1D96 uni1DA4 uni1DA8 uni1E2D uni1ECB]' lookup GSUB_L3 [uni0316 uni0317 uni0318 uni0319 uni031B uni031C uni031D uni031E uni031F uni0320 uni0321 uni0322 dotbelowcomb uni0324 uni0325 uni0326 uni0327 uni0328 uni0329 uni032A uni032B uni032C uni032D uni032E uni032F uni0330 uni0331 uni0332 uni0333 uni0334 uni0335 uni0336 uni0337 uni0338 uni0339 uni033A uni033B uni033C uni0345 uni0347 uni0348 uni0349 uni034D uni034E uni034F uni0353 uni0354 uni0355 uni0356 uni0358 uni0359 uni035A uni035C uni035D uni035E uni035F uni0361 uni0362] [gravecomb acutecomb uni0302 tildecomb uni0304 uni0305 uni0306 uni0307 uni0308 hookabovecomb uni030A uni030B uni030C uni030D uni030E uni030F uni0310 uni0311 uni0312 uni0313 uni0314 uni033D uni033E uni033F uni0340 uni0341 uni0342 uni0343 uni0344 uni0346 uni034A uni034B uni034C uni0350 uni0351 uni0352 uni0357 uni035B uni0360 uni0363 uni0364 uni0365 uni0366 uni0367 uni0368 uni0369 uni036A uni036B uni036C uni036D uni036E uni036F];
-} GSUB_L13;
-lookup GSUB_L21 {
-  sub [l]' lookup GSUB_L4 [periodcentered]' [l];
-  sub [L]' lookup GSUB_L5 [periodcentered]' [L];
-  sub [l.sc]' lookup GSUB_L6 [periodcentered]' [l.sc];
-} GSUB_L21;
-lookup GSUB_L29 {
-  sub [fraction] [zero.numr one.numr two.numr three.numr four.numr five.numr six.numr seven.numr eight.numr nine.numr]' lookup GSUB_L7;
-  sub [zero.dnom one.dnom two.dnom three.dnom four.dnom five.dnom six.dnom seven.dnom eight.dnom nine.dnom] [zero.numr one.numr two.numr three.numr four.numr five.numr six.numr seven.numr eight.numr nine.numr]' lookup GSUB_L8;
-} GSUB_L29;
-lookup GSUB_L30 {
-  sub [zero one two three four five six seven eight nine] [A a]' lookup GSUB_L9;
-  sub [zero one two three four five six seven eight nine] [O o]' lookup GSUB_L9;
-} GSUB_L30;
 
 # --- Recovered GSUB Features ---
 feature aalt {

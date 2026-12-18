@@ -2,7 +2,7 @@ $ErrorActionPreference = "Stop"
 New-Item -ItemType Directory -Force -Path "fonts" | Out-Null
 
 Get-ChildItem -Directory "sources\BCSans-*.ufo" | Sort-Object Name | ForEach-Object {
-    $name = $_.BaseName
+    $name = $_.Name -replace '\.ufo$', ''
     Write-Host "Building fonts\$name.ttf from $($_.FullName)..."
     fontmake -u $_.FullName -o ttf --output-path "fonts\$name.ttf" --keep-overlaps --keep-direction
     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
