@@ -1,0 +1,2252 @@
+{
+  "styles": {
+    "BCSans-Light": {
+      "ttf": {
+        "file": "2023_03_14_BCSans-Light_2g.ttf",
+        "size_bytes": 972228,
+        "sha256": "dff3ee2f56ad0c57ddd16d1be402ceaac2c94b789cbc6b71b9863110ba5ff471",
+        "sfntVersion": "\u0000\u0001\u0000\u0000",
+        "outline_format": "glyf (TrueType/quadratic)",
+        "tables": [
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "GlyphOrder",
+          "OS/2",
+          "cmap",
+          "cvt ",
+          "fpgm",
+          "gasp",
+          "glyf",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "glyph_count": 4014,
+        "cmap_codepoint_count": 3519,
+        "has_fvar": false,
+        "head": {
+          "unitsPerEm": 1000,
+          "fontRevision": 2.0,
+          "macStyle": "0x0",
+          "xMin": -619,
+          "yMin": -389,
+          "xMax": 2800,
+          "yMax": 1065
+        },
+        "hhea": {
+          "ascent": 1069,
+          "descent": -293,
+          "lineGap": 0,
+          "advanceWidthMax": 2840
+        },
+        "OS/2": {
+          "version": 4,
+          "usWeightClass": 300,
+          "usWidthClass": 5,
+          "fsType": 0,
+          "fsSelection": "0x40",
+          "sTypoAscender": 1069,
+          "sTypoDescender": -293,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1069,
+          "usWinDescent": 293,
+          "sxHeight": 536,
+          "sCapHeight": 714,
+          "achVendID": "GOOG"
+        },
+        "post": {
+          "formatType": 2.0,
+          "italicAngle": 0.0,
+          "underlinePosition": -100,
+          "underlineThickness": 50,
+          "isFixedPitch": 0
+        },
+        "name": {
+          "0": "Copyright 2015 Google Inc. All Rights Reserved.",
+          "1": "BC Sans Light",
+          "2": "Regular",
+          "3": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0;GOOG;BCSans-Light;2016;FL801",
+          "4": "BC Sans Light",
+          "5": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0",
+          "6": "BCSans-Light",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "10": "Designed by Monotype design team.",
+          "11": "http://www.google.com/get/noto/",
+          "12": "http://www.monotype.com/studio",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "14": "http://scripts.sil.org/OFL",
+          "16": "BC Sans",
+          "17": "Light"
+        },
+        "GSUB": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "aalt",
+            "c2sc",
+            "case",
+            "ccmp",
+            "dnom",
+            "frac",
+            "lnum",
+            "locl",
+            "numr",
+            "onum",
+            "ordn",
+            "pnum",
+            "rtlm",
+            "smcp",
+            "subs",
+            "sups",
+            "tnum",
+            "zero"
+          ],
+          "lookup_count": 42
+        },
+        "GPOS": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "lookup_count": 3
+        },
+        "GDEF": {
+          "present": true,
+          "has_glyph_class_def": true,
+          "has_mark_attach_class_def": false,
+          "has_lig_caret_list": false,
+          "glyph_class_counts": {
+            "1": 2065,
+            "3": 143,
+            "2": 7
+          }
+        }
+      },
+      "otf": {
+        "file": "2023_03_14_BCSans-Light_2g.otf",
+        "size_bytes": 419348,
+        "sha256": "a75ce48923c5f2574b99d75672724a7fd57669b6df4fef919354321016d4bb24",
+        "sfntVersion": "OTTO",
+        "outline_format": "CFF (OpenType/cubic)",
+        "tables": [
+          "CFF ",
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "GlyphOrder",
+          "OS/2",
+          "cmap",
+          "head",
+          "hhea",
+          "hmtx",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "glyph_count": 4014,
+        "cmap_codepoint_count": 3519,
+        "has_fvar": false,
+        "head": {
+          "unitsPerEm": 1000,
+          "fontRevision": 2.0,
+          "macStyle": "0x0",
+          "xMin": -619,
+          "yMin": -389,
+          "xMax": 2800,
+          "yMax": 1065
+        },
+        "hhea": {
+          "ascent": 1069,
+          "descent": -293,
+          "lineGap": 0,
+          "advanceWidthMax": 2840
+        },
+        "OS/2": {
+          "version": 4,
+          "usWeightClass": 300,
+          "usWidthClass": 5,
+          "fsType": 0,
+          "fsSelection": "0x40",
+          "sTypoAscender": 1069,
+          "sTypoDescender": -293,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1069,
+          "usWinDescent": 293,
+          "sxHeight": 536,
+          "sCapHeight": 714,
+          "achVendID": "GOOG"
+        },
+        "post": {
+          "formatType": 3.0,
+          "italicAngle": 0.0,
+          "underlinePosition": -100,
+          "underlineThickness": 50,
+          "isFixedPitch": 0
+        },
+        "name": {
+          "0": "Copyright 2015 Google Inc. All Rights Reserved.",
+          "1": "BC Sans Light",
+          "2": "Regular",
+          "3": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0;GOOG;BCSans-Light;2016;FL801",
+          "4": "BC Sans Light",
+          "5": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0",
+          "6": "BCSans-Light",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "10": "Designed by Monotype design team.",
+          "11": "http://www.google.com/get/noto/",
+          "12": "http://www.monotype.com/studio",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "14": "http://scripts.sil.org/OFL",
+          "16": "BC Sans",
+          "17": "Light"
+        },
+        "GSUB": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "aalt",
+            "c2sc",
+            "case",
+            "ccmp",
+            "dnom",
+            "frac",
+            "lnum",
+            "locl",
+            "numr",
+            "onum",
+            "ordn",
+            "pnum",
+            "rtlm",
+            "smcp",
+            "subs",
+            "sups",
+            "tnum",
+            "zero"
+          ],
+          "lookup_count": 42
+        },
+        "GPOS": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "lookup_count": 3
+        },
+        "GDEF": {
+          "present": true,
+          "has_glyph_class_def": true,
+          "has_mark_attach_class_def": false,
+          "has_lig_caret_list": false,
+          "glyph_class_counts": {
+            "1": 2065,
+            "3": 143,
+            "2": 7
+          }
+        }
+      }
+    },
+    "BCSans-LightItalic": {
+      "ttf": {
+        "file": "2023_01_01_BCSans-LightItalic_2f.ttf",
+        "size_bytes": 913872,
+        "sha256": "634cbce286c6cc5a09bf4e33466f99d867671b82e7279fa1f5bbd8553f3e5768",
+        "sfntVersion": "\u0000\u0001\u0000\u0000",
+        "outline_format": "glyf (TrueType/quadratic)",
+        "tables": [
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "GlyphOrder",
+          "OS/2",
+          "cmap",
+          "cvt ",
+          "fpgm",
+          "gasp",
+          "glyf",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "glyph_count": 3569,
+        "cmap_codepoint_count": 3075,
+        "has_fvar": false,
+        "head": {
+          "unitsPerEm": 1000,
+          "fontRevision": 2.0,
+          "macStyle": "0x2",
+          "xMin": -588,
+          "yMin": -389,
+          "xMax": 2667,
+          "yMax": 1070
+        },
+        "hhea": {
+          "ascent": 1069,
+          "descent": -293,
+          "lineGap": 0,
+          "advanceWidthMax": 2704
+        },
+        "OS/2": {
+          "version": 4,
+          "usWeightClass": 300,
+          "usWidthClass": 5,
+          "fsType": 0,
+          "fsSelection": "0x1",
+          "sTypoAscender": 1069,
+          "sTypoDescender": -293,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1069,
+          "usWinDescent": 293,
+          "sxHeight": 536,
+          "sCapHeight": 714,
+          "achVendID": "GOOG"
+        },
+        "post": {
+          "formatType": 2.0,
+          "italicAngle": -12.0,
+          "underlinePosition": -100,
+          "underlineThickness": 50,
+          "isFixedPitch": 0
+        },
+        "name": {
+          "0": "Copyright 2015 Google Inc. All Rights Reserved.",
+          "1": "BC Sans Light",
+          "2": "Italic",
+          "3": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0;GOOG;BCSans-LightItalic;2016;FL801",
+          "4": "BC Sans Light Italic",
+          "5": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0",
+          "6": "BCSans-LightItalic",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "10": "Designed by Monotype design team.",
+          "11": "http://www.google.com/get/noto/",
+          "12": "http://www.monotype.com/studio",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "14": "http://scripts.sil.org/OFL",
+          "16": "BC Sans",
+          "17": "Light Italic"
+        },
+        "GSUB": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "aalt",
+            "c2sc",
+            "case",
+            "ccmp",
+            "dnom",
+            "frac",
+            "liga",
+            "lnum",
+            "locl",
+            "numr",
+            "onum",
+            "ordn",
+            "pnum",
+            "rtlm",
+            "smcp",
+            "subs",
+            "sups",
+            "tnum"
+          ],
+          "lookup_count": 37
+        },
+        "GPOS": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "lookup_count": 3
+        },
+        "GDEF": {
+          "present": true,
+          "has_glyph_class_def": true,
+          "has_mark_attach_class_def": false,
+          "has_lig_caret_list": false,
+          "glyph_class_counts": {
+            "1": 1694,
+            "3": 140,
+            "2": 7
+          }
+        }
+      },
+      "otf": {
+        "file": "2023_01_01_BCSans-LightItalic_2f.otf",
+        "size_bytes": 379456,
+        "sha256": "b81ec33766ff1a69d270d0e29fce7c0cf841361ebcbb37db1a40a236fe7fc377",
+        "sfntVersion": "OTTO",
+        "outline_format": "CFF (OpenType/cubic)",
+        "tables": [
+          "CFF ",
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "GlyphOrder",
+          "OS/2",
+          "cmap",
+          "head",
+          "hhea",
+          "hmtx",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "glyph_count": 3569,
+        "cmap_codepoint_count": 3075,
+        "has_fvar": false,
+        "head": {
+          "unitsPerEm": 1000,
+          "fontRevision": 2.0,
+          "macStyle": "0x2",
+          "xMin": -588,
+          "yMin": -389,
+          "xMax": 2667,
+          "yMax": 1070
+        },
+        "hhea": {
+          "ascent": 1069,
+          "descent": -293,
+          "lineGap": 0,
+          "advanceWidthMax": 2704
+        },
+        "OS/2": {
+          "version": 4,
+          "usWeightClass": 300,
+          "usWidthClass": 5,
+          "fsType": 0,
+          "fsSelection": "0x1",
+          "sTypoAscender": 1069,
+          "sTypoDescender": -293,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1069,
+          "usWinDescent": 293,
+          "sxHeight": 536,
+          "sCapHeight": 714,
+          "achVendID": "GOOG"
+        },
+        "post": {
+          "formatType": 3.0,
+          "italicAngle": -12.0,
+          "underlinePosition": -100,
+          "underlineThickness": 50,
+          "isFixedPitch": 0
+        },
+        "name": {
+          "0": "Copyright 2015 Google Inc. All Rights Reserved.",
+          "1": "BC Sans Light",
+          "2": "Italic",
+          "3": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0;GOOG;BCSans-LightItalic;2016;FL801",
+          "4": "BC Sans Light Italic",
+          "5": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0",
+          "6": "BCSans-LightItalic",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "10": "Designed by Monotype design team.",
+          "11": "http://www.google.com/get/noto/",
+          "12": "http://www.monotype.com/studio",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "14": "http://scripts.sil.org/OFL",
+          "16": "BC Sans",
+          "17": "Light Italic"
+        },
+        "GSUB": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "aalt",
+            "c2sc",
+            "case",
+            "ccmp",
+            "dnom",
+            "frac",
+            "liga",
+            "lnum",
+            "locl",
+            "numr",
+            "onum",
+            "ordn",
+            "pnum",
+            "rtlm",
+            "smcp",
+            "subs",
+            "sups",
+            "tnum"
+          ],
+          "lookup_count": 37
+        },
+        "GPOS": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "lookup_count": 3
+        },
+        "GDEF": {
+          "present": true,
+          "has_glyph_class_def": true,
+          "has_mark_attach_class_def": false,
+          "has_lig_caret_list": false,
+          "glyph_class_counts": {
+            "1": 1694,
+            "3": 140,
+            "2": 7
+          }
+        }
+      }
+    },
+    "BCSans-Regular": {
+      "ttf": {
+        "file": "2023_01_01_BCSans-Regular_2f.ttf",
+        "size_bytes": 1339652,
+        "sha256": "15c1d1d56892e768495fe5a3e95aa8c4376ff62fa3327e584cfbc76851e0d317",
+        "sfntVersion": "\u0000\u0001\u0000\u0000",
+        "outline_format": "glyf (TrueType/quadratic)",
+        "tables": [
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "GlyphOrder",
+          "OS/2",
+          "cmap",
+          "cvt ",
+          "fpgm",
+          "gasp",
+          "glyf",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "glyph_count": 3578,
+        "cmap_codepoint_count": 3060,
+        "has_fvar": false,
+        "head": {
+          "unitsPerEm": 1000,
+          "fontRevision": 2.0,
+          "macStyle": "0x0",
+          "xMin": -556,
+          "yMin": -389,
+          "xMax": 2800,
+          "yMax": 1067
+        },
+        "hhea": {
+          "ascent": 1069,
+          "descent": -293,
+          "lineGap": 0,
+          "advanceWidthMax": 2840
+        },
+        "OS/2": {
+          "version": 4,
+          "usWeightClass": 400,
+          "usWidthClass": 5,
+          "fsType": 0,
+          "fsSelection": "0x40",
+          "sTypoAscender": 1069,
+          "sTypoDescender": -293,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1069,
+          "usWinDescent": 293,
+          "sxHeight": 536,
+          "sCapHeight": 714,
+          "achVendID": "GOOG"
+        },
+        "post": {
+          "formatType": 2.0,
+          "italicAngle": 0.0,
+          "underlinePosition": -100,
+          "underlineThickness": 50,
+          "isFixedPitch": 0
+        },
+        "name": {
+          "0": "Copyright 2015 Google Inc. All Rights Reserved.\nCopyright Province of B.C. 2019. All Rights Reserved.",
+          "1": "BC Sans",
+          "2": "Regular",
+          "3": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0;GOOG;BCSans-Regular;2016;FL801",
+          "4": "BC Sans Regular",
+          "5": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0",
+          "6": "BCSans-Regular",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team\nProvince of B.C.",
+          "10": "Designed by Monotype design team.\nModified by the Province of B.C.",
+          "11": "http://www.google.com/get/noto/",
+          "12": "http://www.monotype.com/studio",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "14": "http://scripts.sil.org/OFL"
+        },
+        "GSUB": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "aalt",
+            "c2sc",
+            "case",
+            "ccmp",
+            "dnom",
+            "frac",
+            "lnum",
+            "locl",
+            "numr",
+            "onum",
+            "ordn",
+            "pnum",
+            "rtlm",
+            "smcp",
+            "subs",
+            "sups",
+            "tnum",
+            "zero"
+          ],
+          "lookup_count": 46
+        },
+        "GPOS": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "lookup_count": 3
+        },
+        "GDEF": {
+          "present": true,
+          "has_glyph_class_def": true,
+          "has_mark_attach_class_def": false,
+          "has_lig_caret_list": false,
+          "glyph_class_counts": {
+            "1": 1700,
+            "3": 139,
+            "2": 7
+          }
+        }
+      },
+      "otf": {
+        "file": "2023_01_01_BCSans-Regular_2f.otf",
+        "size_bytes": 392532,
+        "sha256": "4daaaecdc2a1d8f25ba0aee1987a4e36c78b41a7225a19d45caea868fd4696a3",
+        "sfntVersion": "OTTO",
+        "outline_format": "CFF (OpenType/cubic)",
+        "tables": [
+          "CFF ",
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "GlyphOrder",
+          "OS/2",
+          "cmap",
+          "head",
+          "hhea",
+          "hmtx",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "glyph_count": 3578,
+        "cmap_codepoint_count": 3060,
+        "has_fvar": false,
+        "head": {
+          "unitsPerEm": 1000,
+          "fontRevision": 2.0,
+          "macStyle": "0x0",
+          "xMin": -556,
+          "yMin": -389,
+          "xMax": 2800,
+          "yMax": 1067
+        },
+        "hhea": {
+          "ascent": 1069,
+          "descent": -293,
+          "lineGap": 0,
+          "advanceWidthMax": 2840
+        },
+        "OS/2": {
+          "version": 4,
+          "usWeightClass": 400,
+          "usWidthClass": 5,
+          "fsType": 0,
+          "fsSelection": "0x40",
+          "sTypoAscender": 1069,
+          "sTypoDescender": -293,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1069,
+          "usWinDescent": 293,
+          "sxHeight": 536,
+          "sCapHeight": 714,
+          "achVendID": "GOOG"
+        },
+        "post": {
+          "formatType": 3.0,
+          "italicAngle": 0.0,
+          "underlinePosition": -100,
+          "underlineThickness": 50,
+          "isFixedPitch": 0
+        },
+        "name": {
+          "0": "Copyright 2015 Google Inc. All Rights Reserved.\nCopyright Province of B.C. 2019. All Rights Reserved.",
+          "1": "BC Sans",
+          "2": "Regular",
+          "3": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0;GOOG;BCSans-Regular;2016;FL801",
+          "4": "BC Sans Regular",
+          "5": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0",
+          "6": "BCSans-Regular",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team\nProvince of B.C.",
+          "10": "Designed by Monotype design team.\nModified by the Province of B.C.",
+          "11": "http://www.google.com/get/noto/",
+          "12": "http://www.monotype.com/studio",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "14": "http://scripts.sil.org/OFL"
+        },
+        "GSUB": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "aalt",
+            "c2sc",
+            "case",
+            "ccmp",
+            "dnom",
+            "frac",
+            "lnum",
+            "locl",
+            "numr",
+            "onum",
+            "ordn",
+            "pnum",
+            "rtlm",
+            "smcp",
+            "subs",
+            "sups",
+            "tnum",
+            "zero"
+          ],
+          "lookup_count": 46
+        },
+        "GPOS": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "lookup_count": 3
+        },
+        "GDEF": {
+          "present": true,
+          "has_glyph_class_def": true,
+          "has_mark_attach_class_def": false,
+          "has_lig_caret_list": false,
+          "glyph_class_counts": {
+            "1": 1700,
+            "3": 139,
+            "2": 7
+          }
+        }
+      }
+    },
+    "BCSans-Italic": {
+      "ttf": {
+        "file": "2023_01_01_BCSans-Italic_2f.ttf",
+        "size_bytes": 892916,
+        "sha256": "b7840198484e76b9e10b2584ffe368be44fa3720da49ab94f3a3f17d641360e6",
+        "sfntVersion": "\u0000\u0001\u0000\u0000",
+        "outline_format": "glyf (TrueType/quadratic)",
+        "tables": [
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "GlyphOrder",
+          "OS/2",
+          "cmap",
+          "cvt ",
+          "fpgm",
+          "gasp",
+          "glyf",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "glyph_count": 3571,
+        "cmap_codepoint_count": 3060,
+        "has_fvar": false,
+        "head": {
+          "unitsPerEm": 1000,
+          "fontRevision": 2.0,
+          "macStyle": "0x2",
+          "xMin": -591,
+          "yMin": -389,
+          "xMax": 2767,
+          "yMax": 1084
+        },
+        "hhea": {
+          "ascent": 1069,
+          "descent": -293,
+          "lineGap": 0,
+          "advanceWidthMax": 2800
+        },
+        "OS/2": {
+          "version": 4,
+          "usWeightClass": 400,
+          "usWidthClass": 5,
+          "fsType": 0,
+          "fsSelection": "0x1",
+          "sTypoAscender": 1069,
+          "sTypoDescender": -293,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1069,
+          "usWinDescent": 293,
+          "sxHeight": 536,
+          "sCapHeight": 714,
+          "achVendID": "GOOG"
+        },
+        "post": {
+          "formatType": 2.0,
+          "italicAngle": -12.0,
+          "underlinePosition": -100,
+          "underlineThickness": 50,
+          "isFixedPitch": 0
+        },
+        "name": {
+          "0": "Copyright 2015 Google Inc. All Rights Reserved.",
+          "1": "BC Sans",
+          "2": "Italic",
+          "3": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0;GOOG;BCSans-Italic;2016;FL801",
+          "4": "BC Sans Italic",
+          "5": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0",
+          "6": "BCSans-Italic",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "10": "Designed by Monotype design team.",
+          "11": "http://www.google.com/get/noto/",
+          "12": "http://www.monotype.com/studio",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "14": "http://scripts.sil.org/OFL"
+        },
+        "GSUB": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "aalt",
+            "c2sc",
+            "case",
+            "ccmp",
+            "dnom",
+            "frac",
+            "lnum",
+            "locl",
+            "numr",
+            "onum",
+            "ordn",
+            "pnum",
+            "rtlm",
+            "smcp",
+            "subs",
+            "sups",
+            "tnum",
+            "zero"
+          ],
+          "lookup_count": 43
+        },
+        "GPOS": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "lookup_count": 3
+        },
+        "GDEF": {
+          "present": true,
+          "has_glyph_class_def": true,
+          "has_mark_attach_class_def": false,
+          "has_lig_caret_list": false,
+          "glyph_class_counts": {
+            "1": 1694,
+            "3": 140,
+            "2": 7
+          }
+        }
+      },
+      "otf": {
+        "file": "2023_01_01_BCSans-Italic_2f.otf",
+        "size_bytes": 371600,
+        "sha256": "d0bcfe65088996daeec0abc7491657f16bfdaca88b17e28ce7b8994e6ee5fa67",
+        "sfntVersion": "OTTO",
+        "outline_format": "CFF (OpenType/cubic)",
+        "tables": [
+          "CFF ",
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "GlyphOrder",
+          "OS/2",
+          "cmap",
+          "head",
+          "hhea",
+          "hmtx",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "glyph_count": 3571,
+        "cmap_codepoint_count": 3060,
+        "has_fvar": false,
+        "head": {
+          "unitsPerEm": 1000,
+          "fontRevision": 2.0,
+          "macStyle": "0x2",
+          "xMin": -591,
+          "yMin": -389,
+          "xMax": 2767,
+          "yMax": 1084
+        },
+        "hhea": {
+          "ascent": 1069,
+          "descent": -293,
+          "lineGap": 0,
+          "advanceWidthMax": 2800
+        },
+        "OS/2": {
+          "version": 4,
+          "usWeightClass": 400,
+          "usWidthClass": 5,
+          "fsType": 0,
+          "fsSelection": "0x1",
+          "sTypoAscender": 1069,
+          "sTypoDescender": -293,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1069,
+          "usWinDescent": 293,
+          "sxHeight": 536,
+          "sCapHeight": 714,
+          "achVendID": "GOOG"
+        },
+        "post": {
+          "formatType": 3.0,
+          "italicAngle": -12.0,
+          "underlinePosition": -100,
+          "underlineThickness": 50,
+          "isFixedPitch": 0
+        },
+        "name": {
+          "0": "Copyright 2015 Google Inc. All Rights Reserved.",
+          "1": "BC Sans",
+          "2": "Italic",
+          "3": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0;GOOG;BCSans-Italic;2016;FL801",
+          "4": "BC Sans Italic",
+          "5": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0",
+          "6": "BCSans-Italic",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "10": "Designed by Monotype design team.",
+          "11": "http://www.google.com/get/noto/",
+          "12": "http://www.monotype.com/studio",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "14": "http://scripts.sil.org/OFL"
+        },
+        "GSUB": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "aalt",
+            "c2sc",
+            "case",
+            "ccmp",
+            "dnom",
+            "frac",
+            "lnum",
+            "locl",
+            "numr",
+            "onum",
+            "ordn",
+            "pnum",
+            "rtlm",
+            "smcp",
+            "subs",
+            "sups",
+            "tnum",
+            "zero"
+          ],
+          "lookup_count": 43
+        },
+        "GPOS": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "lookup_count": 3
+        },
+        "GDEF": {
+          "present": true,
+          "has_glyph_class_def": true,
+          "has_mark_attach_class_def": false,
+          "has_lig_caret_list": false,
+          "glyph_class_counts": {
+            "1": 1694,
+            "3": 140,
+            "2": 7
+          }
+        }
+      }
+    },
+    "BCSans-Bold": {
+      "ttf": {
+        "file": "2023_01_01_BCSans-Bold_2f.ttf",
+        "size_bytes": 869352,
+        "sha256": "729d0c8ff3d2ada7d3021315b69d7c8dc13a92875ddce131e769d6434b8ee807",
+        "sfntVersion": "\u0000\u0001\u0000\u0000",
+        "outline_format": "glyf (TrueType/quadratic)",
+        "tables": [
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "GlyphOrder",
+          "OS/2",
+          "cmap",
+          "cvt ",
+          "fpgm",
+          "gasp",
+          "glyf",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "glyph_count": 3569,
+        "cmap_codepoint_count": 3060,
+        "has_fvar": false,
+        "head": {
+          "unitsPerEm": 1000,
+          "fontRevision": 2.0,
+          "macStyle": "0x1",
+          "xMin": -631,
+          "yMin": -389,
+          "xMax": 2800,
+          "yMax": 1069
+        },
+        "hhea": {
+          "ascent": 1069,
+          "descent": -293,
+          "lineGap": 0,
+          "advanceWidthMax": 2840
+        },
+        "OS/2": {
+          "version": 4,
+          "usWeightClass": 700,
+          "usWidthClass": 5,
+          "fsType": 0,
+          "fsSelection": "0x20",
+          "sTypoAscender": 1069,
+          "sTypoDescender": -293,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1069,
+          "usWinDescent": 293,
+          "sxHeight": 536,
+          "sCapHeight": 714,
+          "achVendID": "GOOG"
+        },
+        "post": {
+          "formatType": 2.0,
+          "italicAngle": 0.0,
+          "underlinePosition": -100,
+          "underlineThickness": 50,
+          "isFixedPitch": 0
+        },
+        "name": {
+          "0": "Copyright 2015 Google Inc. All Rights Reserved.",
+          "1": "BC Sans",
+          "2": "Bold",
+          "3": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0;GOOG;BCSans-Bold;2016;FL801",
+          "4": "BC Sans Bold",
+          "5": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0",
+          "6": "BCSans-Bold",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "10": "Designed by Monotype design team.",
+          "11": "http://www.google.com/get/noto/",
+          "12": "http://www.monotype.com/studio",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "14": "http://scripts.sil.org/OFL"
+        },
+        "GSUB": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "aalt",
+            "c2sc",
+            "case",
+            "ccmp",
+            "dnom",
+            "frac",
+            "lnum",
+            "locl",
+            "numr",
+            "onum",
+            "ordn",
+            "pnum",
+            "rtlm",
+            "smcp",
+            "subs",
+            "sups",
+            "tnum",
+            "zero"
+          ],
+          "lookup_count": 43
+        },
+        "GPOS": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "lookup_count": 3
+        },
+        "GDEF": {
+          "present": true,
+          "has_glyph_class_def": true,
+          "has_mark_attach_class_def": false,
+          "has_lig_caret_list": false,
+          "glyph_class_counts": {
+            "1": 1700,
+            "3": 139,
+            "2": 7
+          }
+        }
+      },
+      "otf": {
+        "file": "2023_01_01_BCSans-Bold_2f.otf",
+        "size_bytes": 377288,
+        "sha256": "ff5d73c233662de70e2132ef8752087eac8fdc83794be181d8f3e1727798048e",
+        "sfntVersion": "OTTO",
+        "outline_format": "CFF (OpenType/cubic)",
+        "tables": [
+          "CFF ",
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "GlyphOrder",
+          "OS/2",
+          "cmap",
+          "head",
+          "hhea",
+          "hmtx",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "glyph_count": 3569,
+        "cmap_codepoint_count": 3060,
+        "has_fvar": false,
+        "head": {
+          "unitsPerEm": 1000,
+          "fontRevision": 2.0,
+          "macStyle": "0x1",
+          "xMin": -631,
+          "yMin": -389,
+          "xMax": 2800,
+          "yMax": 1069
+        },
+        "hhea": {
+          "ascent": 1069,
+          "descent": -293,
+          "lineGap": 0,
+          "advanceWidthMax": 2840
+        },
+        "OS/2": {
+          "version": 4,
+          "usWeightClass": 700,
+          "usWidthClass": 5,
+          "fsType": 0,
+          "fsSelection": "0x20",
+          "sTypoAscender": 1069,
+          "sTypoDescender": -293,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1069,
+          "usWinDescent": 293,
+          "sxHeight": 536,
+          "sCapHeight": 714,
+          "achVendID": "GOOG"
+        },
+        "post": {
+          "formatType": 3.0,
+          "italicAngle": 0.0,
+          "underlinePosition": -100,
+          "underlineThickness": 50,
+          "isFixedPitch": 0
+        },
+        "name": {
+          "0": "Copyright 2015 Google Inc. All Rights Reserved.",
+          "1": "BC Sans",
+          "2": "Bold",
+          "3": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0;GOOG;BCSans-Bold;2016;FL801",
+          "4": "BC Sans Bold",
+          "5": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0",
+          "6": "BCSans-Bold",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "10": "Designed by Monotype design team.",
+          "11": "http://www.google.com/get/noto/",
+          "12": "http://www.monotype.com/studio",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "14": "http://scripts.sil.org/OFL"
+        },
+        "GSUB": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "aalt",
+            "c2sc",
+            "case",
+            "ccmp",
+            "dnom",
+            "frac",
+            "lnum",
+            "locl",
+            "numr",
+            "onum",
+            "ordn",
+            "pnum",
+            "rtlm",
+            "smcp",
+            "subs",
+            "sups",
+            "tnum",
+            "zero"
+          ],
+          "lookup_count": 43
+        },
+        "GPOS": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "lookup_count": 3
+        },
+        "GDEF": {
+          "present": true,
+          "has_glyph_class_def": true,
+          "has_mark_attach_class_def": false,
+          "has_lig_caret_list": false,
+          "glyph_class_counts": {
+            "1": 1700,
+            "3": 139,
+            "2": 7
+          }
+        }
+      }
+    },
+    "BCSans-BoldItalic": {
+      "ttf": {
+        "file": "2023_01_01_BCSans-BoldItalic_2f.ttf",
+        "size_bytes": 892612,
+        "sha256": "1aec99e6f7c96fe6eff3d27cb19fa441ef849a358232d4f1eb5f3356a2b80a80",
+        "sfntVersion": "\u0000\u0001\u0000\u0000",
+        "outline_format": "glyf (TrueType/quadratic)",
+        "tables": [
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "GlyphOrder",
+          "OS/2",
+          "cmap",
+          "cvt ",
+          "fpgm",
+          "gasp",
+          "glyf",
+          "head",
+          "hhea",
+          "hmtx",
+          "loca",
+          "maxp",
+          "name",
+          "post",
+          "prep"
+        ],
+        "glyph_count": 3570,
+        "cmap_codepoint_count": 3060,
+        "has_fvar": false,
+        "head": {
+          "unitsPerEm": 1000,
+          "fontRevision": 2.0,
+          "macStyle": "0x3",
+          "xMin": -596,
+          "yMin": -389,
+          "xMax": 2780,
+          "yMax": 1067
+        },
+        "hhea": {
+          "ascent": 1069,
+          "descent": -293,
+          "lineGap": 0,
+          "advanceWidthMax": 2800
+        },
+        "OS/2": {
+          "version": 4,
+          "usWeightClass": 700,
+          "usWidthClass": 5,
+          "fsType": 0,
+          "fsSelection": "0x21",
+          "sTypoAscender": 1069,
+          "sTypoDescender": -293,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1069,
+          "usWinDescent": 293,
+          "sxHeight": 536,
+          "sCapHeight": 714,
+          "achVendID": "GOOG"
+        },
+        "post": {
+          "formatType": 2.0,
+          "italicAngle": -12.0,
+          "underlinePosition": -100,
+          "underlineThickness": 50,
+          "isFixedPitch": 0
+        },
+        "name": {
+          "0": "Copyright 2015 Google Inc. All Rights Reserved.",
+          "1": "BC Sans",
+          "2": "Bold Italic",
+          "3": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0;GOOG;BCSans-BoldItalic;2016;FL801",
+          "4": "BC Sans Bold Italic",
+          "5": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0",
+          "6": "BCSans-BoldItalic",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "10": "Designed by Monotype design team.",
+          "11": "http://www.google.com/get/noto/",
+          "12": "http://www.monotype.com/studio",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "14": "http://scripts.sil.org/OFL"
+        },
+        "GSUB": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "aalt",
+            "c2sc",
+            "case",
+            "ccmp",
+            "dnom",
+            "frac",
+            "lnum",
+            "locl",
+            "numr",
+            "onum",
+            "ordn",
+            "pnum",
+            "rtlm",
+            "smcp",
+            "subs",
+            "sups",
+            "tnum",
+            "zero"
+          ],
+          "lookup_count": 43
+        },
+        "GPOS": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "lookup_count": 3
+        },
+        "GDEF": {
+          "present": true,
+          "has_glyph_class_def": true,
+          "has_mark_attach_class_def": false,
+          "has_lig_caret_list": false,
+          "glyph_class_counts": {
+            "1": 1694,
+            "3": 140,
+            "2": 7
+          }
+        }
+      },
+      "otf": {
+        "file": "2023_01_01_BCSans-BoldItalic_2f.otf",
+        "size_bytes": 401612,
+        "sha256": "a02b917c914c6e5ab90823ac87332a3094dbe7f9a40493f270b6865f0a22dd86",
+        "sfntVersion": "OTTO",
+        "outline_format": "CFF (OpenType/cubic)",
+        "tables": [
+          "CFF ",
+          "DSIG",
+          "GDEF",
+          "GPOS",
+          "GSUB",
+          "GlyphOrder",
+          "OS/2",
+          "cmap",
+          "head",
+          "hhea",
+          "hmtx",
+          "maxp",
+          "name",
+          "post"
+        ],
+        "glyph_count": 3570,
+        "cmap_codepoint_count": 3060,
+        "has_fvar": false,
+        "head": {
+          "unitsPerEm": 1000,
+          "fontRevision": 2.0,
+          "macStyle": "0x3",
+          "xMin": -596,
+          "yMin": -389,
+          "xMax": 2780,
+          "yMax": 1067
+        },
+        "hhea": {
+          "ascent": 1069,
+          "descent": -293,
+          "lineGap": 0,
+          "advanceWidthMax": 2800
+        },
+        "OS/2": {
+          "version": 4,
+          "usWeightClass": 700,
+          "usWidthClass": 5,
+          "fsType": 0,
+          "fsSelection": "0x21",
+          "sTypoAscender": 1069,
+          "sTypoDescender": -293,
+          "sTypoLineGap": 0,
+          "usWinAscent": 1069,
+          "usWinDescent": 293,
+          "sxHeight": 536,
+          "sCapHeight": 714,
+          "achVendID": "GOOG"
+        },
+        "post": {
+          "formatType": 3.0,
+          "italicAngle": -12.0,
+          "underlinePosition": -100,
+          "underlineThickness": 50,
+          "isFixedPitch": 0
+        },
+        "name": {
+          "0": "Copyright 2015 Google Inc. All Rights Reserved.",
+          "1": "BC Sans",
+          "2": "Bold Italic",
+          "3": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0;GOOG;BCSans-BoldItalic;2016;FL801",
+          "4": "BC Sans Bold Italic",
+          "5": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0",
+          "6": "BCSans-BoldItalic",
+          "8": "Monotype Imaging Inc.",
+          "9": "Monotype Design Team",
+          "10": "Designed by Monotype design team.",
+          "11": "http://www.google.com/get/noto/",
+          "12": "http://www.monotype.com/studio",
+          "13": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an \"AS IS\" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.",
+          "14": "http://scripts.sil.org/OFL"
+        },
+        "GSUB": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "aalt",
+            "c2sc",
+            "case",
+            "ccmp",
+            "dnom",
+            "frac",
+            "lnum",
+            "locl",
+            "numr",
+            "onum",
+            "ordn",
+            "pnum",
+            "rtlm",
+            "smcp",
+            "subs",
+            "sups",
+            "tnum",
+            "zero"
+          ],
+          "lookup_count": 43
+        },
+        "GPOS": {
+          "present": true,
+          "scripts": [
+            {
+              "script": "DFLT",
+              "lang_systems": []
+            },
+            {
+              "script": "cans",
+              "lang_systems": []
+            },
+            {
+              "script": "cyrl",
+              "lang_systems": [
+                "SRB "
+              ]
+            },
+            {
+              "script": "grek",
+              "lang_systems": []
+            },
+            {
+              "script": "latn",
+              "lang_systems": [
+                "CAT ",
+                "MAH ",
+                "MOL ",
+                "NAV ",
+                "ROM "
+              ]
+            }
+          ],
+          "features": [
+            "kern",
+            "mark",
+            "mkmk"
+          ],
+          "lookup_count": 3
+        },
+        "GDEF": {
+          "present": true,
+          "has_glyph_class_def": true,
+          "has_mark_attach_class_def": false,
+          "has_lig_caret_list": false,
+          "glyph_class_counts": {
+            "1": 1694,
+            "3": 140,
+            "2": 7
+          }
+        }
+      }
+    }
+  },
+  "cmap_deltas_vs_regular_ttf": {
+    "BCSans-Light": {
+      "extra_vs_regular": 459,
+      "missing_vs_regular": 0
+    },
+    "BCSans-LightItalic": {
+      "extra_vs_regular": 15,
+      "missing_vs_regular": 0
+    },
+    "BCSans-Regular": {
+      "extra_vs_regular": 0,
+      "missing_vs_regular": 0
+    },
+    "BCSans-Italic": {
+      "extra_vs_regular": 0,
+      "missing_vs_regular": 0
+    },
+    "BCSans-Bold": {
+      "extra_vs_regular": 0,
+      "missing_vs_regular": 0
+    },
+    "BCSans-BoldItalic": {
+      "extra_vs_regular": 0,
+      "missing_vs_regular": 0
+    }
+  }
+}

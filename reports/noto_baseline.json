@@ -1,0 +1,354 @@
+{
+  "ancestry": {
+    "noto_source_commit_hint": "90ef993387c0",
+    "noto_source_commit": {
+      "sha": "90ef993387c0254a34356fbb762ccecfbb5bc5bc",
+      "date": "2017-09-15T14:31:39Z",
+      "message": "Merge branch 'master' of https://github.com/googlei18n/noto-source",
+      "url": "https://github.com/notofonts/noto-source/commit/90ef993387c0254a34356fbb762ccecfbb5bc5bc"
+    },
+    "baseline_ttf_source": "https://raw.githubusercontent.com/notofonts/noto-fonts/v2017-09-19-phase3-second/hinted/NotoSans-Regular.ttf",
+    "baseline_ttf_version": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0; ttfautohint (v1.7)"
+  },
+  "comparison": {
+    "bc_version": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0",
+    "noto_version": "Version 2.000;GOOG;noto-source:20170915:90ef993387c0; ttfautohint (v1.7)",
+    "bc_glyph_count": 3578,
+    "noto_glyph_count": 3246,
+    "bc_codepoints": 3060,
+    "noto_codepoints": 2793,
+    "shared_codepoints": 2350,
+    "added_codepoints_count": 710,
+    "removed_codepoints_count": 443,
+    "added_by_unicode_block": {
+      "Unified Canadian Aboriginal Syllabics": 640,
+      "Unified Canadian Aboriginal Syllabics Extended": 70
+    },
+    "shared_identical_outlines": 204,
+    "shared_modified_outlines_count": 2146,
+    "shared_modified_widths_count": 1,
+    "sample_modified_outlines": [
+      {
+        "cp": "U+0022",
+        "name": "QUOTATION MARK",
+        "bc_glyph": "quotedbl",
+        "noto_glyph": "quotedbl"
+      },
+      {
+        "cp": "U+0023",
+        "name": "NUMBER SIGN",
+        "bc_glyph": "numbersign",
+        "noto_glyph": "numbersign"
+      },
+      {
+        "cp": "U+0024",
+        "name": "DOLLAR SIGN",
+        "bc_glyph": "dollar",
+        "noto_glyph": "dollar"
+      },
+      {
+        "cp": "U+0025",
+        "name": "PERCENT SIGN",
+        "bc_glyph": "percent",
+        "noto_glyph": "percent"
+      },
+      {
+        "cp": "U+0026",
+        "name": "AMPERSAND",
+        "bc_glyph": "ampersand",
+        "noto_glyph": "ampersand"
+      },
+      {
+        "cp": "U+0028",
+        "name": "LEFT PARENTHESIS",
+        "bc_glyph": "parenleft",
+        "noto_glyph": "parenleft"
+      },
+      {
+        "cp": "U+0029",
+        "name": "RIGHT PARENTHESIS",
+        "bc_glyph": "parenright",
+        "noto_glyph": "parenright"
+      },
+      {
+        "cp": "U+002B",
+        "name": "PLUS SIGN",
+        "bc_glyph": "plus",
+        "noto_glyph": "plus"
+      },
+      {
+        "cp": "U+002C",
+        "name": "COMMA",
+        "bc_glyph": "comma",
+        "noto_glyph": "comma"
+      },
+      {
+        "cp": "U+0030",
+        "name": "DIGIT ZERO",
+        "bc_glyph": "zero",
+        "noto_glyph": "zero"
+      },
+      {
+        "cp": "U+0032",
+        "name": "DIGIT TWO",
+        "bc_glyph": "two",
+        "noto_glyph": "two"
+      },
+      {
+        "cp": "U+0033",
+        "name": "DIGIT THREE",
+        "bc_glyph": "three",
+        "noto_glyph": "three"
+      },
+      {
+        "cp": "U+0034",
+        "name": "DIGIT FOUR",
+        "bc_glyph": "four",
+        "noto_glyph": "four"
+      },
+      {
+        "cp": "U+0035",
+        "name": "DIGIT FIVE",
+        "bc_glyph": "five",
+        "noto_glyph": "five"
+      },
+      {
+        "cp": "U+0036",
+        "name": "DIGIT SIX",
+        "bc_glyph": "six",
+        "noto_glyph": "six"
+      },
+      {
+        "cp": "U+0038",
+        "name": "DIGIT EIGHT",
+        "bc_glyph": "eight",
+        "noto_glyph": "eight"
+      },
+      {
+        "cp": "U+0039",
+        "name": "DIGIT NINE",
+        "bc_glyph": "nine",
+        "noto_glyph": "nine"
+      },
+      {
+        "cp": "U+003B",
+        "name": "SEMICOLON",
+        "bc_glyph": "semicolon",
+        "noto_glyph": "semicolon"
+      },
+      {
+        "cp": "U+003C",
+        "name": "LESS-THAN SIGN",
+        "bc_glyph": "less",
+        "noto_glyph": "less"
+      },
+      {
+        "cp": "U+003D",
+        "name": "EQUALS SIGN",
+        "bc_glyph": "equal",
+        "noto_glyph": "equal"
+      },
+      {
+        "cp": "U+003E",
+        "name": "GREATER-THAN SIGN",
+        "bc_glyph": "greater",
+        "noto_glyph": "greater"
+      },
+      {
+        "cp": "U+003F",
+        "name": "QUESTION MARK",
+        "bc_glyph": "question",
+        "noto_glyph": "question"
+      },
+      {
+        "cp": "U+0040",
+        "name": "COMMERCIAL AT",
+        "bc_glyph": "at",
+        "noto_glyph": "at"
+      },
+      {
+        "cp": "U+0041",
+        "name": "LATIN CAPITAL LETTER A",
+        "bc_glyph": "A",
+        "noto_glyph": "A"
+      },
+      {
+        "cp": "U+0042",
+        "name": "LATIN CAPITAL LETTER B",
+        "bc_glyph": "B",
+        "noto_glyph": "B"
+      },
+      {
+        "cp": "U+0043",
+        "name": "LATIN CAPITAL LETTER C",
+        "bc_glyph": "C",
+        "noto_glyph": "C"
+      },
+      {
+        "cp": "U+0044",
+        "name": "LATIN CAPITAL LETTER D",
+        "bc_glyph": "D",
+        "noto_glyph": "D"
+      },
+      {
+        "cp": "U+0045",
+        "name": "LATIN CAPITAL LETTER E",
+        "bc_glyph": "E",
+        "noto_glyph": "E"
+      },
+      {
+        "cp": "U+0046",
+        "name": "LATIN CAPITAL LETTER F",
+        "bc_glyph": "F",
+        "noto_glyph": "F"
+      },
+      {
+        "cp": "U+0047",
+        "name": "LATIN CAPITAL LETTER G",
+        "bc_glyph": "G",
+        "noto_glyph": "G"
+      },
+      {
+        "cp": "U+0048",
+        "name": "LATIN CAPITAL LETTER H",
+        "bc_glyph": "H",
+        "noto_glyph": "H"
+      },
+      {
+        "cp": "U+0049",
+        "name": "LATIN CAPITAL LETTER I",
+        "bc_glyph": "I",
+        "noto_glyph": "I"
+      },
+      {
+        "cp": "U+004A",
+        "name": "LATIN CAPITAL LETTER J",
+        "bc_glyph": "J",
+        "noto_glyph": "J"
+      },
+      {
+        "cp": "U+004B",
+        "name": "LATIN CAPITAL LETTER K",
+        "bc_glyph": "K",
+        "noto_glyph": "K"
+      },
+      {
+        "cp": "U+004D",
+        "name": "LATIN CAPITAL LETTER M",
+        "bc_glyph": "M",
+        "noto_glyph": "M"
+      },
+      {
+        "cp": "U+004E",
+        "name": "LATIN CAPITAL LETTER N",
+        "bc_glyph": "N",
+        "noto_glyph": "N"
+      },
+      {
+        "cp": "U+004F",
+        "name": "LATIN CAPITAL LETTER O",
+        "bc_glyph": "O",
+        "noto_glyph": "O"
+      },
+      {
+        "cp": "U+0050",
+        "name": "LATIN CAPITAL LETTER P",
+        "bc_glyph": "P",
+        "noto_glyph": "P"
+      },
+      {
+        "cp": "U+0051",
+        "name": "LATIN CAPITAL LETTER Q",
+        "bc_glyph": "Q",
+        "noto_glyph": "Q"
+      },
+      {
+        "cp": "U+0052",
+        "name": "LATIN CAPITAL LETTER R",
+        "bc_glyph": "R",
+        "noto_glyph": "R"
+      }
+    ],
+    "sample_modified_widths": [
+      {
+        "cp": "U+2060",
+        "char": "⁠",
+        "bc_glyph": "uni2060",
+        "bc_w": 0,
+        "noto_w": 600
+      }
+    ],
+    "vertical_metrics": {
+      "bc": {
+        "hhea_ascent": 1069,
+        "hhea_descent": -293,
+        "typo_ascender": 1069,
+        "typo_descender": -293,
+        "win_ascent": 1069,
+        "win_descent": 293
+      },
+      "noto": {
+        "hhea_ascent": 1069,
+        "hhea_descent": -293,
+        "typo_ascender": 1069,
+        "typo_descender": -293,
+        "win_ascent": 1069,
+        "win_descent": 293
+      }
+    },
+    "gsub_features": {
+      "bc": [
+        "aalt",
+        "c2sc",
+        "case",
+        "ccmp",
+        "dnom",
+        "frac",
+        "lnum",
+        "locl",
+        "numr",
+        "onum",
+        "ordn",
+        "pnum",
+        "rtlm",
+        "smcp",
+        "subs",
+        "sups",
+        "tnum",
+        "zero"
+      ],
+      "noto": [
+        "aalt",
+        "c2sc",
+        "case",
+        "ccmp",
+        "dnom",
+        "frac",
+        "lnum",
+        "locl",
+        "numr",
+        "onum",
+        "ordn",
+        "pnum",
+        "rtlm",
+        "smcp",
+        "subs",
+        "sups",
+        "tnum",
+        "zero"
+      ]
+    },
+    "gpos_features": {
+      "bc": [
+        "kern",
+        "mark",
+        "mkmk"
+      ],
+      "noto": [
+        "kern",
+        "mark",
+        "mkmk"
+      ]
+    }
+  }
+}
