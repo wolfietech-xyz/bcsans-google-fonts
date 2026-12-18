@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="daggerdbl" format="2">
+  <advance width="462"/>
+  <unicode hex="2021"/>
+  <outline>
+    <contour>
+      <point x="139" y="0" type="line"/>
+      <point x="195" y="194" type="line"/>
+      <point x="33" y="184" type="line"/>
+      <point x="45" y="240" type="line"/>
+      <point x="204" y="232" type="line"/>
+      <point x="222" y="384" type="line"/>
+      <point x="266" y="528" type="line"/>
+      <point x="104" y="519" type="line"/>
+      <point x="116" y="576" type="line"/>
+      <point x="274" y="566" type="line"/>
+      <point x="300" y="760" type="line"/>
+      <point x="367" y="760" type="line"/>
+      <point x="311" y="566" type="line"/>
+      <point x="473" y="576" type="line"/>
+      <point x="460" y="519" type="line"/>
+      <point x="302" y="528" type="line"/>
+      <point x="285" y="384" type="line"/>
+      <point x="240" y="232" type="line"/>
+      <point x="402" y="240" type="line"/>
+      <point x="390" y="184" type="line"/>
+      <point x="232" y="194" type="line"/>
+      <point x="206" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 5
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>a8e085ff6b5277f7f3617e18cd3211432d28c715f002d43dd9af95b3d104fff9bd7a0d4cf24a48c9ad710a816e8330a25beeeb5b1ec523fec6bc5eaa32850e30</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

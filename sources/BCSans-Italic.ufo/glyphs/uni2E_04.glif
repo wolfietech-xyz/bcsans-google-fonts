@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2E04" format="2">
+  <advance width="500"/>
+  <unicode hex="2E04"/>
+  <outline>
+    <contour>
+      <point x="123" y="276" type="line"/>
+      <point x="123" y="590" type="line"/>
+      <point x="341" y="714" type="line"/>
+      <point x="367" y="668" type="line"/>
+      <point x="176" y="561" type="line"/>
+      <point x="176" y="276" type="line"/>
+    </contour>
+    <contour>
+      <point x="306" y="409" type="qcurve"/>
+      <point x="286" y="409"/>
+      <point x="262" y="435"/>
+      <point x="262" y="461" type="qcurve"/>
+      <point x="262" y="486"/>
+      <point x="286" y="512"/>
+      <point x="306" y="512" type="qcurve"/>
+      <point x="351" y="512"/>
+      <point x="351" y="461" type="qcurve"/>
+      <point x="351" y="409"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  2
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  2 26
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+12 6 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+5 0 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+14 9 13
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 9 234 9 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 9 25 9 41 9 57 9 73 9 89 9 105 9 121 9 137 9 153 9 169 9 185 9 201 9 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>42669f027f238106b008247214c31b95ed37e9871095a5f72ec4ece397f4d4d985a48b1d58224d5afed64b44a7565982182f7c82f213329f8ef97a5dc0914bb9</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

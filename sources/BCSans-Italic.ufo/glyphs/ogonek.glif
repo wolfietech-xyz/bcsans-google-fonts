@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonek" format="2">
+  <advance width="244"/>
+  <unicode hex="02DB"/>
+  <outline>
+    <contour>
+      <point x="46" y="-217" type="qcurve"/>
+      <point x="8" y="-217"/>
+      <point x="-43" y="-178"/>
+      <point x="-43" y="-137" type="qcurve"/>
+      <point x="-43" y="-90"/>
+      <point x="16" y="-28"/>
+      <point x="61" y="0" type="qcurve"/>
+      <point x="122" y="0" type="line"/>
+      <point x="102" y="-16"/>
+      <point x="59" y="-54"/>
+      <point x="29" y="-100"/>
+      <point x="29" y="-126" type="qcurve"/>
+      <point x="29" y="-159"/>
+      <point x="62" y="-159" type="qcurve"/>
+      <point x="72" y="-159"/>
+      <point x="93" y="-156"/>
+      <point x="102" y="-155" type="qcurve"/>
+      <point x="102" y="-210" type="line"/>
+      <point x="89" y="-214"/>
+      <point x="60" y="-217"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+13 0 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+13
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+16
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+16
+MDAP[1]	/* MoveDirectAbsPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+11 3 13
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 27 values pushed */
+6 11 22 11 38 11 54 11 70 11 86 11 102 11 118 11 134 11 150 11 166 11 182 11 198 11 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 11 229 11 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>3e8470ad6d2343e31895d6451e8fd4eba30b453809debaa6a38bcfc72fdebeaff072010b13f3df05e290cf5c7df632f29aae50f1e6229d7d0112c4e3eb75d614</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

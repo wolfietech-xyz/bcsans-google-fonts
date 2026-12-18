@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni02FE" format="2">
+  <advance width="484"/>
+  <unicode hex="02FE"/>
+  <outline>
+    <contour>
+      <point x="-26" y="-194" type="line"/>
+      <point x="-26" y="-46" type="line"/>
+      <point x="21" y="-46" type="line"/>
+      <point x="21" y="-146" type="line"/>
+      <point x="346" y="-146" type="line"/>
+      <point x="346" y="-194" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+3 0 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+3 0 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w484l-26-194l-26-46l21-46l21-146l346-146l346-194|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

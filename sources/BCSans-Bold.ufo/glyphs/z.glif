@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="z" format="2">
+  <advance width="488"/>
+  <unicode hex="007A"/>
+  <anchor x="235" y="536" name="Anchor-0"/>
+  <anchor x="430" y="536" name="Anchor-1"/>
+  <anchor x="242" y="0" name="Anchor-2"/>
+  <anchor x="0" y="0" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="458" y="0" type="line"/>
+      <point x="27" y="0" type="line"/>
+      <point x="27" y="88" type="line"/>
+      <point x="280" y="432" type="line"/>
+      <point x="42" y="432" type="line"/>
+      <point x="42" y="546" type="line"/>
+      <point x="449" y="546" type="line"/>
+      <point x="449" y="449" type="line"/>
+      <point x="203" y="114" type="line"/>
+      <point x="458" y="114" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+14
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  5
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  5 24
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+14
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 20
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+5
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+3
+MDRP[11100]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+0
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+8
+MDRP[11100]	/* MoveDirectRelPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w488l458+0l27+0l27+88l280+432l42+432l42+546l449+546l449+449l203+114l458+114|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

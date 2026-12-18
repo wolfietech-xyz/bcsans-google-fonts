@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFE21" format="2">
+  <unicode hex="FE21"/>
+  <anchor x="0" y="536" name="_Anchor-0"/>
+  <anchor x="0" y="536" name="_Anchor-5"/>
+  <outline>
+    <contour>
+      <point x="0" y="785" type="line"/>
+      <point x="157" y="785"/>
+      <point x="358" y="684"/>
+      <point x="398" y="587" type="qcurve"/>
+      <point x="298" y="587" type="line"/>
+      <point x="260" y="630"/>
+      <point x="112" y="686"/>
+      <point x="0" y="686" type="qcurve"/>
+      <point x="-5" y="686" type="line"/>
+      <point x="-5" y="785" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+0 7 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+3 8 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0l0+785o157+785o358+684q398+587l298+587o260+630o112+686q0+686l-5+686l-5+785|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

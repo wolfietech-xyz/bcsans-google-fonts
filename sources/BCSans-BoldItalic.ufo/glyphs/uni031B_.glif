@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni031B" format="2">
+  <unicode hex="031B"/>
+  <anchor x="-17" y="617" name="_Anchor-1"/>
+  <anchor x="-17" y="617" name="_Anchor-6"/>
+  <outline>
+    <contour>
+      <point x="-45" y="529" type="qcurve"/>
+      <point x="-26" y="628" type="line"/>
+      <point x="25" y="634"/>
+      <point x="69" y="696"/>
+      <point x="79" y="760" type="qcurve"/>
+      <point x="227" y="760" type="line"/>
+      <point x="232" y="748" type="line"/>
+      <point x="214" y="689"/>
+      <point x="147" y="594"/>
+      <point x="36" y="534"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+6 0 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0q-45+529l-26+628o25+634o69+696q79+760l227+760l232+748o214+689o147+594o36+534|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

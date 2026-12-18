@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclam.sc" format="2">
+  <advance width="198"/>
+  <outline>
+    <contour>
+      <point x="68" y="566" type="line"/>
+      <point x="130" y="566" type="line"/>
+      <point x="122" y="153" type="line"/>
+      <point x="76" y="153" type="line"/>
+    </contour>
+    <contour>
+      <point x="60" y="33" type="qcurve"/>
+      <point x="60" y="76"/>
+      <point x="98" y="76" type="qcurve"/>
+      <point x="138" y="76"/>
+      <point x="138" y="33" type="qcurve"/>
+      <point x="138" y="-8"/>
+      <point x="98" y="-8" type="qcurve"/>
+      <point x="60" y="-8"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  10
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  10 5
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+6
+MDRP[11100]	/* MoveDirectRelPt */
+NPUSHW[ ]	/* 27 values pushed */
+7 6 23 6 39 6 55 6 71 6 87 6 103 6 119 6 135 6 151 6 167 6 183 6 199 6 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+214 6 230 6 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+8 4 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 27 values pushed */
+6 8 22 8 38 8 54 8 70 8 86 8 102 8 118 8 134 8 150 8 166 8 182 8 198 8 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 8 229 8 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w198l68+566l130+566l122+153l76+153|q60+33o60+76q98+76o138+76q138+33o138-8q98-8o60-8|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

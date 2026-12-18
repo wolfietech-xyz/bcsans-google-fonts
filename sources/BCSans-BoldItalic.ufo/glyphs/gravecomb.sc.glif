@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb.sc" format="2">
+  <anchor x="289" y="572" name="_Anchor-0"/>
+  <anchor x="235" y="789" name="Anchor-4"/>
+  <anchor x="289" y="572" name="_Anchor-4"/>
+  <anchor x="0" y="0" name="Anchor-5"/>
+  <anchor x="0" y="0" name="Anchor-6"/>
+  <anchor x="0" y="0" name="Anchor-7"/>
+  <outline>
+    <contour>
+      <point x="366" y="643" type="line"/>
+      <point x="346" y="663"/>
+      <point x="300" y="716"/>
+      <point x="260" y="770"/>
+      <point x="248" y="793" type="qcurve"/>
+      <point x="248" y="803" type="line"/>
+      <point x="400" y="803" type="line"/>
+      <point x="408" y="769"/>
+      <point x="437" y="692"/>
+      <point x="456" y="655" type="qcurve"/>
+      <point x="456" y="643" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+6 0 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+9 4 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0l366+643o346+663o300+716o260+770q248+793l248+803l400+803o408+769o437+692q456+655l456+643|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

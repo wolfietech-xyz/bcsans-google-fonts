@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2E04" format="2">
+  <advance width="500"/>
+  <unicode hex="2E04"/>
+  <outline>
+    <contour>
+      <point x="126" y="276" type="line"/>
+      <point x="126" y="593" type="line"/>
+      <point x="352" y="714" type="line"/>
+      <point x="372" y="675" type="line"/>
+      <point x="170" y="568" type="line"/>
+      <point x="170" y="276" type="line"/>
+    </contour>
+    <contour>
+      <point x="296" y="415" type="qcurve"/>
+      <point x="254" y="415"/>
+      <point x="254" y="464" type="qcurve"/>
+      <point x="254" y="513"/>
+      <point x="296" y="513" type="qcurve"/>
+      <point x="336" y="513"/>
+      <point x="336" y="464" type="qcurve"/>
+      <point x="336" y="415"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  2
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  2 13
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+10 6 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+5 0 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+12 8 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 8 234 8 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 8 25 8 41 8 57 8 73 8 89 8 105 8 121 8 137 8 153 8 169 8 185 8 201 8 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w500l126+276l126+593l352+714l372+675l170+568l170+276|q296+415o254+415q254+464o254+513q296+513o336+513q336+464o336+415|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

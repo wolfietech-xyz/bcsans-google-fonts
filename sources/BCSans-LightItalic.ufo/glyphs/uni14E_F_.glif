@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni14EF" format="2">
+  <advance width="560"/>
+  <unicode hex="14EF"/>
+  <outline>
+    <contour>
+      <point x="74" y="0" type="line"/>
+      <point x="139" y="305" type="line"/>
+      <point x="192" y="305" type="line"/>
+      <point x="296" y="305"/>
+      <point x="451" y="373"/>
+      <point x="554" y="517"/>
+      <point x="578" y="630" type="qcurve"/>
+      <point x="596" y="714" type="line"/>
+      <point x="648" y="714" type="line"/>
+      <point x="627" y="617" type="line"/>
+      <point x="601" y="496"/>
+      <point x="482" y="336"/>
+      <point x="307" y="257"/>
+      <point x="196" y="257" type="qcurve"/>
+      <point x="181" y="257" type="line"/>
+      <point x="126" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  7
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  7 13
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 5
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+2 13 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>82f09fb53efa2c8cfaf1211b0800d0cd4d3201a5ccdacde9bd72cd075999a3f397a94e7f9e6156eec7d191501ab0d5859ab2f854b339542367f65f7b3da5d7b1</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

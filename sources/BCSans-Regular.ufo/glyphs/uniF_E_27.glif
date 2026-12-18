@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFE27" format="2">
+  <unicode hex="FE27"/>
+  <anchor x="0" y="0" name="_Anchor-2"/>
+  <anchor x="0" y="0" name="_Anchor-4"/>
+  <outline>
+    <contour>
+      <point x="-323" y="-66" type="line"/>
+      <point x="-299" y="-102"/>
+      <point x="-223" y="-148"/>
+      <point x="-136" y="-173"/>
+      <point x="-45" y="-182"/>
+      <point x="-5" y="-182" type="qcurve"/>
+      <point x="0" y="-182" type="line"/>
+      <point x="0" y="-254" type="line"/>
+      <point x="-5" y="-254" type="line"/>
+      <point x="-70" y="-254"/>
+      <point x="-188" y="-233"/>
+      <point x="-289" y="-187"/>
+      <point x="-368" y="-116"/>
+      <point x="-393" y="-66" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+6 7 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+6 13 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0l-323-66o-299-102o-223-148o-136-173o-45-182q-5-182l0-182l0-254l-5-254o-70-254o-188-233o-289-187o-368-116q-393-66|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

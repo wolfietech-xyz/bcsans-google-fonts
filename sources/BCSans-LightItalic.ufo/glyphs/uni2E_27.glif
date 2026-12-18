@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2E27" format="2">
+  <advance width="1000"/>
+  <unicode hex="2E27"/>
+  <outline>
+    <contour>
+      <point x="212" y="193" type="line"/>
+      <point x="212" y="241" type="line"/>
+      <point x="498" y="241" type="line"/>
+      <point x="545" y="241"/>
+      <point x="633" y="244"/>
+      <point x="702" y="263"/>
+      <point x="743" y="310"/>
+      <point x="743" y="354" type="qcurve"/>
+      <point x="743" y="398"/>
+      <point x="702" y="445"/>
+      <point x="633" y="464"/>
+      <point x="545" y="467"/>
+      <point x="498" y="467" type="qcurve"/>
+      <point x="212" y="467" type="line"/>
+      <point x="212" y="515" type="line"/>
+      <point x="498" y="515" type="line"/>
+      <point x="550" y="515"/>
+      <point x="654" y="509"/>
+      <point x="738" y="480"/>
+      <point x="789" y="414"/>
+      <point x="789" y="354" type="qcurve"/>
+      <point x="789" y="294"/>
+      <point x="739" y="228"/>
+      <point x="654" y="199"/>
+      <point x="551" y="193"/>
+      <point x="498" y="193" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+1 0 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+15 12 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+20 7 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 7 234 7 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 7 25 7 41 7 57 7 73 7 89 7 105 7 121 7 137 7 153 7 169 7 185 7 201 7 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>ddd7a7398f2a61db5da227711a47772487ed602fac1804a4aaa93326f6a1ad6721ed8bde1c24bd1faee9cc9da13e20687edb0b503ed9d19d6e6065e9dde6c730</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

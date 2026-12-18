@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA70B" format="2">
+  <advance width="418"/>
+  <unicode hex="A70B"/>
+  <outline>
+    <contour>
+      <point x="274" y="0" type="line"/>
+      <point x="274" y="688" type="line"/>
+      <point x="340" y="688" type="line"/>
+      <point x="340" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="130" y="144" type="qcurve"/>
+      <point x="108" y="144"/>
+      <point x="78" y="172"/>
+      <point x="78" y="200" type="qcurve"/>
+      <point x="78" y="229"/>
+      <point x="108" y="256"/>
+      <point x="130" y="256" type="qcurve"/>
+      <point x="151" y="256"/>
+      <point x="182" y="229"/>
+      <point x="182" y="200" type="qcurve"/>
+      <point x="182" y="172"/>
+      <point x="151" y="144"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 6
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+10 4 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+13 7 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+3 0 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 27 values pushed */
+6 13 22 13 38 13 54 13 70 13 86 13 102 13 118 13 134 13 150 13 166 13 182 13 198 13 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 13 229 13 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w418l274+0l274+688l340+688l340+0|q130+144o108+144o78+172q78+200o78+229o108+256q130+256o151+256o182+229q182+200o182+172o151+144|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

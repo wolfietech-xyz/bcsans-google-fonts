@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA772" format="2">
+  <advance width="458"/>
+  <unicode hex="A772"/>
+  <anchor x="129" y="760" name="Anchor-0"/>
+  <anchor x="202" y="760" name="Anchor-1"/>
+  <anchor x="129" y="0" name="Anchor-2"/>
+  <anchor x="129" y="268" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="179" y="760" type="line"/>
+      <point x="326" y="760" type="line"/>
+      <point x="189" y="115" type="line"/>
+      <point x="234" y="115" type="line"/>
+      <point x="314" y="270" type="line"/>
+      <point x="405" y="270" type="line"/>
+      <point x="325" y="115" type="line"/>
+      <point x="428" y="115" type="line"/>
+      <point x="403" y="0" type="line"/>
+      <point x="265" y="0" type="line"/>
+      <point x="184" y="-157" type="line"/>
+      <point x="93" y="-157" type="line"/>
+      <point x="174" y="0" type="line"/>
+      <point x="18" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  8
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  8 20
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  12
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  12 20
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+2
+MDRP[11100]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+6
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+7
+MDRP[10000]	/* MoveDirectRelPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w458l179+760l326+760l189+115l234+115l314+270l405+270l325+115l428+115l403+0l265+0l184-157l93-157l174+0l18+0|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

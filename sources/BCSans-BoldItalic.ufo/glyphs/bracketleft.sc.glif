@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bracketleft.sc" format="2">
+  <advance width="297"/>
+  <outline>
+    <contour>
+      <point x="-18" y="-137" type="line"/>
+      <point x="138" y="599" type="line"/>
+      <point x="349" y="599" type="line"/>
+      <point x="328" y="501" type="line"/>
+      <point x="238" y="501" type="line"/>
+      <point x="123" y="-39" type="line"/>
+      <point x="212" y="-39" type="line"/>
+      <point x="192" y="-137" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+5 7 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+2 3 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+2 0 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w297l-18-137l138+599l349+599l328+501l238+501l123-39l212-39l192-137|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

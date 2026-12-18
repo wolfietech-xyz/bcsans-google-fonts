@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni213A" format="2">
+  <advance width="936"/>
+  <unicode hex="213A"/>
+  <anchor x="52" y="362" name="Anchor-0"/>
+  <anchor x="52" y="726" name="Anchor-1"/>
+  <anchor x="936" y="362" name="Anchor-2"/>
+  <anchor x="0" y="0" name="Anchor-3"/>
+  <outline>
+    <component base="Q" xScale="0.0" xyScale="1.0" yxScale="-0.99993896484375" yScale="0.0" xOffset="766" yOffset="-22" identifier="component0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>component0</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+      </dict>
+      <key>public.truetype.overlap</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

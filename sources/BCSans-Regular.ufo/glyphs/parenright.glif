@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenright" format="2">
+  <advance width="300"/>
+  <unicode hex="0029"/>
+  <outline>
+    <contour>
+      <point x="260" y="274" type="qcurve"/>
+      <point x="260" y="153"/>
+      <point x="189" y="-70"/>
+      <point x="113" y="-158" type="qcurve"/>
+      <point x="31" y="-158" type="line"/>
+      <point x="100" y="-64"/>
+      <point x="171" y="158"/>
+      <point x="171" y="275" type="qcurve"/>
+      <point x="171" y="395"/>
+      <point x="100" y="620"/>
+      <point x="30" y="714" type="qcurve"/>
+      <point x="113" y="714" type="line"/>
+      <point x="189" y="623"/>
+      <point x="260" y="397"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  10
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  10 12
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+0 7 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 7 234 7 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 7 25 7 41 7 57 7 73 7 89 7 105 7 121 7 137 7 153 7 169 7 185 7 201 7 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w300q260+274o260+153o189-70q113-158l31-158o100-64o171+158q171+275o171+395o100+620q30+714l113+714o189+623o260+397|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

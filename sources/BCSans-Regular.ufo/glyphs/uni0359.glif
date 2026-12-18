@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0359" format="2">
+  <unicode hex="0359"/>
+  <anchor x="0" y="0" name="_Anchor-2"/>
+  <anchor x="2" y="-240" name="Anchor-4"/>
+  <anchor x="0" y="0" name="_Anchor-4"/>
+  <outline>
+    <contour>
+      <point x="-35" y="-38" type="line"/>
+      <point x="35" y="-38" type="line"/>
+      <point x="22" y="-108" type="line"/>
+      <point x="84" y="-74" type="line"/>
+      <point x="106" y="-140" type="line"/>
+      <point x="36" y="-150" type="line"/>
+      <point x="87" y="-198" type="line"/>
+      <point x="31" y="-240" type="line"/>
+      <point x="0" y="-176" type="line"/>
+      <point x="-31" y="-240" type="line"/>
+      <point x="-87" y="-198" type="line"/>
+      <point x="-36" y="-150" type="line"/>
+      <point x="-106" y="-140" type="line"/>
+      <point x="-84" y="-74" type="line"/>
+      <point x="-22" y="-108" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDAP[1]	/* MoveDirectAbsPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+4 12 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+2 12 4
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+PUSHW[ ]	/* 3 values pushed */
+8 12 4
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+PUSHW[ ]	/* 3 values pushed */
+14 12 4
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0l-35-38l35-38l22-108l84-74l106-140l36-150l87-198l31-240l0-176l-31-240l-87-198l-36-150l-106-140l-84-74l-22-108|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

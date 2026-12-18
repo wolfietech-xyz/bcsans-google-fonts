@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotereversed" format="2">
+  <advance width="152"/>
+  <unicode hex="201B"/>
+  <outline>
+    <contour>
+      <point x="161" y="469" type="line"/>
+      <point x="145" y="524"/>
+      <point x="122" y="655"/>
+      <point x="118" y="706" type="qcurve"/>
+      <point x="124" y="714" type="line"/>
+      <point x="177" y="714" type="line"/>
+      <point x="178" y="657"/>
+      <point x="193" y="525"/>
+      <point x="201" y="469" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  4
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  4 13
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w152l161+469o145+524o122+655q118+706l124+714l177+714o178+657o193+525q201+469|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

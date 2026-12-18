@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="grave" format="2">
+  <advance width="252"/>
+  <unicode hex="0060"/>
+  <anchor x="220" y="534" name="_Anchor-0"/>
+  <anchor x="220" y="534" name="_Anchor-4"/>
+  <outline>
+    <contour>
+      <point x="250" y="606" type="line"/>
+      <point x="233" y="624"/>
+      <point x="192" y="680"/>
+      <point x="156" y="736"/>
+      <point x="146" y="756" type="qcurve"/>
+      <point x="146" y="766" type="line"/>
+      <point x="208" y="766" type="line"/>
+      <point x="221" y="728"/>
+      <point x="266" y="646"/>
+      <point x="284" y="618" type="qcurve"/>
+      <point x="284" y="606" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+6 0 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+9 4 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w252l250+606o233+624o192+680o156+736q146+756l146+766l208+766o221+728o266+646q284+618l284+606|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

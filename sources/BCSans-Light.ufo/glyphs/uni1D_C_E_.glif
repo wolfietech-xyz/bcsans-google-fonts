@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DCE" format="2">
+  <unicode hex="1DCE"/>
+  <anchor x="-268" y="532" name="_Anchor-0"/>
+  <anchor x="0" y="0" name="Anchor-4"/>
+  <anchor x="-267" y="774" name="Anchor-5"/>
+  <anchor x="-268" y="532" name="_Anchor-5"/>
+  <anchor x="0" y="0" name="Anchor-6"/>
+  <anchor x="0" y="0" name="Anchor-7"/>
+  <outline>
+    <contour>
+      <point x="-242" y="676" type="qcurve"/>
+      <point x="-242" y="731"/>
+      <point x="-294" y="731" type="qcurve"/>
+      <point x="-308" y="731"/>
+      <point x="-333" y="727"/>
+      <point x="-342" y="724" type="qcurve"/>
+      <point x="-342" y="766" type="line"/>
+      <point x="-332" y="769"/>
+      <point x="-304" y="774"/>
+      <point x="-286" y="774" type="qcurve"/>
+      <point x="-246" y="774"/>
+      <point x="-194" y="728"/>
+      <point x="-194" y="684" type="qcurve"/>
+      <point x="-194" y="646"/>
+      <point x="-244" y="574"/>
+      <point x="-292" y="540" type="qcurve"/>
+      <point x="-324" y="552" type="line"/>
+      <point x="-290" y="581"/>
+      <point x="-242" y="642"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+9 2 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+12 0 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 0 234 0 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 0 25 0 41 0 57 0 73 0 89 0 105 0 121 0 137 0 153 0 169 0 185 0 201 0 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>54ab8863a3e1fe3e0e0b51b1aecbb921a82e163b578d59b2382344497bc5764ebe631439cdfb0db56b6e2e8bd75b55b8e45fa31134ed68534b9d47147f8aa5e5</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

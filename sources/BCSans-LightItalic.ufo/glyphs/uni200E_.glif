@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni200E" format="2">
+  <unicode hex="200E"/>
+  <outline>
+    <contour>
+      <point x="-20" y="-133" type="line"/>
+      <point x="-20" y="602" type="line"/>
+      <point x="141" y="602" type="line"/>
+      <point x="77" y="663" type="line"/>
+      <point x="104" y="690" type="line"/>
+      <point x="212" y="583" type="line"/>
+      <point x="104" y="476" type="line"/>
+      <point x="77" y="502" type="line"/>
+      <point x="141" y="563" type="line"/>
+      <point x="20" y="563" type="line"/>
+      <point x="20" y="-133" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+2 8 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+10 0 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0l-20-133l-20+602l141+602l77+663l104+690l212+583l104+476l77+502l141+563l20+563l20-133|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

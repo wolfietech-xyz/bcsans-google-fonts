@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="n.sc" format="2">
+  <advance width="561"/>
+  <anchor x="342" y="565" name="Anchor-0"/>
+  <anchor x="601" y="565" name="Anchor-1"/>
+  <anchor x="220" y="0" name="Anchor-2"/>
+  <anchor x="0" y="0" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="23" y="0" type="line"/>
+      <point x="142" y="566" type="line"/>
+      <point x="200" y="566" type="line"/>
+      <point x="392" y="86" type="line"/>
+      <point x="394" y="86" type="line"/>
+      <point x="398" y="112"/>
+      <point x="414" y="200"/>
+      <point x="423" y="242" type="qcurve"/>
+      <point x="492" y="566" type="line"/>
+      <point x="546" y="566" type="line"/>
+      <point x="427" y="0" type="line"/>
+      <point x="369" y="0" type="line"/>
+      <point x="176" y="481" type="line"/>
+      <point x="174" y="481" type="line"/>
+      <point x="170" y="454"/>
+      <point x="155" y="364"/>
+      <point x="145" y="320" type="qcurve"/>
+      <point x="77" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 5
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  10
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  10 5
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+3
+MDRP[11100]	/* MoveDirectRelPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>8cccb938f88206b1362946f5078b99c6a7a7fc49cca7ff289a1bc41f5a15d0a444176a0c12334ea36accd76464f99c2861b87e9b0197aba8a5346b10dec2a967</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

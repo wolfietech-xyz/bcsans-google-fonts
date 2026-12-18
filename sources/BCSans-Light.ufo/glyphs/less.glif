@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less" format="2">
+  <advance width="571"/>
+  <unicode hex="003C"/>
+  <outline>
+    <contour>
+      <point x="518" y="127" type="line"/>
+      <point x="53" y="338" type="line"/>
+      <point x="53" y="372" type="line"/>
+      <point x="518" y="597" type="line"/>
+      <point x="518" y="545" type="line"/>
+      <point x="117" y="357" type="line"/>
+      <point x="518" y="179" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+3 0 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+5 0 3
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w571l518+127l53+338l53+372l518+597l518+545l117+357l518+179|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

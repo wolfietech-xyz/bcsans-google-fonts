@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="semicolon" format="2">
+  <advance width="233"/>
+  <unicode hex="003B"/>
+  <outline>
+    <contour>
+      <point x="154" y="442" type="qcurve"/>
+      <point x="116" y="442"/>
+      <point x="116" y="479" type="qcurve"/>
+      <point x="116" y="502"/>
+      <point x="142" y="541"/>
+      <point x="170" y="541" type="qcurve"/>
+      <point x="205" y="541"/>
+      <point x="205" y="504" type="qcurve"/>
+      <point x="205" y="482"/>
+      <point x="180" y="442"/>
+    </contour>
+    <contour>
+      <point x="-47" y="-129" type="line"/>
+      <point x="-16" y="-63"/>
+      <point x="36" y="62"/>
+      <point x="55" y="116" type="qcurve"/>
+      <point x="116" y="116" type="line"/>
+      <point x="119" y="104" type="line"/>
+      <point x="96" y="50"/>
+      <point x="31" y="-76"/>
+      <point x="-2" y="-129" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  5
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  5 9
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDRP[11100]	/* MoveDirectRelPt */
+NPUSHW[ ]	/* 5 values pushed */
+217 0 233 0 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+8 0 24 0 40 0 56 0 72 0 88 0 104 0 120 0 136 0 152 0 168 0 184 0 200 0 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+7 2 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 2 234 2 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 2 25 2 41 2 57 2 73 2 89 2 105 2 121 2 137 2 153 2 169 2 185 2 201 2 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>281d6eaf1356c50c0e1579bea64dc24fcb351c1e197c0c81b1bc8e1efb44af9cf9d275e5cd7652baeff38f9b5536b186e97785c52f262e3a8c1522f5a166bc98</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

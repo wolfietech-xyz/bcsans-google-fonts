@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breveacutecomb" format="2">
+  <outline>
+    <contour>
+      <point x="-261" y="733" type="line"/>
+      <point x="-261" y="742" type="line"/>
+      <point x="-242" y="761"/>
+      <point x="-198" y="819"/>
+      <point x="-181" y="844" type="qcurve"/>
+      <point x="-75" y="844" type="line"/>
+      <point x="-75" y="839" type="line"/>
+      <point x="-86" y="826"/>
+      <point x="-131" y="786"/>
+      <point x="-182" y="746"/>
+      <point x="-200" y="733" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="-225" y="606" type="qcurve"/>
+      <point x="-303" y="606"/>
+      <point x="-373" y="694"/>
+      <point x="-373" y="771" type="qcurve"/>
+      <point x="-301" y="771" type="line"/>
+      <point x="-301" y="733"/>
+      <point x="-265" y="688"/>
+      <point x="-218" y="688" type="qcurve"/>
+      <point x="-171" y="688"/>
+      <point x="-116" y="736"/>
+      <point x="-102" y="771" type="qcurve"/>
+      <point x="-29" y="771" type="line"/>
+      <point x="-45" y="697"/>
+      <point x="-142" y="606"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+18 11 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+1 0 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+15 14 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>6ba0976eb41c60e2632e0dbc327711e277a80846abdc774bbb2721e0464d31a8ee4dcc982414ad350abc52d94b194cf388babc22229f4de6733b93134aef0b5e</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

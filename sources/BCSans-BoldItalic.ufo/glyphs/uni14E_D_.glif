@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni14ED" format="2">
+  <advance width="618"/>
+  <unicode hex="14ED"/>
+  <outline>
+    <contour>
+      <point x="400" y="247" type="line"/>
+      <point x="327" y="248"/>
+      <point x="222" y="280"/>
+      <point x="153" y="336"/>
+      <point x="115" y="410"/>
+      <point x="102" y="482"/>
+      <point x="102" y="513" type="qcurve"/>
+      <point x="102" y="526"/>
+      <point x="106" y="583"/>
+      <point x="115" y="626" type="qcurve"/>
+      <point x="136" y="726" type="line"/>
+      <point x="262" y="726" type="line"/>
+      <point x="258" y="708" type="line"/>
+      <point x="252" y="677"/>
+      <point x="239" y="613"/>
+      <point x="235" y="581" type="qcurve"/>
+      <point x="231" y="549"/>
+      <point x="231" y="491"/>
+      <point x="239" y="465" type="qcurve"/>
+      <point x="246" y="441"/>
+      <point x="275" y="400"/>
+      <point x="324" y="370"/>
+      <point x="396" y="353"/>
+      <point x="447" y="353" type="qcurve"/>
+      <point x="548" y="353" type="line"/>
+      <point x="473" y="0" type="line"/>
+      <point x="348" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  10
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  10 28
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  25
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  25 20
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+23 0 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>6813c2d58d153cd199943838bc9626f52b6d773446677d5cc32415ebe28a51c459eac78de8f143f7bb6f77fe1bc7ac3d0ac31aa3de0eee46e00fcb5323cbf4b8</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

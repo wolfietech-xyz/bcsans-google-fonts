@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni15C7" format="2">
+  <advance width="711"/>
+  <unicode hex="15C7"/>
+  <outline>
+    <contour>
+      <point x="-12" y="74" type="line"/>
+      <point x="197" y="180" type="line"/>
+      <point x="273" y="534" type="line"/>
+      <point x="108" y="641" type="line"/>
+      <point x="126" y="725" type="line"/>
+      <point x="136" y="725" type="line"/>
+      <point x="672" y="364" type="line"/>
+      <point x="669" y="350" type="line"/>
+      <point x="-20" y="-10" type="line"/>
+      <point x="-30" y="-10" type="line"/>
+    </contour>
+    <contour>
+      <point x="341" y="490" type="line"/>
+      <point x="285" y="225" type="line"/>
+      <point x="546" y="357" type="line"/>
+    </contour>
+    <contour>
+      <point x="47" y="259" type="line"/>
+      <point x="91" y="467" type="line"/>
+      <point x="166" y="467" type="line"/>
+      <point x="122" y="259" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  4
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  4 26
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  8
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  8 18
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+14 16 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+10 8 4
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+PUSHW[ ]	/* 3 values pushed */
+11 8 4
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+PUSHW[ ]	/* 3 values pushed */
+12 16 14
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>3ac183908097311644bd170f9cf1fbf471b13d6dfbea45e3d7ba02dc5a13950d90bde65cebcd1f5182f14ee83a3942289735ede66cf652c1ac882721bac71ca1</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

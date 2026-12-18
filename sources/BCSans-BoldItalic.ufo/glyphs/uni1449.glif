@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1449" format="2">
+  <advance width="409"/>
+  <unicode hex="1449"/>
+  <outline>
+    <contour>
+      <point x="59" y="545" type="line"/>
+      <point x="451" y="760" type="line"/>
+      <point x="424" y="632" type="line"/>
+      <point x="234" y="529" type="line"/>
+      <point x="380" y="428" type="line"/>
+      <point x="353" y="299" type="line"/>
+      <point x="53" y="515" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 24
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w409l59+545l451+760l424+632l234+529l380+428l353+299l53+515|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

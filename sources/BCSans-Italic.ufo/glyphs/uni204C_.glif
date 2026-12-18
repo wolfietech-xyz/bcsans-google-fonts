@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni204C" format="2">
+  <advance width="639"/>
+  <unicode hex="204C"/>
+  <outline>
+    <contour>
+      <point x="265" y="38" type="line"/>
+      <point x="162" y="38"/>
+      <point x="54" y="154"/>
+      <point x="54" y="285" type="qcurve"/>
+      <point x="54" y="418"/>
+      <point x="167" y="536"/>
+      <point x="274" y="536" type="qcurve"/>
+      <point x="551" y="536" type="line"/>
+      <point x="551" y="38" type="line"/>
+    </contour>
+    <contour>
+      <point x="391" y="105" type="line"/>
+      <point x="490" y="105" type="line"/>
+      <point x="490" y="470" type="line"/>
+      <point x="391" y="470" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  6
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  6 22
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+9 0 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+6
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+11
+MDRP[11100]	/* MoveDirectRelPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+9 3 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+8 10 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w639l265+38o162+38o54+154q54+285o54+418o167+536q274+536l551+536l551+38|l391+105l490+105l490+470l391+470|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

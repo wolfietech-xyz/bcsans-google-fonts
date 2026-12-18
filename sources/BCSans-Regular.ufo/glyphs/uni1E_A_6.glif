@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1EA6" format="2">
+  <advance width="639"/>
+  <unicode hex="1EA6"/>
+  <anchor x="318" y="977" name="Anchor-0"/>
+  <anchor x="519" y="714" name="Anchor-1"/>
+  <anchor x="324" y="0" name="Anchor-2"/>
+  <anchor x="0" y="0" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="0" y="0" type="line"/>
+      <point x="279" y="717" type="line"/>
+      <point x="360" y="717" type="line"/>
+      <point x="638" y="0" type="line"/>
+      <point x="545" y="0" type="line"/>
+      <point x="459" y="221" type="line"/>
+      <point x="176" y="221" type="line"/>
+      <point x="91" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="206" y="301" type="line"/>
+      <point x="432" y="301" type="line"/>
+      <point x="352" y="517" type="line"/>
+      <point x="350" y="522"/>
+      <point x="341" y="551"/>
+      <point x="331" y="584"/>
+      <point x="321" y="616"/>
+      <point x="318" y="624" type="qcurve"/>
+      <point x="310" y="593"/>
+      <point x="293" y="534"/>
+      <point x="287" y="517" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="165" y="782" type="line"/>
+      <point x="190" y="811"/>
+      <point x="248" y="876"/>
+      <point x="271" y="910" type="qcurve"/>
+      <point x="364" y="910" type="line"/>
+      <point x="387" y="876"/>
+      <point x="445" y="811"/>
+      <point x="470" y="782" type="qcurve"/>
+      <point x="470" y="771" type="line"/>
+      <point x="420" y="771" type="line"/>
+      <point x="395" y="787"/>
+      <point x="343" y="829"/>
+      <point x="317" y="852" type="qcurve"/>
+      <point x="291" y="829"/>
+      <point x="239" y="787"/>
+      <point x="214" y="771" type="qcurve"/>
+      <point x="165" y="771" type="line"/>
+    </contour>
+    <contour>
+      <point x="55" y="977" type="line"/>
+      <point x="142" y="977" type="line"/>
+      <point x="158" y="945"/>
+      <point x="185" y="902"/>
+      <point x="204" y="877" type="qcurve"/>
+      <point x="204" y="866" type="line"/>
+      <point x="156" y="866" type="line"/>
+      <point x="128" y="887"/>
+      <point x="77" y="938"/>
+      <point x="55" y="967" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  1
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  1 12
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 6
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  3
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  3 6
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+37 42 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+23 28 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+9 5 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+15 0 1
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+PUSHW[ ]	/* 1 value pushed */
+28
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+34
+MDRP[10000]	/* MoveDirectRelPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>ddc6c16b07ec6db6a64acfe71dc582a44aff6b072523b75976b288969c748b8ebeb8426ec24e62ff619acffe1149532c49eb148123e21975abebcd8a3d0045ef</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

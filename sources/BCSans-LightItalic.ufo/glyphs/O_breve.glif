@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Obreve" format="2">
+  <advance width="718"/>
+  <unicode hex="014E"/>
+  <anchor x="496" y="911" name="Anchor-0"/>
+  <anchor x="794" y="714" name="Anchor-1"/>
+  <anchor x="313" y="0" name="Anchor-2"/>
+  <anchor x="388" y="357" name="Anchor-3"/>
+  <outline>
+    <component base="O" identifier="component0"/>
+    <component base="breve" xOffset="206" yOffset="182" identifier="component1"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>component0</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+        <key>component1</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+      </dict>
+      <key>public.truetype.overlap</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

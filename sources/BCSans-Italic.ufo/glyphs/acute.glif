@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acute" format="2">
+  <advance width="263"/>
+  <unicode hex="00B4"/>
+  <outline>
+    <contour>
+      <point x="115" y="606" type="line"/>
+      <point x="115" y="619" type="line"/>
+      <point x="132" y="638"/>
+      <point x="174" y="690"/>
+      <point x="212" y="744"/>
+      <point x="227" y="766" type="qcurve"/>
+      <point x="327" y="766" type="line"/>
+      <point x="327" y="756" type="line"/>
+      <point x="313" y="738"/>
+      <point x="258" y="681"/>
+      <point x="196" y="624"/>
+      <point x="170" y="606" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+5 11 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+7 1 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w263l115+606l115+619o132+638o174+690o212+744q227+766l327+766l327+756o313+738o258+681o196+624q170+606|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

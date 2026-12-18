@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni153E" format="2">
+  <advance width="389"/>
+  <unicode hex="153E"/>
+  <outline>
+    <contour>
+      <point x="126" y="726" type="line"/>
+      <point x="249" y="726" type="line"/>
+      <point x="222" y="599" type="line"/>
+      <point x="400" y="599" type="line"/>
+      <point x="389" y="546" type="line"/>
+      <point x="131" y="303" type="line"/>
+      <point x="55" y="373" type="line"/>
+      <point x="184" y="496" type="line"/>
+      <point x="77" y="496" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 28
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+2 7 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w389l126+726l249+726l222+599l400+599l389+546l131+303l55+373l184+496l77+496|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

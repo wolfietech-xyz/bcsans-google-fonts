@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dagger" format="2">
+  <advance width="512"/>
+  <unicode hex="2020"/>
+  <outline>
+    <contour>
+      <point x="448" y="484" type="line"/>
+      <point x="277" y="499" type="line"/>
+      <point x="302" y="0" type="line"/>
+      <point x="202" y="0" type="line"/>
+      <point x="226" y="499" type="line"/>
+      <point x="65" y="484" type="line"/>
+      <point x="65" y="571" type="line"/>
+      <point x="226" y="556" type="line"/>
+      <point x="202" y="760" type="line"/>
+      <point x="302" y="760" type="line"/>
+      <point x="277" y="556" type="line"/>
+      <point x="448" y="571" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  2
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  2 6
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w512l448+484l277+499l302+0l202+0l226+499l65+484l65+571l226+556l202+760l302+760l277+556l448+571|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

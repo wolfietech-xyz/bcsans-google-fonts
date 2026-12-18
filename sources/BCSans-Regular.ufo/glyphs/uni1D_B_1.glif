@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DB1" format="2">
+  <advance width="393"/>
+  <unicode hex="1DB1"/>
+  <anchor x="197" y="609" name="Anchor-0"/>
+  <anchor x="0" y="0" name="Anchor-1"/>
+  <anchor x="197" y="287" name="Anchor-2"/>
+  <anchor x="0" y="0" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="358" y="448" type="qcurve"/>
+      <point x="358" y="369"/>
+      <point x="271" y="281"/>
+      <point x="196" y="281" type="qcurve"/>
+      <point x="126" y="281"/>
+      <point x="36" y="368"/>
+      <point x="36" y="448" type="qcurve"/>
+      <point x="36" y="529"/>
+      <point x="122" y="615"/>
+      <point x="198" y="615" type="qcurve"/>
+      <point x="268" y="615"/>
+      <point x="358" y="529"/>
+    </contour>
+    <contour>
+      <point x="196" y="570" type="qcurve"/>
+      <point x="148" y="570"/>
+      <point x="100" y="522"/>
+      <point x="96" y="474" type="qcurve"/>
+      <point x="298" y="474" type="line"/>
+      <point x="291" y="570"/>
+    </contour>
+    <contour>
+      <point x="197" y="325" type="qcurve"/>
+      <point x="248" y="325"/>
+      <point x="295" y="379"/>
+      <point x="298" y="430" type="qcurve"/>
+      <point x="95" y="430" type="line"/>
+      <point x="98" y="379"/>
+      <point x="148" y="325"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+18 3 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+9 12 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+16 21 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+25
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+21
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDRP[11100]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+25
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+6
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+6
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+15
+MDRP[11100]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+21
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+16
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+15
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+22
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+22
+MDAP[1]	/* MoveDirectAbsPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>fb8a1766d54c3280a9b67a68a1a31f003c12b11875db02039ff6f939998fcf2b837e325d80a12cdf30a4da3c729619af4f8c1d5638194326b6ad7b0be0b6faaf</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

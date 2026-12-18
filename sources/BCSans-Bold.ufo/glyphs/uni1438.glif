@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1438" format="2">
+  <advance width="749"/>
+  <unicode hex="1438"/>
+  <outline>
+    <contour>
+      <point x="39" y="380" type="line"/>
+      <point x="659" y="737" type="line"/>
+      <point x="701" y="737" type="line"/>
+      <point x="701" y="628" type="line"/>
+      <point x="229" y="363" type="line"/>
+      <point x="701" y="100" type="line"/>
+      <point x="701" y="-9" type="line"/>
+      <point x="659" y="-9" type="line"/>
+      <point x="39" y="347" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+14
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  6
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  6 20
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w749l39+380l659+737l701+737l701+628l229+363l701+100l701-9l659-9l39+347|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

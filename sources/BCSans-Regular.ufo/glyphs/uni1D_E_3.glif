@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1DE3" format="2">
+  <unicode hex="1DE3"/>
+  <anchor x="0" y="536" name="_Anchor-0"/>
+  <anchor x="0" y="536" name="_Anchor-5"/>
+  <outline>
+    <contour>
+      <point x="-83" y="835" type="line"/>
+      <point x="3" y="835" type="line"/>
+      <point x="48" y="835"/>
+      <point x="96" y="803"/>
+      <point x="96" y="772" type="qcurve"/>
+      <point x="96" y="749"/>
+      <point x="69" y="719"/>
+      <point x="46" y="712" type="qcurve"/>
+      <point x="112" y="620" type="line"/>
+      <point x="68" y="620" type="line"/>
+      <point x="9" y="707" type="line"/>
+      <point x="-43" y="707" type="line"/>
+      <point x="-43" y="733" type="line"/>
+      <point x="2" y="733" type="line"/>
+      <point x="27" y="733"/>
+      <point x="56" y="753"/>
+      <point x="56" y="771" type="qcurve"/>
+      <point x="56" y="808"/>
+      <point x="2" y="808" type="qcurve"/>
+      <point x="-43" y="808" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+1 18 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+13 10 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+7 10 13
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+4 16 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 16 234 16 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 16 25 16 41 16 57 16 73 16 89 16 105 16 121 16 137 16 153 16 169 16 185 16 201 16 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>a4da48ba716e898d5f87388609d0bec96e1f80f6ab396b2d48fa8d21e33c7053bab04dcb766851b44ae40994050c95074009ed2fc085067a26a309e084d6276e</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

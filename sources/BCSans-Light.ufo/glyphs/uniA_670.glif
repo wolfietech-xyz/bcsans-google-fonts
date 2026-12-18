@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA670" format="2">
+  <unicode hex="A670"/>
+  <outline>
+    <component base="X" xScale="0.2960205078125" yScale="0.2960205078125" xOffset="-404" yOffset="-187" identifier="component0"/>
+    <component base="X" xScale="0.2960205078125" yScale="0.2960205078125" xOffset="238" yOffset="-187" identifier="component1"/>
+    <component base="X" xScale="0.2960205078125" yScale="0.2960205078125" xOffset="-544" yOffset="175" identifier="component2"/>
+    <component base="X" xScale="0.2960205078125" yScale="0.2960205078125" xOffset="-78" yOffset="-297" identifier="component3"/>
+    <component base="X" xScale="0.2960205078125" yScale="0.2960205078125" xOffset="382" yOffset="175" identifier="component4"/>
+    <component base="X" xScale="0.2960205078125" yScale="0.2960205078125" xOffset="-404" yOffset="527" identifier="component5"/>
+    <component base="X" xScale="0.2960205078125" yScale="0.2960205078125" xOffset="238" yOffset="527" identifier="component6"/>
+    <component base="X" xScale="0.2960205078125" yScale="0.2960205078125" xOffset="-78" yOffset="625" identifier="component7"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>component0</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+        <key>component1</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+        <key>component2</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+        <key>component3</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+        <key>component4</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+        <key>component5</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+        <key>component6</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+        <key>component7</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+      </dict>
+      <key>public.truetype.overlap</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

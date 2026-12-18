@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1436" format="2">
+  <advance width="749"/>
+  <unicode hex="1436"/>
+  <outline>
+    <contour>
+      <point x="49" y="-9" type="line"/>
+      <point x="49" y="100" type="line"/>
+      <point x="522" y="363" type="line"/>
+      <point x="308" y="483" type="line"/>
+      <point x="308" y="249" type="line"/>
+      <point x="185" y="249" type="line"/>
+      <point x="185" y="487" type="line"/>
+      <point x="301" y="487" type="line"/>
+      <point x="49" y="628" type="line"/>
+      <point x="49" y="737" type="line"/>
+      <point x="91" y="737" type="line"/>
+      <point x="710" y="380" type="line"/>
+      <point x="710" y="347" type="line"/>
+      <point x="91" y="-9" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+14
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 20
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+7 4 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+2 4 7
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+4 5 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+7 5 4
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w749l49-9l49+100l522+363l308+483l308+249l185+249l185+487l301+487l49+628l49+737l91+737l710+380l710+347l91-9|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macrongrave" format="2">
+  <outline>
+    <contour>
+      <point x="94" y="712" type="line"/>
+      <point x="78" y="730"/>
+      <point x="40" y="782"/>
+      <point x="6" y="834"/>
+      <point x="-4" y="854" type="qcurve"/>
+      <point x="-4" y="864" type="line"/>
+      <point x="55" y="864" type="line"/>
+      <point x="67" y="828"/>
+      <point x="110" y="752"/>
+      <point x="129" y="724" type="qcurve"/>
+      <point x="129" y="712" type="line"/>
+    </contour>
+    <contour>
+      <point x="-49" y="624" type="line"/>
+      <point x="-38" y="672" type="line"/>
+      <point x="214" y="672" type="line"/>
+      <point x="204" y="624" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+12 11 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+6 0 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+13 11 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0l94+712o78+730o40+782o6+834q-4+854l-4+864l55+864o67+828o110+752q129+724l129+712|l-49+624l-38+672l214+672l204+624|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

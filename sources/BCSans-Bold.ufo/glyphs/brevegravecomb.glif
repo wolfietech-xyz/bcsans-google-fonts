@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevegravecomb" format="2">
+  <outline>
+    <contour>
+      <point x="-314" y="733" type="line"/>
+      <point x="-341" y="756"/>
+      <point x="-393" y="806"/>
+      <point x="-415" y="834" type="qcurve"/>
+      <point x="-415" y="844" type="line"/>
+      <point x="-307" y="844" type="line"/>
+      <point x="-298" y="826"/>
+      <point x="-278" y="788"/>
+      <point x="-267" y="771" type="qcurve"/>
+      <point x="-262" y="764"/>
+      <point x="-258" y="758" type="qcurve"/>
+      <point x="-258" y="758"/>
+      <point x="-258" y="757" type="qcurve"/>
+      <point x="-257" y="757" type="line"/>
+      <point x="-257" y="757"/>
+      <point x="-257" y="757" type="qcurve"/>
+      <point x="-257" y="756" type="line"/>
+      <point x="-256" y="756"/>
+      <point x="-256" y="755" type="qcurve"/>
+      <point x="-256" y="754"/>
+      <point x="-255" y="754" type="qcurve"/>
+      <point x="-255" y="753"/>
+      <point x="-255" y="753" type="qcurve"/>
+      <point x="-254" y="753"/>
+      <point x="-254" y="753" type="qcurve"/>
+      <point x="-254" y="752" type="line"/>
+      <point x="-254" y="752"/>
+      <point x="-254" y="752" type="qcurve"/>
+      <point x="-254" y="751" type="line"/>
+      <point x="-253" y="751"/>
+      <point x="-253" y="750" type="qcurve"/>
+      <point x="-252" y="750"/>
+      <point x="-252" y="749" type="qcurve"/>
+      <point x="-252" y="748"/>
+      <point x="-251" y="748" type="qcurve"/>
+      <point x="-251" y="747" type="line"/>
+      <point x="-251" y="747"/>
+      <point x="-251" y="747" type="qcurve"/>
+      <point x="-250" y="747" type="line"/>
+      <point x="-250" y="746"/>
+      <point x="-250" y="746" type="qcurve"/>
+      <point x="-250" y="733" type="line"/>
+    </contour>
+    <contour>
+      <point x="-476" y="771" type="qcurve"/>
+      <point x="-403" y="771" type="line"/>
+      <point x="-399" y="729"/>
+      <point x="-343" y="688"/>
+      <point x="-300" y="688" type="qcurve"/>
+      <point x="-258" y="688"/>
+      <point x="-202" y="732"/>
+      <point x="-197" y="771" type="qcurve"/>
+      <point x="-122" y="771" type="line"/>
+      <point x="-127" y="698"/>
+      <point x="-217" y="606"/>
+      <point x="-301" y="606" type="qcurve"/>
+      <point x="-388" y="606"/>
+      <point x="-472" y="696"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+46 53 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+8 41 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+8
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+42
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+8
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+49
+MDRP[10000]	/* MoveDirectRelPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>b0195868f12ba19b6ec811557af61b61682c879172811e5655a059f74da1aee026f102218db9b65072eeacf3d4ca5966b6c70845fbc925a5c63e807f86aa91da</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA71D" format="2">
+  <advance width="191"/>
+  <unicode hex="A71D"/>
+  <outline>
+    <contour>
+      <point x="113" y="516" type="line"/>
+      <point x="78" y="516" type="line"/>
+      <point x="64" y="872" type="line"/>
+      <point x="128" y="872" type="line"/>
+    </contour>
+    <contour>
+      <point x="57" y="405" type="qcurve"/>
+      <point x="57" y="428"/>
+      <point x="78" y="448"/>
+      <point x="95" y="448" type="qcurve"/>
+      <point x="112" y="448"/>
+      <point x="134" y="428"/>
+      <point x="134" y="405" type="qcurve"/>
+      <point x="134" y="382"/>
+      <point x="112" y="362"/>
+      <point x="95" y="362" type="qcurve"/>
+      <point x="78" y="362"/>
+      <point x="57" y="382"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+7 13 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+10 4 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+4
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+2
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+2
+MDAP[1]	/* MoveDirectAbsPt */
+NPUSHW[ ]	/* 27 values pushed */
+6 10 22 10 38 10 54 10 70 10 86 10 102 10 118 10 134 10 150 10 166 10 182 10 198 10 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 10 229 10 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+PUSHW[ ]	/* 1 value pushed */
+10
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+3
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+3
+MDAP[1]	/* MoveDirectAbsPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w191l113+516l78+516l64+872l128+872|q57+405o57+428o78+448q95+448o112+448o134+428q134+405o134+382o112+362q95+362o78+362o57+382|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

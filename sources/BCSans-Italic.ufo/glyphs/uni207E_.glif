@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni207E" format="2">
+  <advance width="186"/>
+  <unicode hex="207E"/>
+  <outline>
+    <contour>
+      <point x="2" y="231" type="line"/>
+      <point x="154" y="394"/>
+      <point x="154" y="584" type="qcurve"/>
+      <point x="154" y="686"/>
+      <point x="118" y="765" type="qcurve"/>
+      <point x="176" y="765" type="line"/>
+      <point x="221" y="684"/>
+      <point x="221" y="584" type="qcurve"/>
+      <point x="221" y="481"/>
+      <point x="148" y="310"/>
+      <point x="70" y="231" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+4 10 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+7 2 13
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 2 234 2 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 2 25 2 41 2 57 2 73 2 89 2 105 2 121 2 137 2 153 2 169 2 185 2 201 2 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w186l2+231o154+394q154+584o154+686q118+765l176+765o221+684q221+584o221+481o148+310q70+231|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

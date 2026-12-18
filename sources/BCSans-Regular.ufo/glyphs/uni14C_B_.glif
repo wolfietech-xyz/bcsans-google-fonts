@@ -1,0 +1,145 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni14CB" format="2">
+  <advance width="1056"/>
+  <unicode hex="14CB"/>
+  <outline>
+    <contour>
+      <point x="486" y="0" type="line"/>
+      <point x="427" y="0"/>
+      <point x="331" y="34"/>
+      <point x="262" y="100"/>
+      <point x="225" y="194"/>
+      <point x="225" y="254" type="qcurve"/>
+      <point x="225" y="313"/>
+      <point x="259" y="408"/>
+      <point x="324" y="476"/>
+      <point x="418" y="513"/>
+      <point x="477" y="513" type="qcurve"/>
+      <point x="531" y="513"/>
+      <point x="624" y="478"/>
+      <point x="691" y="413"/>
+      <point x="730" y="323"/>
+      <point x="730" y="268" type="qcurve"/>
+      <point x="730" y="208"/>
+      <point x="703" y="119"/>
+      <point x="680" y="94" type="qcurve"/>
+      <point x="661" y="71" type="line"/>
+      <point x="1021" y="71" type="line"/>
+      <point x="1021" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="477" y="71" type="qcurve"/>
+      <point x="559" y="71"/>
+      <point x="652" y="176"/>
+      <point x="652" y="266" type="qcurve"/>
+      <point x="652" y="305"/>
+      <point x="625" y="370"/>
+      <point x="577" y="416"/>
+      <point x="512" y="442"/>
+      <point x="473" y="442" type="qcurve"/>
+      <point x="431" y="442"/>
+      <point x="368" y="412"/>
+      <point x="325" y="361"/>
+      <point x="303" y="292"/>
+      <point x="303" y="253" type="qcurve"/>
+      <point x="303" y="214"/>
+      <point x="327" y="147"/>
+      <point x="372" y="99"/>
+      <point x="437" y="71"/>
+    </contour>
+    <contour>
+      <point x="84" y="305" type="qcurve"/>
+      <point x="59" y="305"/>
+      <point x="24" y="340"/>
+      <point x="24" y="364" type="qcurve"/>
+      <point x="24" y="389"/>
+      <point x="59" y="423"/>
+      <point x="84" y="423" type="qcurve"/>
+      <point x="108" y="423"/>
+      <point x="143" y="389"/>
+      <point x="143" y="364" type="qcurve"/>
+      <point x="143" y="340"/>
+      <point x="108" y="305"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 6
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+10 30 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+46 40 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+0
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+19
+MDRP[11100]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+22
+MDRP[10000]	/* MoveDirectRelPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+49 43 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+35 5 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+15 25 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 25 234 25 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 25 25 25 41 25 57 25 73 25 89 25 105 25 121 25 137 25 153 25 169 25 185 25 201 25 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+PUSHW[ ]	/* 3 values pushed */
+19 25 15
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+NPUSHW[ ]	/* 27 values pushed */
+6 35 22 35 38 35 54 35 70 35 86 35 102 35 118 35 134 35 150 35 166 35 182 35 198 35 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 35 229 35 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+6 49 22 49 38 49 54 49 70 49 86 49 102 49 118 49 134 49 150 49 166 49 182 49 198 49 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 49 229 49 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>e6b9245d32af0151f753127afccd21b0f6a842469ffc4b1c127205b008f2a88d4734ba1655a1bb00e8f9067616cecf0671f8711b1c4ca543272bf263bc997dac</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

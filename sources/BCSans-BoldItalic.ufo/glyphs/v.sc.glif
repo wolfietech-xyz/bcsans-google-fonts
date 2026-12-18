@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="v.sc" format="2">
+  <advance width="515"/>
+  <anchor x="254" y="572" name="Anchor-0"/>
+  <anchor x="487" y="572" name="Anchor-1"/>
+  <anchor x="254" y="0" name="Anchor-2"/>
+  <anchor x="0" y="0" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="205" y="582" type="line"/>
+      <point x="223" y="283" type="line"/>
+      <point x="224" y="268"/>
+      <point x="224" y="227"/>
+      <point x="223" y="185"/>
+      <point x="222" y="148"/>
+      <point x="220" y="136" type="qcurve"/>
+      <point x="223" y="136" type="line"/>
+      <point x="231" y="168"/>
+      <point x="258" y="237"/>
+      <point x="268" y="258" type="qcurve"/>
+      <point x="418" y="582" type="line"/>
+      <point x="576" y="582" type="line"/>
+      <point x="277" y="0" type="line"/>
+      <point x="111" y="0" type="line"/>
+      <point x="60" y="582" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  13
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  13 20
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+6
+MDRP[11100]	/* MoveDirectRelPt */
+NPUSHW[ ]	/* 27 values pushed */
+7 6 23 6 39 6 55 6 71 6 87 6 103 6 119 6 135 6 151 6 167 6 183 6 199 6 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+214 6 230 6 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>0a79df61904ea069dfdb55704203eafac9716f7d4ba3f4e4b6448334b1b9929784b36603f7be0e9403ddb4b8a5bc60480a751c42a434bd4274559b1b66e8ebc5</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

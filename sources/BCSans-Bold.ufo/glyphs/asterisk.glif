@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asterisk" format="2">
+  <advance width="545"/>
+  <unicode hex="002A"/>
+  <outline>
+    <contour>
+      <point x="336" y="760" type="line"/>
+      <point x="316" y="580" type="line"/>
+      <point x="498" y="631" type="line"/>
+      <point x="514" y="508" type="line"/>
+      <point x="348" y="496" type="line"/>
+      <point x="457" y="351" type="line"/>
+      <point x="346" y="292" type="line"/>
+      <point x="270" y="445" type="line"/>
+      <point x="203" y="293" type="line"/>
+      <point x="88" y="351" type="line"/>
+      <point x="196" y="496" type="line"/>
+      <point x="31" y="509" type="line"/>
+      <point x="50" y="631" type="line"/>
+      <point x="228" y="580" type="line"/>
+      <point x="208" y="760" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+0 6 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+4 6 0
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+PUSHW[ ]	/* 3 values pushed */
+10 6 0
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+PUSHW[ ]	/* 3 values pushed */
+13 6 0
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w545l336+760l316+580l498+631l514+508l348+496l457+351l346+292l270+445l203+293l88+351l196+496l31+509l50+631l228+580l208+760|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asciicircum" format="2">
+  <advance width="561"/>
+  <unicode hex="005E"/>
+  <outline>
+    <contour>
+      <point x="44" y="272" type="line"/>
+      <point x="306" y="719" type="line"/>
+      <point x="343" y="719" type="line"/>
+      <point x="519" y="272" type="line"/>
+      <point x="468" y="272" type="line"/>
+      <point x="322" y="656" type="line"/>
+      <point x="99" y="272" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  1
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  1 13
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w561l44+272l306+719l343+719l519+272l468+272l322+656l99+272|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

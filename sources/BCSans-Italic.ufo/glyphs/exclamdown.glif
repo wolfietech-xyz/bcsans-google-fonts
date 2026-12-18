@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclamdown" format="2">
+  <advance width="261"/>
+  <unicode hex="00A1"/>
+  <outline>
+    <contour>
+      <point x="172" y="411" type="qcurve"/>
+      <point x="120" y="411"/>
+      <point x="120" y="463" type="qcurve"/>
+      <point x="120" y="496"/>
+      <point x="157" y="546"/>
+      <point x="196" y="546" type="qcurve"/>
+      <point x="218" y="546"/>
+      <point x="245" y="518"/>
+      <point x="245" y="492" type="qcurve"/>
+      <point x="245" y="463"/>
+      <point x="210" y="411"/>
+    </contour>
+    <contour>
+      <point x="-10" y="-182" type="line"/>
+      <point x="124" y="331" type="line"/>
+      <point x="182" y="331" type="line"/>
+      <point x="97" y="-182" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  5
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  5 22
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDRP[11100]	/* MoveDirectRelPt */
+NPUSHW[ ]	/* 5 values pushed */
+217 0 233 0 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+8 0 24 0 40 0 56 0 72 0 88 0 104 0 120 0 136 0 152 0 168 0 184 0 200 0 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+8 2 13
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 2 234 2 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 2 25 2 41 2 57 2 73 2 89 2 105 2 121 2 137 2 153 2 169 2 185 2 201 2 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w261q172+411o120+411q120+463o120+496o157+546q196+546o218+546o245+518q245+492o245+463o210+411|l-10-182l124+331l182+331l97-182|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA718" format="2">
+  <advance width="400"/>
+  <unicode hex="A718"/>
+  <outline>
+    <contour>
+      <point x="167" y="802" type="qcurve"/>
+      <point x="167" y="771"/>
+      <point x="132" y="741"/>
+      <point x="104" y="741" type="qcurve"/>
+      <point x="76" y="741"/>
+      <point x="40" y="771"/>
+      <point x="40" y="802" type="qcurve"/>
+      <point x="40" y="831"/>
+      <point x="76" y="862"/>
+      <point x="104" y="862" type="qcurve"/>
+      <point x="132" y="862"/>
+      <point x="167" y="831"/>
+    </contour>
+    <contour>
+      <point x="360" y="784" type="line"/>
+      <point x="126" y="550" type="line"/>
+      <point x="60" y="616" type="line"/>
+      <point x="294" y="850" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+9 3 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+0 6 13
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 27 values pushed */
+6 0 22 0 38 0 54 0 70 0 86 0 102 0 118 0 134 0 150 0 166 0 182 0 198 0 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 0 229 0 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>aa42d9049b9bb032a695ceb067194c5f633a6c64fa8a01565a3008bd3aa3fe34ac2123991c49f37a9ccaa44cb08dcf415b84a7ed990a1626229f95d2f94b8ec1</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

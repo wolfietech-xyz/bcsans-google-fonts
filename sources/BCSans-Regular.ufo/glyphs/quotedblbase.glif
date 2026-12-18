@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="quotedblbase" format="2">
+  <advance width="416"/>
+  <unicode hex="201E"/>
+  <outline>
+    <contour>
+      <point x="214" y="-129" type="line"/>
+      <point x="221" y="-102"/>
+      <point x="236" y="-37"/>
+      <point x="249" y="28"/>
+      <point x="261" y="91"/>
+      <point x="265" y="116" type="qcurve"/>
+      <point x="359" y="116" type="line"/>
+      <point x="366" y="105" type="line"/>
+      <point x="353" y="51"/>
+      <point x="304" y="-75"/>
+      <point x="280" y="-129" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="31" y="-129" type="line"/>
+      <point x="39" y="-102"/>
+      <point x="53" y="-37"/>
+      <point x="66" y="28"/>
+      <point x="76" y="91"/>
+      <point x="80" y="116" type="qcurve"/>
+      <point x="174" y="116" type="line"/>
+      <point x="181" y="105" type="line"/>
+      <point x="167" y="51"/>
+      <point x="119" y="-75"/>
+      <point x="95" y="-129" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+6 7 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+6
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+16
+MDRP[10000]	/* MoveDirectRelPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>53fbd643e5024ee1438678df5e9a6a12e609ba5d8b2daa8d751b29fdcd45fc6e5af38dfee0c128ce522c2882351f63b2ea242bb4fa84a4846800992dc1fb413f</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

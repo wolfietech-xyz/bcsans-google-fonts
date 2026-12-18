@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncommaaccent" format="2">
+  <advance width="479"/>
+  <outline>
+    <contour>
+      <point x="252" y="600" type="line"/>
+      <point x="252" y="613" type="line"/>
+      <point x="263" y="630"/>
+      <point x="290" y="682"/>
+      <point x="316" y="738"/>
+      <point x="324" y="760" type="qcurve"/>
+      <point x="407" y="760" type="line"/>
+      <point x="407" y="750" type="line"/>
+      <point x="400" y="734"/>
+      <point x="366" y="680"/>
+      <point x="322" y="622"/>
+      <point x="301" y="600" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+5 11 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+7 1 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w479l252+600l252+613o263+630o290+682o316+738q324+760l407+760l407+750o400+734o366+680o322+622q301+600|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

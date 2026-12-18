@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guilsinglleft" format="2">
+  <advance width="287"/>
+  <unicode hex="2039"/>
+  <outline>
+    <contour>
+      <point x="154" y="54" type="line"/>
+      <point x="42" y="268" type="line"/>
+      <point x="42" y="282" type="line"/>
+      <point x="234" y="471" type="line"/>
+      <point x="277" y="428" type="line"/>
+      <point x="133" y="265" type="line"/>
+      <point x="215" y="80" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+3 0 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+4 2 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w287l154+54l42+268l42+282l234+471l277+428l133+265l215+80|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

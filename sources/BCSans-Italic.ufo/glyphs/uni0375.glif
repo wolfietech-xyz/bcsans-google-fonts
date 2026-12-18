@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0375" format="2">
+  <advance width="221"/>
+  <unicode hex="0375"/>
+  <outline>
+    <contour>
+      <point x="-52" y="-220" type="line"/>
+      <point x="-52" y="-210" type="line"/>
+      <point x="-46" y="-194"/>
+      <point x="-12" y="-140"/>
+      <point x="32" y="-82"/>
+      <point x="54" y="-60" type="qcurve"/>
+      <point x="102" y="-60" type="line"/>
+      <point x="102" y="-73" type="line"/>
+      <point x="92" y="-90"/>
+      <point x="64" y="-142"/>
+      <point x="38" y="-198"/>
+      <point x="31" y="-220" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+5 11 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+7 1 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w221l-52-220l-52-210o-46-194o-12-140o32-82q54-60l102-60l102-73o92-90o64-142o38-198q31-220|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

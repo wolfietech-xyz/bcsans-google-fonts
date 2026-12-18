@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logicalnot" format="2">
+  <advance width="571"/>
+  <unicode hex="00AC"/>
+  <outline>
+    <contour>
+      <point x="509" y="376" type="line"/>
+      <point x="509" y="130" type="line"/>
+      <point x="462" y="130" type="line"/>
+      <point x="462" y="329" type="line"/>
+      <point x="52" y="329" type="line"/>
+      <point x="52" y="376" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+0 3 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+1 2 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w571l509+376l509+130l462+130l462+329l52+329l52+376|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

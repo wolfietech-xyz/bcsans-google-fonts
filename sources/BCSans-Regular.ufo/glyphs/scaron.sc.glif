@@ -1,0 +1,222 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="scaron.sc" format="2">
+  <advance width="453"/>
+  <anchor x="227" y="802" name="Anchor-0"/>
+  <anchor x="433" y="572" name="Anchor-1"/>
+  <anchor x="227" y="0" name="Anchor-2"/>
+  <anchor x="0" y="0" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="41" y="100" type="line"/>
+      <point x="118" y="64"/>
+      <point x="210" y="64" type="qcurve"/>
+      <point x="262" y="64"/>
+      <point x="329" y="109"/>
+      <point x="329" y="151" type="qcurve"/>
+      <point x="329" y="172"/>
+      <point x="312" y="203"/>
+      <point x="278" y="227"/>
+      <point x="229" y="248"/>
+      <point x="197" y="260" type="qcurve"/>
+      <point x="161" y="273"/>
+      <point x="105" y="302"/>
+      <point x="67" y="340"/>
+      <point x="47" y="391"/>
+      <point x="47" y="425" type="qcurve"/>
+      <point x="47" y="462"/>
+      <point x="77" y="520"/>
+      <point x="130" y="559"/>
+      <point x="202" y="580"/>
+      <point x="244" y="580" type="qcurve"/>
+      <point x="290" y="580"/>
+      <point x="374" y="560"/>
+      <point x="409" y="545" type="qcurve"/>
+      <point x="381" y="476" type="line"/>
+      <point x="345" y="492"/>
+      <point x="274" y="509"/>
+      <point x="242" y="509" type="qcurve"/>
+      <point x="193" y="509"/>
+      <point x="134" y="467"/>
+      <point x="134" y="428" type="qcurve"/>
+      <point x="134" y="406"/>
+      <point x="152" y="376"/>
+      <point x="185" y="354"/>
+      <point x="233" y="334"/>
+      <point x="264" y="321" type="qcurve"/>
+      <point x="297" y="308"/>
+      <point x="354" y="280"/>
+      <point x="395" y="243"/>
+      <point x="418" y="193"/>
+      <point x="418" y="158" type="qcurve"/>
+      <point x="418" y="83"/>
+      <point x="309" y="-8"/>
+      <point x="210" y="-8" type="qcurve"/>
+      <point x="153" y="-8"/>
+      <point x="75" y="6"/>
+      <point x="41" y="20" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="193" y="642" type="line"/>
+      <point x="184" y="658"/>
+      <point x="153" y="698"/>
+      <point x="118" y="738"/>
+      <point x="83" y="775"/>
+      <point x="70" y="789" type="qcurve"/>
+      <point x="70" y="802" type="line"/>
+      <point x="130" y="802" type="line"/>
+      <point x="156" y="785"/>
+      <point x="212" y="737"/>
+      <point x="237" y="710" type="qcurve"/>
+      <point x="264" y="737"/>
+      <point x="320" y="785"/>
+      <point x="346" y="802" type="qcurve"/>
+      <point x="408" y="802" type="line"/>
+      <point x="408" y="789" type="line"/>
+      <point x="394" y="775"/>
+      <point x="358" y="738"/>
+      <point x="322" y="698"/>
+      <point x="292" y="658"/>
+      <point x="283" y="642" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  23
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  23 10
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  43
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  43 6
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+53 52 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+20 27 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+0 43 23
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+PUSHW[ ]	/* 1 value pushed */
+43
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+2
+MDRP[11100]	/* MoveDirectRelPt */
+NPUSHW[ ]	/* 27 values pushed */
+7 2 23 2 39 2 55 2 71 2 87 2 103 2 119 2 135 2 151 2 167 2 183 2 199 2 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+214 2 230 2 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+PUSHW[ ]	/* 1 value pushed */
+52
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+47
+MDRP[11100]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+53
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+60
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+54
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+61
+MDRP[10000]	/* MoveDirectRelPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+68
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+5
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+68
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+15
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+15
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDAP[1]	/* MoveDirectAbsPt */
+NPUSHW[ ]	/* 5 values pushed */
+218 5 234 5 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 5 25 5 41 5 57 5 73 5 89 5 105 5 121 5 137 5 153 5 169 5 185 5 201 5 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+PUSHW[ ]	/* 1 value pushed */
+15
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+30
+MDRP[11100]	/* MoveDirectRelPt */
+NPUSHW[ ]	/* 27 values pushed */
+6 30 22 30 38 30 54 30 70 30 86 30 102 30 118 30 134 30 150 30 166 30 182 30 198 30 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 30 229 30 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+PUSHW[ ]	/* 1 value pushed */
+5
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+40
+MDRP[11100]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+30
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+54
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+54
+MDAP[1]	/* MoveDirectAbsPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>8580d856bd76d9700eff8f42f7ced40526840edf30adae48e8ef60093e6a9e1c575f9a33899bec1a14deb4da7f515e6098cb9a93dd606ed51a4881ee5c15eef8</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

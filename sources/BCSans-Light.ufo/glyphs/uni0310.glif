@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0310" format="2">
+  <unicode hex="0310"/>
+  <anchor x="0" y="532" name="_Anchor-0"/>
+  <anchor x="0" y="0" name="Anchor-4"/>
+  <anchor x="1" y="794" name="Anchor-5"/>
+  <anchor x="0" y="532" name="_Anchor-5"/>
+  <anchor x="0" y="0" name="Anchor-6"/>
+  <anchor x="0" y="0" name="Anchor-7"/>
+  <outline>
+    <contour>
+      <point x="-1" y="794" type="qcurve"/>
+      <point x="38" y="794"/>
+      <point x="38" y="751" type="qcurve"/>
+      <point x="38" y="708"/>
+      <point x="-1" y="708" type="qcurve"/>
+      <point x="-39" y="708"/>
+      <point x="-39" y="751" type="qcurve"/>
+      <point x="-39" y="794"/>
+    </contour>
+    <contour>
+      <point x="139" y="729" type="line"/>
+      <point x="133" y="671"/>
+      <point x="61" y="606"/>
+      <point x="-1" y="606" type="qcurve"/>
+      <point x="-66" y="606"/>
+      <point x="-135" y="671"/>
+      <point x="-139" y="729" type="qcurve"/>
+      <point x="-100" y="729" type="line"/>
+      <point x="-96" y="688"/>
+      <point x="-46" y="654"/>
+      <point x="0" y="654" type="qcurve"/>
+      <point x="44" y="654"/>
+      <point x="94" y="689"/>
+      <point x="99" y="729" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+18 11 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+0 4 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+2 6 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 27 values pushed */
+6 2 22 2 38 2 54 2 70 2 86 2 102 2 118 2 134 2 150 2 166 2 182 2 198 2 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 2 229 2 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>ebedeecf7e907310daa8ce69d66db56294a92426b7f0fb4370491686aa041323f5092b2f0e7a40d32f70589cc4603a30c5423349b9db53cd4b28fa1ca5ca3558</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

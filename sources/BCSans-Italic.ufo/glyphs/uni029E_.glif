@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni029E" format="2">
+  <advance width="495"/>
+  <unicode hex="029E"/>
+  <anchor x="267" y="536" name="Anchor-0"/>
+  <anchor x="5" y="-224" name="Anchor-1"/>
+  <anchor x="267" y="-224" name="Anchor-2"/>
+  <anchor x="0" y="0" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="198" y="230" type="line"/>
+      <point x="55" y="536" type="line"/>
+      <point x="152" y="536" type="line"/>
+      <point x="265" y="285" type="line"/>
+      <point x="337" y="342" type="line"/>
+      <point x="377" y="536" type="line"/>
+      <point x="466" y="536" type="line"/>
+      <point x="301" y="-240" type="line"/>
+      <point x="212" y="-240" type="line"/>
+      <point x="281" y="78" type="line"/>
+      <point x="298" y="159"/>
+      <point x="324" y="245"/>
+      <point x="328" y="259" type="qcurve"/>
+      <point x="326" y="259" type="line"/>
+      <point x="72" y="0" type="line"/>
+      <point x="-32" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  1
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  1 22
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  5
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  5 22
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  14
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  14 18
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+13 14 1
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w495l198+230l55+536l152+536l265+285l337+342l377+536l466+536l301-240l212-240l281+78o298+159o324+245q328+259l326+259l72+0l-32+0|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

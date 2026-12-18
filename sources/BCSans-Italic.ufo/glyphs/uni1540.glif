@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1540" format="2">
+  <advance width="378"/>
+  <unicode hex="1540"/>
+  <outline>
+    <contour>
+      <point x="68" y="400" type="line"/>
+      <point x="180" y="400" type="line"/>
+      <point x="207" y="529" type="line"/>
+      <point x="283" y="529" type="line"/>
+      <point x="256" y="400" type="line"/>
+      <point x="368" y="400" type="line"/>
+      <point x="354" y="333" type="line"/>
+      <point x="242" y="333" type="line"/>
+      <point x="214" y="205" type="line"/>
+      <point x="138" y="205" type="line"/>
+      <point x="166" y="333" type="line"/>
+      <point x="54" y="333" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+5 6 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+5
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+6
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+10
+MDRP[10000]	/* MoveDirectRelPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w378l68+400l180+400l207+529l283+529l256+400l368+400l354+333l242+333l214+205l138+205l166+333l54+333|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

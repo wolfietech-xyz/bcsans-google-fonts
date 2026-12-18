@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2E2B" format="2">
+  <advance width="820"/>
+  <unicode hex="2E2B"/>
+  <outline>
+    <contour>
+      <point x="344" y="668" type="qcurve"/>
+      <point x="344" y="728"/>
+      <point x="401" y="728" type="qcurve"/>
+      <point x="459" y="728"/>
+      <point x="459" y="668" type="qcurve"/>
+      <point x="459" y="609"/>
+      <point x="401" y="609" type="qcurve"/>
+      <point x="344" y="609"/>
+    </contour>
+    <contour>
+      <point x="53" y="44" type="qcurve"/>
+      <point x="53" y="104"/>
+      <point x="110" y="104" type="qcurve"/>
+      <point x="168" y="104"/>
+      <point x="168" y="44" type="qcurve"/>
+      <point x="168" y="-16"/>
+      <point x="110" y="-16" type="qcurve"/>
+      <point x="53" y="-16"/>
+    </contour>
+    <contour>
+      <point x="652" y="44" type="qcurve"/>
+      <point x="652" y="104"/>
+      <point x="709" y="104" type="qcurve"/>
+      <point x="767" y="104"/>
+      <point x="767" y="44" type="qcurve"/>
+      <point x="767" y="-16"/>
+      <point x="709" y="-16" type="qcurve"/>
+      <point x="652" y="-16"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+10 14 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+2 6 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+10
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+18
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+14
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+22
+MDRP[10000]	/* MoveDirectRelPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+12 8 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+4 0 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+20 16 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 27 values pushed */
+6 4 22 4 38 4 54 4 70 4 86 4 102 4 118 4 134 4 150 4 166 4 182 4 198 4 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 4 229 4 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+6 12 22 12 38 12 54 12 70 12 86 12 102 12 118 12 134 12 150 12 166 12 182 12 198 12 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 12 229 12 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+218 16 234 16 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 16 25 16 41 16 57 16 73 16 89 16 105 16 121 16 137 16 153 16 169 16 185 16 201 16 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>15da8ff1554cf622cddf021513d27d27f82d69f555ae00d38e859178a664522587e8a0dfa25868f02cb3885eb5a92fec4052cc75d2bc785c1952bbef32265c72</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

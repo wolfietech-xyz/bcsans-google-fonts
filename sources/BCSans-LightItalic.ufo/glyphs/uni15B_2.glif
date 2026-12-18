@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni15B2" format="2">
+  <advance width="502"/>
+  <unicode hex="15B2"/>
+  <outline>
+    <contour>
+      <point x="254" y="-12" type="qcurve"/>
+      <point x="214" y="-12"/>
+      <point x="154" y="11"/>
+      <point x="133" y="32" type="qcurve"/>
+      <point x="126" y="0" type="line"/>
+      <point x="74" y="0" type="line"/>
+      <point x="226" y="714" type="line"/>
+      <point x="278" y="714" type="line"/>
+      <point x="190" y="302" type="line"/>
+      <point x="219" y="323"/>
+      <point x="289" y="345"/>
+      <point x="330" y="345" type="qcurve"/>
+      <point x="388" y="345"/>
+      <point x="460" y="302"/>
+      <point x="480" y="243"/>
+      <point x="480" y="219" type="qcurve"/>
+      <point x="480" y="196"/>
+      <point x="474" y="171" type="qcurve"/>
+      <point x="457" y="88"/>
+      <point x="340" y="-12"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  6
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  6 13
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  4
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  4 5
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+3 4 6
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+PUSHW[ ]	/* 3 values pushed */
+8 4 6
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>e731fbc3c638c1f73e054fd22c033537ed0dea50342d42baf95afa4b6354767f2e2e52b5c0abf30d4b5a2db8694f5a81b0177cad46e30420908fbaf5aa312b26</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

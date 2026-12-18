@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1425.1" format="2">
+  <advance width="426"/>
+  <outline>
+    <contour>
+      <point x="168" y="177" type="line"/>
+      <point x="343" y="544" type="line"/>
+      <point x="399" y="544" type="line"/>
+      <point x="223" y="177" type="line"/>
+    </contour>
+    <contour>
+      <point x="27" y="177" type="line"/>
+      <point x="202" y="544" type="line"/>
+      <point x="258" y="544" type="line"/>
+      <point x="82" y="177" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w426l168+177l343+544l399+544l223+177|l27+177l202+544l258+544l82+177|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0191" format="2">
+  <advance width="482"/>
+  <unicode hex="0191"/>
+  <anchor x="337" y="714" name="Anchor-0"/>
+  <anchor x="0" y="0" name="Anchor-1"/>
+  <anchor x="140" y="-210" name="Anchor-2"/>
+  <anchor x="0" y="0" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="-36" y="-210" type="qcurve"/>
+      <point x="-52" y="-210"/>
+      <point x="-81" y="-201"/>
+      <point x="-90" y="-196" type="qcurve"/>
+      <point x="-86" y="-144" type="line"/>
+      <point x="-79" y="-149"/>
+      <point x="-57" y="-158"/>
+      <point x="-42" y="-158" type="qcurve"/>
+      <point x="-12" y="-158"/>
+      <point x="20" y="-121"/>
+      <point x="28" y="-81" type="qcurve"/>
+      <point x="196" y="714" type="line"/>
+      <point x="557" y="714" type="line"/>
+      <point x="546" y="662" type="line"/>
+      <point x="244" y="662" type="line"/>
+      <point x="182" y="368" type="line"/>
+      <point x="466" y="368" type="line"/>
+      <point x="455" y="316" type="line"/>
+      <point x="170" y="316" type="line"/>
+      <point x="85" y="-84" type="line"/>
+      <point x="72" y="-148"/>
+      <point x="16" y="-210"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  11
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  11 13
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+7 0 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+16 17 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+11
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+13
+MDRP[11100]	/* MoveDirectRelPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+12 3 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>75d05ff35344c6502f0d2d1ed9565884ff3f1bea88dd5dcb15a9e0d02a9fa1e80e5d04526662221980cd99e4ddc5394d5de4affa631a5f205dc9abef691d0bae</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

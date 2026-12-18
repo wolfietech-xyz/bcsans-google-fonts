@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0310" format="2">
+  <unicode hex="0310"/>
+  <anchor x="-1" y="536" name="_Anchor-0"/>
+  <anchor x="2" y="844" name="Anchor-5"/>
+  <anchor x="-1" y="536" name="_Anchor-5"/>
+  <outline>
+    <contour>
+      <point x="-102" y="740" type="line"/>
+      <point x="-98" y="699"/>
+      <point x="-47" y="677"/>
+      <point x="-1" y="677" type="qcurve"/>
+      <point x="38" y="677"/>
+      <point x="95" y="701"/>
+      <point x="100" y="740" type="qcurve"/>
+      <point x="155" y="740" type="line"/>
+      <point x="150" y="680"/>
+      <point x="69" y="606"/>
+      <point x="-3" y="606" type="qcurve"/>
+      <point x="-78" y="606"/>
+      <point x="-152" y="677"/>
+      <point x="-156" y="740" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="-51" y="788" type="qcurve"/>
+      <point x="-51" y="817"/>
+      <point x="-21" y="844"/>
+      <point x="1" y="844" type="qcurve"/>
+      <point x="21" y="844"/>
+      <point x="52" y="817"/>
+      <point x="52" y="788" type="qcurve"/>
+      <point x="52" y="765"/>
+      <point x="25" y="732"/>
+      <point x="1" y="732" type="qcurve"/>
+      <point x="-24" y="732"/>
+      <point x="-51" y="764"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+3 10 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+17 23 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+20 14 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 14 234 14 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 14 25 14 41 14 57 14 73 14 89 14 105 14 121 14 137 14 153 14 169 14 185 14 201 14 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>4585292f87c763422581523b9074496b988d44b47629a9b388d714c72426b0befc33ad1d5dba1a84f68f51e6d53247c0d61ec1c39b65d445385dfd6b61af8494</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

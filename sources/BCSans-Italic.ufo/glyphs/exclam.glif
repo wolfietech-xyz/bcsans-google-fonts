@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclam" format="2">
+  <advance width="261"/>
+  <unicode hex="0021"/>
+  <outline>
+    <contour>
+      <point x="77" y="201" type="line"/>
+      <point x="168" y="714" type="line"/>
+      <point x="275" y="714" type="line"/>
+      <point x="148" y="201" type="line"/>
+    </contour>
+    <contour>
+      <point x="73" y="-14" type="qcurve"/>
+      <point x="20" y="-14"/>
+      <point x="20" y="40" type="qcurve"/>
+      <point x="20" y="72"/>
+      <point x="56" y="121"/>
+      <point x="95" y="121" type="qcurve"/>
+      <point x="118" y="121"/>
+      <point x="146" y="93"/>
+      <point x="146" y="67" type="qcurve"/>
+      <point x="146" y="38"/>
+      <point x="110" y="-14"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  1
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  1 26
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+9 4 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+12 6 13
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 27 values pushed */
+6 12 22 12 38 12 54 12 70 12 86 12 102 12 118 12 134 12 150 12 166 12 182 12 198 12 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 12 229 12 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w261l77+201l168+714l275+714l148+201|q73-14o20-14q20+40o20+72o56+121q95+121o118+121o146+93q146+67o146+38o110-14|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

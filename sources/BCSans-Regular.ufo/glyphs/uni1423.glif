@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1423" format="2">
+  <advance width="363"/>
+  <unicode hex="1423"/>
+  <outline>
+    <contour>
+      <point x="39" y="714" type="line"/>
+      <point x="102" y="714" type="line"/>
+      <point x="213" y="714"/>
+      <point x="324" y="628"/>
+      <point x="324" y="537" type="qcurve"/>
+      <point x="324" y="434"/>
+      <point x="215" y="342"/>
+      <point x="92" y="342" type="qcurve"/>
+      <point x="39" y="342" type="line"/>
+      <point x="39" y="409" type="line"/>
+      <point x="84" y="409" type="line"/>
+      <point x="133" y="409"/>
+      <point x="197" y="423"/>
+      <point x="234" y="454"/>
+      <point x="249" y="503"/>
+      <point x="249" y="537" type="qcurve"/>
+      <point x="249" y="592"/>
+      <point x="181" y="646"/>
+      <point x="103" y="646" type="qcurve"/>
+      <point x="39" y="646" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 12
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+10 7 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+0
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+18
+MDRP[11100]	/* MoveDirectRelPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+4 15 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 15 234 15 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 15 25 15 41 15 57 15 73 15 89 15 105 15 121 15 137 15 153 15 169 15 185 15 201 15 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>abb0f9b413ced9dc51e47f5972471b3ca0a9f33942f3860badb1896e025d3c4cf9be62976ed95fd06c7c7172522897bc6e13fc571bc01fea210958e00979bb10</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

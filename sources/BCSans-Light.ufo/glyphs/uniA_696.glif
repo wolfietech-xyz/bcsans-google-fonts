@@ -1,0 +1,164 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA696" format="2">
+  <advance width="1012"/>
+  <unicode hex="A696"/>
+  <outline>
+    <contour>
+      <point x="346" y="-204" type="line"/>
+      <point x="302" y="-204"/>
+      <point x="259" y="-165"/>
+      <point x="259" y="-130" type="qcurve"/>
+      <point x="259" y="-96"/>
+      <point x="302" y="-54"/>
+      <point x="344" y="-54" type="qcurve"/>
+      <point x="807" y="-54" type="line"/>
+      <point x="807" y="-94" type="line"/>
+      <point x="352" y="-94" type="line"/>
+      <point x="326" y="-94"/>
+      <point x="308" y="-114"/>
+      <point x="308" y="-130" type="qcurve"/>
+      <point x="308" y="-146"/>
+      <point x="328" y="-164"/>
+      <point x="352" y="-164" type="qcurve"/>
+      <point x="822" y="-164" type="line"/>
+      <point x="876" y="-164"/>
+      <point x="936" y="-122"/>
+      <point x="936" y="-78" type="qcurve"/>
+      <point x="936" y="-40"/>
+      <point x="887" y="0"/>
+      <point x="831" y="0" type="qcurve"/>
+      <point x="100" y="0" type="line"/>
+      <point x="100" y="714" type="line"/>
+      <point x="158" y="714" type="line"/>
+      <point x="158" y="51" type="line"/>
+      <point x="476" y="51" type="line"/>
+      <point x="476" y="714" type="line"/>
+      <point x="535" y="714" type="line"/>
+      <point x="535" y="51" type="line"/>
+      <point x="854" y="51" type="line"/>
+      <point x="854" y="714" type="line"/>
+      <point x="912" y="714" type="line"/>
+      <point x="912" y="38" type="line"/>
+      <point x="945" y="27"/>
+      <point x="990" y="-28"/>
+      <point x="990" y="-72" type="qcurve"/>
+      <point x="990" y="-129"/>
+      <point x="916" y="-204"/>
+      <point x="830" y="-204" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  24
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  24 13
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  28
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  28 13
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  32
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  32 13
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  22
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  22 5
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+15 0 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+7 8 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+22
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+26
+MDRP[11100]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+30
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+31
+MDRP[10000]	/* MoveDirectRelPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+26 23 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+12 3 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+30 27 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+34 31 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+37 19 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 27 values pushed */
+6 12 22 12 38 12 54 12 70 12 86 12 102 12 118 12 134 12 150 12 166 12 182 12 198 12 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 12 229 12 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+218 19 234 19 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 19 25 19 41 19 57 19 73 19 89 19 105 19 121 19 137 19 153 19 169 19 185 19 201 19 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>585c2ec6760f3a1c12bc453c59f3aab162c073d92036edb9948ee928ebfaced40b57337a2d2c7acebf696dd9a5883697d748f8731f5303ff61d46a954c422141</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaaccent2" format="2">
+  <advance width="500"/>
+  <outline>
+    <contour>
+      <point x="339" y="-61" type="line"/>
+      <point x="339" y="-71" type="line"/>
+      <point x="324" y="-104"/>
+      <point x="284" y="-181"/>
+      <point x="258" y="-221" type="qcurve"/>
+      <point x="171" y="-221" type="line"/>
+      <point x="171" y="-208" type="line"/>
+      <point x="179" y="-179"/>
+      <point x="197" y="-93"/>
+      <point x="201" y="-61" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+9 5 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+1 6 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w500l339-61l339-71o324-104o284-181q258-221l171-221l171-208o179-179o197-93q201-61|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

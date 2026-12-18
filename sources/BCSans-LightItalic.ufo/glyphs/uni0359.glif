@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0359" format="2">
+  <unicode hex="0359"/>
+  <anchor x="-52" y="0" name="_Anchor-2"/>
+  <anchor x="0" y="0" name="Anchor-4"/>
+  <anchor x="-92" y="-240" name="Anchor-5"/>
+  <anchor x="-52" y="0" name="_Anchor-5"/>
+  <anchor x="0" y="0" name="Anchor-6"/>
+  <anchor x="0" y="0" name="Anchor-7"/>
+  <outline>
+    <contour>
+      <point x="-114" y="-240" type="line"/>
+      <point x="-170" y="-198" type="line"/>
+      <point x="-118" y="-150" type="line"/>
+      <point x="-188" y="-140" type="line"/>
+      <point x="-166" y="-74" type="line"/>
+      <point x="-104" y="-108" type="line"/>
+      <point x="-118" y="-38" type="line"/>
+      <point x="-48" y="-38" type="line"/>
+      <point x="-60" y="-108" type="line"/>
+      <point x="1" y="-74" type="line"/>
+      <point x="24" y="-140" type="line"/>
+      <point x="-46" y="-150" type="line"/>
+      <point x="4" y="-198" type="line"/>
+      <point x="-52" y="-240" type="line"/>
+      <point x="-82" y="-176" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+6
+MDAP[1]	/* MoveDirectAbsPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+10 3 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+5 3 10
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+PUSHW[ ]	/* 3 values pushed */
+8 3 10
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+PUSHW[ ]	/* 3 values pushed */
+14 3 10
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0l-114-240l-170-198l-118-150l-188-140l-166-74l-104-108l-118-38l-48-38l-60-108l1-74l24-140l-46-150l4-198l-52-240l-82-176|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

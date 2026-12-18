@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni033F" format="2">
+  <unicode hex="033F"/>
+  <anchor x="-1" y="536" name="_Anchor-0"/>
+  <anchor x="2" y="960" name="Anchor-5"/>
+  <anchor x="-1" y="536" name="_Anchor-5"/>
+  <outline>
+    <contour>
+      <point x="-208" y="896" type="line"/>
+      <point x="-208" y="960" type="line"/>
+      <point x="207" y="960" type="line"/>
+      <point x="207" y="896" type="line"/>
+    </contour>
+    <contour>
+      <point x="207" y="828" type="line"/>
+      <point x="207" y="764" type="line"/>
+      <point x="-208" y="764" type="line"/>
+      <point x="-208" y="828" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+4 5 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+1 0 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+3 0 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+3
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+4
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+0
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+6
+MDRP[10000]	/* MoveDirectRelPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0l-208+896l-208+960l207+960l207+896|l207+828l207+764l-208+764l-208+828|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

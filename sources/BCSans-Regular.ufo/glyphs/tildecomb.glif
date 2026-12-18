@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb" format="2">
+  <unicode hex="0303"/>
+  <anchor x="-308" y="536" name="_Anchor-0"/>
+  <anchor x="-308" y="731" name="Anchor-5"/>
+  <anchor x="-308" y="536" name="_Anchor-5"/>
+  <outline>
+    <contour>
+      <point x="-491" y="606" type="line"/>
+      <point x="-485" y="666"/>
+      <point x="-429" y="734"/>
+      <point x="-381" y="734" type="qcurve"/>
+      <point x="-351" y="734"/>
+      <point x="-298" y="705"/>
+      <point x="-274" y="691" type="qcurve"/>
+      <point x="-249" y="677"/>
+      <point x="-229" y="677" type="qcurve"/>
+      <point x="-206" y="677"/>
+      <point x="-181" y="706"/>
+      <point x="-174" y="735" type="qcurve"/>
+      <point x="-124" y="735" type="line"/>
+      <point x="-130" y="675"/>
+      <point x="-185" y="607"/>
+      <point x="-233" y="607" type="qcurve"/>
+      <point x="-261" y="607"/>
+      <point x="-314" y="635"/>
+      <point x="-339" y="650" type="qcurve"/>
+      <point x="-364" y="664"/>
+      <point x="-385" y="664" type="qcurve"/>
+      <point x="-409" y="664"/>
+      <point x="-433" y="635"/>
+      <point x="-440" y="606" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+8 15 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+3 20 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+15
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+3
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+11
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+11
+MDAP[1]	/* MoveDirectAbsPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+12 0 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>73f883012ea22c771abca01042f0cfd50b683bbb0662389e92b36592747aca83ff0bc46e1c293445d4c86f5e98829b6a09b91f4076b53060f730e3d200e9b5c6</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

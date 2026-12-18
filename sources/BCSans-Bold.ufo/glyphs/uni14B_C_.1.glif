@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni14BC.1" format="2">
+  <advance width="407"/>
+  <outline>
+    <contour>
+      <point x="39" y="375" type="qcurve"/>
+      <point x="39" y="467"/>
+      <point x="158" y="563"/>
+      <point x="283" y="563" type="qcurve"/>
+      <point x="368" y="563" type="line"/>
+      <point x="368" y="462" type="line"/>
+      <point x="281" y="462" type="line"/>
+      <point x="218" y="462"/>
+      <point x="162" y="422"/>
+      <point x="162" y="375" type="qcurve"/>
+      <point x="162" y="337"/>
+      <point x="181" y="294"/>
+      <point x="224" y="274"/>
+      <point x="293" y="270"/>
+      <point x="344" y="270" type="qcurve"/>
+      <point x="368" y="270" type="line"/>
+      <point x="368" y="167" type="line"/>
+      <point x="292" y="167" type="line"/>
+      <point x="221" y="167"/>
+      <point x="124" y="195"/>
+      <point x="65" y="249"/>
+      <point x="39" y="326"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+15 16 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+4 5 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+9 0 13
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 27 values pushed */
+6 9 22 9 38 9 54 9 70 9 86 9 102 9 118 9 134 9 150 9 166 9 182 9 198 9 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 9 229 9 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>595202f1bca091cd2abbc6fbc671e7ae4aa63c98e1ce6f1891356f78872d2d31ec321025b169af73ca6a800106e227c6a28f51c6b3a85fe0b0815021510f673e</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

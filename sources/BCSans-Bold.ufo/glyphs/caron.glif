@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caron" format="2">
+  <advance width="504"/>
+  <unicode hex="02C7"/>
+  <outline>
+    <contour>
+      <point x="40" y="766" type="line"/>
+      <point x="139" y="766" type="line"/>
+      <point x="165" y="750"/>
+      <point x="225" y="707"/>
+      <point x="251" y="680" type="qcurve"/>
+      <point x="276" y="707"/>
+      <point x="339" y="750"/>
+      <point x="365" y="766" type="qcurve"/>
+      <point x="464" y="766" type="line"/>
+      <point x="464" y="753" type="line"/>
+      <point x="451" y="740"/>
+      <point x="416" y="703"/>
+      <point x="381" y="662"/>
+      <point x="349" y="622"/>
+      <point x="339" y="606" type="qcurve"/>
+      <point x="165" y="606" type="line"/>
+      <point x="155" y="623"/>
+      <point x="123" y="662"/>
+      <point x="88" y="702"/>
+      <point x="53" y="739"/>
+      <point x="40" y="753" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+8 9 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+8
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDRP[10000]	/* MoveDirectRelPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>32234b5565ae4e3709ff71c5f8d9bb9cbd43c699045873f923bc4d8496d03d5f12392eac202f4362e25779e2b12547e9c0aa7002c608ced1169175245b453c95</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

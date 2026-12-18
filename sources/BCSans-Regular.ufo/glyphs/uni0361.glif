@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0361" format="2">
+  <unicode hex="0361"/>
+  <anchor x="-338" y="608" name="_Anchor-0"/>
+  <anchor x="2" y="847" name="Anchor-5"/>
+  <anchor x="-338" y="608" name="_Anchor-5"/>
+  <outline>
+    <contour>
+      <point x="-4" y="847" type="qcurve"/>
+      <point x="143" y="847"/>
+      <point x="343" y="753"/>
+      <point x="385" y="659" type="qcurve"/>
+      <point x="315" y="659" type="line"/>
+      <point x="280" y="713"/>
+      <point x="124" y="775"/>
+      <point x="-3" y="775" type="qcurve"/>
+      <point x="-111" y="775"/>
+      <point x="-274" y="720"/>
+      <point x="-316" y="659" type="qcurve"/>
+      <point x="-386" y="659" type="line"/>
+      <point x="-361" y="709"/>
+      <point x="-283" y="780"/>
+      <point x="-185" y="826"/>
+      <point x="-69" y="847"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+0 7 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+3 11 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>62137b3508ba8539f86c4ce6b3a61943472534f5f253d78054290e6e1fb201ccac3e9b9aaa3d03aec4652b0da9bcc454c7567b02566b00a6c07a3c0f5587cfb7</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

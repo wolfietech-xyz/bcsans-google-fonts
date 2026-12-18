@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gamma" format="2">
+  <advance width="446"/>
+  <unicode hex="03B3"/>
+  <anchor x="280" y="532" name="Anchor-0"/>
+  <anchor x="482" y="532" name="Anchor-1"/>
+  <anchor x="116" y="-240" name="Anchor-2"/>
+  <anchor x="0" y="0" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="38" y="-240" type="line"/>
+      <point x="50" y="-177"/>
+      <point x="102" y="-46"/>
+      <point x="130" y="8" type="qcurve"/>
+      <point x="48" y="532" type="line"/>
+      <point x="106" y="532" type="line"/>
+      <point x="154" y="194" type="line"/>
+      <point x="158" y="164"/>
+      <point x="166" y="91"/>
+      <point x="167" y="59" type="qcurve"/>
+      <point x="169" y="59" type="line"/>
+      <point x="184" y="94"/>
+      <point x="221" y="168"/>
+      <point x="236" y="196" type="qcurve"/>
+      <point x="424" y="532" type="line"/>
+      <point x="485" y="532" type="line"/>
+      <point x="202" y="28" type="line"/>
+      <point x="164" y="-38"/>
+      <point x="111" y="-174"/>
+      <point x="96" y="-240" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  4
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  4 9
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  14
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  14 9
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>10dd034f823c06b54e4c2184626053064f6d559a5de56ee7c504c90dda12f96ba2baa06f9ec4ebc991b8e308d6a4665548f0ca914f2cde494d505125989c0a1c</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

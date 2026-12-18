@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0315_2" format="2">
+  <anchor x="2" y="536" name="_Anchor-0"/>
+  <outline>
+    <contour>
+      <point x="228" y="646" type="line"/>
+      <point x="268" y="648"/>
+      <point x="297" y="679"/>
+      <point x="297" y="699" type="qcurve"/>
+      <point x="271" y="699"/>
+      <point x="236" y="726"/>
+      <point x="236" y="754" type="qcurve"/>
+      <point x="236" y="785"/>
+      <point x="271" y="810"/>
+      <point x="297" y="810" type="qcurve"/>
+      <point x="325" y="810"/>
+      <point x="356" y="770"/>
+      <point x="356" y="742" type="qcurve"/>
+      <point x="356" y="679"/>
+      <point x="297" y="610"/>
+      <point x="228" y="603" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>29cafc72ed760c0b32526a4e63dfea603e1739ca5fa94c2b1a4ff2aae0dfe7b4d6df602a6271885f103ebdf28a5cc2cad9e448036b882c65caf1e9a01075a3d8</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

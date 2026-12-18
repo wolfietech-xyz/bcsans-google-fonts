@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ocircumflex" format="2">
+  <advance width="564"/>
+  <unicode hex="00F4"/>
+  <anchor x="380" y="764" name="Anchor-0"/>
+  <anchor x="600" y="532" name="Anchor-1"/>
+  <anchor x="236" y="0" name="Anchor-2"/>
+  <anchor x="311" y="266" name="Anchor-3"/>
+  <outline>
+    <component base="o" identifier="component0"/>
+    <component base="circumflex" xOffset="81" identifier="component1"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>component0</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+        <key>component1</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+      </dict>
+      <key>public.truetype.overlap</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

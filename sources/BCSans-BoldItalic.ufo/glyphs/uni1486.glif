@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1486" format="2">
+  <advance width="802"/>
+  <unicode hex="1486"/>
+  <outline>
+    <contour>
+      <point x="-10" y="3" type="line"/>
+      <point x="88" y="463" type="line"/>
+      <point x="97" y="505"/>
+      <point x="136" y="603"/>
+      <point x="208" y="685"/>
+      <point x="319" y="740"/>
+      <point x="401" y="740" type="qcurve"/>
+      <point x="478" y="740"/>
+      <point x="565" y="689"/>
+      <point x="604" y="611"/>
+      <point x="605" y="560"/>
+      <point x="605" y="556" type="qcurve"/>
+      <point x="605" y="515"/>
+      <point x="597" y="477" type="qcurve"/>
+      <point x="588" y="436"/>
+      <point x="545" y="341"/>
+      <point x="471" y="261"/>
+      <point x="362" y="208"/>
+      <point x="286" y="208" type="qcurve"/>
+      <point x="214" y="208"/>
+      <point x="165" y="233" type="qcurve"/>
+      <point x="116" y="3" type="line"/>
+    </contour>
+    <contour>
+      <point x="602" y="330" type="line"/>
+      <point x="687" y="726" type="line"/>
+      <point x="810" y="726" type="line"/>
+      <point x="725" y="330" type="line"/>
+    </contour>
+    <contour>
+      <point x="210" y="446" type="line"/>
+      <point x="207" y="430"/>
+      <point x="207" y="414" type="qcurve"/>
+      <point x="207" y="406"/>
+      <point x="210" y="375"/>
+      <point x="232" y="337"/>
+      <point x="271" y="313"/>
+      <point x="299" y="313" type="qcurve"/>
+      <point x="340" y="313"/>
+      <point x="399" y="342"/>
+      <point x="440" y="389"/>
+      <point x="465" y="449"/>
+      <point x="471" y="480" type="qcurve"/>
+      <point x="477" y="509"/>
+      <point x="477" y="565"/>
+      <point x="456" y="609"/>
+      <point x="413" y="635"/>
+      <point x="376" y="635" type="qcurve"/>
+      <point x="345" y="635"/>
+      <point x="292" y="610"/>
+      <point x="252" y="571"/>
+      <point x="226" y="521"/>
+      <point x="221" y="496" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  23
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  23 28
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+6 43 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+33 18 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+20 18 33
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>538394f91c0ae2f00b1d12dc10ee37648b13e319640cf144725e8346555bff7a5c1af50cb8fbb4dd49d7ba5ce59de4ff4a1ea98b05541806677d68b598ceaa6f</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

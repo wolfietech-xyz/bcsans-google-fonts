@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni031A" format="2">
+  <unicode hex="031A"/>
+  <anchor x="134" y="650" name="_Anchor-1"/>
+  <anchor x="134" y="650" name="_Anchor-6"/>
+  <outline>
+    <contour>
+      <point x="181" y="618" type="line"/>
+      <point x="208" y="745" type="line"/>
+      <point x="-47" y="745" type="line"/>
+      <point x="-38" y="788" type="line"/>
+      <point x="264" y="788" type="line"/>
+      <point x="227" y="618" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+4 1 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+4 2 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0l181+618l208+745l-47+745l-38+788l264+788l227+618|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

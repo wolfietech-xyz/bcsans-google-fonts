@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb.sc" format="2">
+  <anchor x="293" y="572" name="_Anchor-0"/>
+  <anchor x="297" y="760" name="Anchor-5"/>
+  <anchor x="293" y="572" name="_Anchor-5"/>
+  <outline>
+    <contour>
+      <point x="506" y="787" type="line"/>
+      <point x="500" y="710"/>
+      <point x="424" y="636"/>
+      <point x="373" y="636" type="qcurve"/>
+      <point x="346" y="636"/>
+      <point x="296" y="661"/>
+      <point x="246" y="687"/>
+      <point x="223" y="687" type="qcurve"/>
+      <point x="208" y="687"/>
+      <point x="180" y="661"/>
+      <point x="174" y="635" type="qcurve"/>
+      <point x="101" y="635" type="line"/>
+      <point x="107" y="713"/>
+      <point x="182" y="786"/>
+      <point x="234" y="786" type="qcurve"/>
+      <point x="260" y="786"/>
+      <point x="312" y="760"/>
+      <point x="360" y="735"/>
+      <point x="384" y="735" type="qcurve"/>
+      <point x="399" y="735"/>
+      <point x="427" y="761"/>
+      <point x="433" y="787" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+18 3 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+14 7 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+14
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+3
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+10
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+10
+MDAP[1]	/* MoveDirectAbsPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+0 11 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>bd2a4edbe1caf956c8da49315bc2d34fb9a955d8a6b3ee776a81a15498dd213463e2d30856e17df58b18c708a0679073bd6b15ee5a9188de65ca6b50fb377812</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

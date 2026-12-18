@@ -1,0 +1,4437 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>public.glyphOrder</key>
+    <array>
+      <string>.notdef</string>
+      <string>uni0000</string>
+      <string>uni000D</string>
+      <string>space</string>
+      <string>exclam</string>
+      <string>quotedbl</string>
+      <string>numbersign</string>
+      <string>dollar</string>
+      <string>percent</string>
+      <string>ampersand</string>
+      <string>quotesingle</string>
+      <string>parenleft</string>
+      <string>parenright</string>
+      <string>asterisk</string>
+      <string>plus</string>
+      <string>comma</string>
+      <string>hyphen</string>
+      <string>period</string>
+      <string>slash</string>
+      <string>zero</string>
+      <string>one</string>
+      <string>two</string>
+      <string>three</string>
+      <string>four</string>
+      <string>five</string>
+      <string>six</string>
+      <string>seven</string>
+      <string>eight</string>
+      <string>nine</string>
+      <string>colon</string>
+      <string>semicolon</string>
+      <string>less</string>
+      <string>equal</string>
+      <string>greater</string>
+      <string>question</string>
+      <string>at</string>
+      <string>A</string>
+      <string>B</string>
+      <string>C</string>
+      <string>D</string>
+      <string>E</string>
+      <string>F</string>
+      <string>G</string>
+      <string>H</string>
+      <string>I</string>
+      <string>J</string>
+      <string>K</string>
+      <string>L</string>
+      <string>M</string>
+      <string>N</string>
+      <string>O</string>
+      <string>P</string>
+      <string>Q</string>
+      <string>R</string>
+      <string>S</string>
+      <string>T</string>
+      <string>U</string>
+      <string>V</string>
+      <string>W</string>
+      <string>X</string>
+      <string>Y</string>
+      <string>Z</string>
+      <string>bracketleft</string>
+      <string>backslash</string>
+      <string>bracketright</string>
+      <string>asciicircum</string>
+      <string>underscore</string>
+      <string>grave</string>
+      <string>a</string>
+      <string>b</string>
+      <string>c</string>
+      <string>d</string>
+      <string>e</string>
+      <string>f</string>
+      <string>g</string>
+      <string>h</string>
+      <string>i</string>
+      <string>j</string>
+      <string>k</string>
+      <string>l</string>
+      <string>m</string>
+      <string>n</string>
+      <string>o</string>
+      <string>p</string>
+      <string>q</string>
+      <string>r</string>
+      <string>s</string>
+      <string>t</string>
+      <string>u</string>
+      <string>v</string>
+      <string>w</string>
+      <string>x</string>
+      <string>y</string>
+      <string>z</string>
+      <string>braceleft</string>
+      <string>bar</string>
+      <string>braceright</string>
+      <string>asciitilde</string>
+      <string>uni00A0</string>
+      <string>exclamdown</string>
+      <string>cent</string>
+      <string>sterling</string>
+      <string>currency</string>
+      <string>yen</string>
+      <string>brokenbar</string>
+      <string>section</string>
+      <string>dieresis</string>
+      <string>copyright</string>
+      <string>ordfeminine</string>
+      <string>guillemotleft</string>
+      <string>logicalnot</string>
+      <string>uni00AD</string>
+      <string>registered</string>
+      <string>macron</string>
+      <string>degree</string>
+      <string>plusminus</string>
+      <string>twosuperior</string>
+      <string>threesuperior</string>
+      <string>acute</string>
+      <string>uni00B5</string>
+      <string>paragraph</string>
+      <string>periodcentered</string>
+      <string>cedilla</string>
+      <string>onesuperior</string>
+      <string>ordmasculine</string>
+      <string>guillemotright</string>
+      <string>onequarter</string>
+      <string>onehalf</string>
+      <string>threequarters</string>
+      <string>questiondown</string>
+      <string>Agrave</string>
+      <string>Aacute</string>
+      <string>Acircumflex</string>
+      <string>Atilde</string>
+      <string>Adieresis</string>
+      <string>Aring</string>
+      <string>AE</string>
+      <string>Ccedilla</string>
+      <string>Egrave</string>
+      <string>Eacute</string>
+      <string>Ecircumflex</string>
+      <string>Edieresis</string>
+      <string>Igrave</string>
+      <string>Iacute</string>
+      <string>Icircumflex</string>
+      <string>Idieresis</string>
+      <string>Eth</string>
+      <string>Ntilde</string>
+      <string>Ograve</string>
+      <string>Oacute</string>
+      <string>Ocircumflex</string>
+      <string>Otilde</string>
+      <string>Odieresis</string>
+      <string>multiply</string>
+      <string>Oslash</string>
+      <string>Ugrave</string>
+      <string>Uacute</string>
+      <string>Ucircumflex</string>
+      <string>Udieresis</string>
+      <string>Yacute</string>
+      <string>Thorn</string>
+      <string>germandbls</string>
+      <string>agrave</string>
+      <string>aacute</string>
+      <string>acircumflex</string>
+      <string>atilde</string>
+      <string>adieresis</string>
+      <string>aring</string>
+      <string>ae</string>
+      <string>ccedilla</string>
+      <string>egrave</string>
+      <string>eacute</string>
+      <string>ecircumflex</string>
+      <string>edieresis</string>
+      <string>igrave</string>
+      <string>iacute</string>
+      <string>icircumflex</string>
+      <string>idieresis</string>
+      <string>eth</string>
+      <string>ntilde</string>
+      <string>ograve</string>
+      <string>oacute</string>
+      <string>ocircumflex</string>
+      <string>otilde</string>
+      <string>odieresis</string>
+      <string>divide</string>
+      <string>oslash</string>
+      <string>ugrave</string>
+      <string>uacute</string>
+      <string>ucircumflex</string>
+      <string>udieresis</string>
+      <string>yacute</string>
+      <string>thorn</string>
+      <string>ydieresis</string>
+      <string>Amacron</string>
+      <string>amacron</string>
+      <string>Abreve</string>
+      <string>abreve</string>
+      <string>Aogonek</string>
+      <string>aogonek</string>
+      <string>Cacute</string>
+      <string>cacute</string>
+      <string>Ccircumflex</string>
+      <string>ccircumflex</string>
+      <string>Cdotaccent</string>
+      <string>cdotaccent</string>
+      <string>Ccaron</string>
+      <string>ccaron</string>
+      <string>Dcaron</string>
+      <string>dcaron</string>
+      <string>Dcroat</string>
+      <string>dcroat</string>
+      <string>Emacron</string>
+      <string>emacron</string>
+      <string>Ebreve</string>
+      <string>ebreve</string>
+      <string>Edotaccent</string>
+      <string>edotaccent</string>
+      <string>Eogonek</string>
+      <string>eogonek</string>
+      <string>Ecaron</string>
+      <string>ecaron</string>
+      <string>Gcircumflex</string>
+      <string>gcircumflex</string>
+      <string>Gbreve</string>
+      <string>gbreve</string>
+      <string>Gdotaccent</string>
+      <string>gdotaccent</string>
+      <string>uni0122</string>
+      <string>uni0123</string>
+      <string>Hcircumflex</string>
+      <string>hcircumflex</string>
+      <string>Hbar</string>
+      <string>hbar</string>
+      <string>Itilde</string>
+      <string>itilde</string>
+      <string>Imacron</string>
+      <string>imacron</string>
+      <string>Ibreve</string>
+      <string>ibreve</string>
+      <string>Iogonek</string>
+      <string>iogonek</string>
+      <string>Idotaccent</string>
+      <string>dotlessi</string>
+      <string>IJ</string>
+      <string>ij</string>
+      <string>Jcircumflex</string>
+      <string>jcircumflex</string>
+      <string>uni0136</string>
+      <string>uni0137</string>
+      <string>kgreenlandic</string>
+      <string>Lacute</string>
+      <string>lacute</string>
+      <string>uni013B</string>
+      <string>uni013C</string>
+      <string>Lcaron</string>
+      <string>lcaron</string>
+      <string>Ldot</string>
+      <string>ldot</string>
+      <string>Lslash</string>
+      <string>lslash</string>
+      <string>Nacute</string>
+      <string>nacute</string>
+      <string>uni0145</string>
+      <string>uni0146</string>
+      <string>Ncaron</string>
+      <string>ncaron</string>
+      <string>napostrophe</string>
+      <string>Eng</string>
+      <string>eng</string>
+      <string>Omacron</string>
+      <string>omacron</string>
+      <string>Obreve</string>
+      <string>obreve</string>
+      <string>Ohungarumlaut</string>
+      <string>ohungarumlaut</string>
+      <string>OE</string>
+      <string>oe</string>
+      <string>Racute</string>
+      <string>racute</string>
+      <string>uni0156</string>
+      <string>uni0157</string>
+      <string>Rcaron</string>
+      <string>rcaron</string>
+      <string>Sacute</string>
+      <string>sacute</string>
+      <string>Scircumflex</string>
+      <string>scircumflex</string>
+      <string>Scedilla</string>
+      <string>scedilla</string>
+      <string>Scaron</string>
+      <string>scaron</string>
+      <string>uni0162</string>
+      <string>uni0163</string>
+      <string>Tcaron</string>
+      <string>tcaron</string>
+      <string>Tbar</string>
+      <string>tbar</string>
+      <string>Utilde</string>
+      <string>utilde</string>
+      <string>Umacron</string>
+      <string>umacron</string>
+      <string>Ubreve</string>
+      <string>ubreve</string>
+      <string>Uring</string>
+      <string>uring</string>
+      <string>Uhungarumlaut</string>
+      <string>uhungarumlaut</string>
+      <string>Uogonek</string>
+      <string>uogonek</string>
+      <string>Wcircumflex</string>
+      <string>wcircumflex</string>
+      <string>Ycircumflex</string>
+      <string>ycircumflex</string>
+      <string>Ydieresis</string>
+      <string>Zacute</string>
+      <string>zacute</string>
+      <string>Zdotaccent</string>
+      <string>zdotaccent</string>
+      <string>Zcaron</string>
+      <string>zcaron</string>
+      <string>longs</string>
+      <string>uni0180</string>
+      <string>uni0181</string>
+      <string>uni0182</string>
+      <string>uni0183</string>
+      <string>uni0184</string>
+      <string>uni0185</string>
+      <string>uni0186</string>
+      <string>uni0187</string>
+      <string>uni0188</string>
+      <string>uni0189</string>
+      <string>uni018A</string>
+      <string>uni018B</string>
+      <string>uni018C</string>
+      <string>uni018D</string>
+      <string>uni018E</string>
+      <string>uni018F</string>
+      <string>uni0190</string>
+      <string>uni0191</string>
+      <string>florin</string>
+      <string>uni0193</string>
+      <string>uni0194</string>
+      <string>uni0195</string>
+      <string>uni0196</string>
+      <string>uni0197</string>
+      <string>uni0198</string>
+      <string>uni0199</string>
+      <string>uni019A</string>
+      <string>uni019B</string>
+      <string>uni019C</string>
+      <string>uni019D</string>
+      <string>uni019E</string>
+      <string>uni019F</string>
+      <string>Ohorn</string>
+      <string>ohorn</string>
+      <string>uni01A2</string>
+      <string>uni01A3</string>
+      <string>uni01A4</string>
+      <string>uni01A5</string>
+      <string>uni01A6</string>
+      <string>uni01A7</string>
+      <string>uni01A8</string>
+      <string>uni01A9</string>
+      <string>uni01AA</string>
+      <string>uni01AB</string>
+      <string>uni01AC</string>
+      <string>uni01AD</string>
+      <string>uni01AE</string>
+      <string>Uhorn</string>
+      <string>uhorn</string>
+      <string>uni01B1</string>
+      <string>uni01B2</string>
+      <string>uni01B3</string>
+      <string>uni01B4</string>
+      <string>uni01B5</string>
+      <string>uni01B6</string>
+      <string>uni01B7</string>
+      <string>uni01B8</string>
+      <string>uni01B9</string>
+      <string>uni01BA</string>
+      <string>uni01BB</string>
+      <string>uni01BC</string>
+      <string>uni01BD</string>
+      <string>uni01BE</string>
+      <string>uni01BF</string>
+      <string>uni01C0</string>
+      <string>uni01C1</string>
+      <string>uni01C2</string>
+      <string>uni01C3</string>
+      <string>uni01C4</string>
+      <string>uni01C5</string>
+      <string>uni01C6</string>
+      <string>uni01C7</string>
+      <string>uni01C8</string>
+      <string>uni01C9</string>
+      <string>uni01CA</string>
+      <string>uni01CB</string>
+      <string>uni01CC</string>
+      <string>uni01CD</string>
+      <string>uni01CE</string>
+      <string>uni01CF</string>
+      <string>uni01D0</string>
+      <string>uni01D1</string>
+      <string>uni01D2</string>
+      <string>uni01D3</string>
+      <string>uni01D4</string>
+      <string>uni01D5</string>
+      <string>uni01D6</string>
+      <string>uni01D7</string>
+      <string>uni01D8</string>
+      <string>uni01D9</string>
+      <string>uni01DA</string>
+      <string>uni01DB</string>
+      <string>uni01DC</string>
+      <string>uni01DD</string>
+      <string>uni01DE</string>
+      <string>uni01DF</string>
+      <string>uni01E0</string>
+      <string>uni01E1</string>
+      <string>uni01E2</string>
+      <string>uni01E3</string>
+      <string>uni01E4</string>
+      <string>uni01E5</string>
+      <string>Gcaron</string>
+      <string>gcaron</string>
+      <string>uni01E8</string>
+      <string>uni01E9</string>
+      <string>uni01EA</string>
+      <string>uni01EB</string>
+      <string>uni01EC</string>
+      <string>uni01ED</string>
+      <string>uni01EE</string>
+      <string>uni01EF</string>
+      <string>uni01F0</string>
+      <string>uni01F1</string>
+      <string>uni01F2</string>
+      <string>uni01F3</string>
+      <string>uni01F4</string>
+      <string>uni01F5</string>
+      <string>uni01F6</string>
+      <string>uni01F7</string>
+      <string>uni01F8</string>
+      <string>uni01F9</string>
+      <string>Aringacute</string>
+      <string>aringacute</string>
+      <string>AEacute</string>
+      <string>aeacute</string>
+      <string>Oslashacute</string>
+      <string>oslashacute</string>
+      <string>uni0200</string>
+      <string>uni0201</string>
+      <string>uni0202</string>
+      <string>uni0203</string>
+      <string>uni0204</string>
+      <string>uni0205</string>
+      <string>uni0206</string>
+      <string>uni0207</string>
+      <string>uni0208</string>
+      <string>uni0209</string>
+      <string>uni020A</string>
+      <string>uni020B</string>
+      <string>uni020C</string>
+      <string>uni020D</string>
+      <string>uni020E</string>
+      <string>uni020F</string>
+      <string>uni0210</string>
+      <string>uni0211</string>
+      <string>uni0212</string>
+      <string>uni0213</string>
+      <string>uni0214</string>
+      <string>uni0215</string>
+      <string>uni0216</string>
+      <string>uni0217</string>
+      <string>uni0218</string>
+      <string>uni0219</string>
+      <string>uni021A</string>
+      <string>uni021B</string>
+      <string>uni021C</string>
+      <string>uni021D</string>
+      <string>uni021E</string>
+      <string>uni021F</string>
+      <string>uni0220</string>
+      <string>uni0221</string>
+      <string>uni0222</string>
+      <string>uni0223</string>
+      <string>uni0224</string>
+      <string>uni0225</string>
+      <string>uni0226</string>
+      <string>uni0227</string>
+      <string>uni0228</string>
+      <string>uni0229</string>
+      <string>uni022A</string>
+      <string>uni022B</string>
+      <string>uni022C</string>
+      <string>uni022D</string>
+      <string>uni022E</string>
+      <string>uni022F</string>
+      <string>uni0230</string>
+      <string>uni0231</string>
+      <string>uni0232</string>
+      <string>uni0233</string>
+      <string>uni0234</string>
+      <string>uni0235</string>
+      <string>uni0236</string>
+      <string>uni0237</string>
+      <string>uni0238</string>
+      <string>uni0239</string>
+      <string>uni023A</string>
+      <string>uni023B</string>
+      <string>uni023C</string>
+      <string>uni023D</string>
+      <string>uni023E</string>
+      <string>uni023F</string>
+      <string>uni0240</string>
+      <string>uni0241</string>
+      <string>uni0242</string>
+      <string>uni0243</string>
+      <string>uni0244</string>
+      <string>uni0245</string>
+      <string>uni0246</string>
+      <string>uni0247</string>
+      <string>uni0248</string>
+      <string>uni0249</string>
+      <string>uni024A</string>
+      <string>uni024B</string>
+      <string>uni024C</string>
+      <string>uni024D</string>
+      <string>uni024E</string>
+      <string>uni024F</string>
+      <string>uni0250</string>
+      <string>uni0251</string>
+      <string>uni0252</string>
+      <string>uni0253</string>
+      <string>uni0254</string>
+      <string>uni0255</string>
+      <string>uni0256</string>
+      <string>uni0257</string>
+      <string>uni0258</string>
+      <string>uni0259</string>
+      <string>uni025A</string>
+      <string>uni025B</string>
+      <string>uni025C</string>
+      <string>uni025D</string>
+      <string>uni025E</string>
+      <string>uni025F</string>
+      <string>uni0260</string>
+      <string>uni0261</string>
+      <string>uni0262</string>
+      <string>uni0263</string>
+      <string>uni0264</string>
+      <string>uni0265</string>
+      <string>uni0266</string>
+      <string>uni0267</string>
+      <string>uni0268</string>
+      <string>uni0269</string>
+      <string>uni026A</string>
+      <string>uni026B</string>
+      <string>uni026C</string>
+      <string>uni026D</string>
+      <string>uni026E</string>
+      <string>uni026F</string>
+      <string>uni0270</string>
+      <string>uni0271</string>
+      <string>uni0272</string>
+      <string>uni0273</string>
+      <string>uni0274</string>
+      <string>uni0275</string>
+      <string>uni0276</string>
+      <string>uni0277</string>
+      <string>uni0278</string>
+      <string>uni0279</string>
+      <string>uni027A</string>
+      <string>uni027B</string>
+      <string>uni027C</string>
+      <string>uni027D</string>
+      <string>uni027E</string>
+      <string>uni027F</string>
+      <string>uni0280</string>
+      <string>uni0281</string>
+      <string>uni0282</string>
+      <string>uni0283</string>
+      <string>uni0284</string>
+      <string>uni0285</string>
+      <string>uni0286</string>
+      <string>uni0287</string>
+      <string>uni0288</string>
+      <string>uni0289</string>
+      <string>uni028A</string>
+      <string>uni028B</string>
+      <string>uni028C</string>
+      <string>uni028D</string>
+      <string>uni028E</string>
+      <string>uni028F</string>
+      <string>uni0290</string>
+      <string>uni0291</string>
+      <string>uni0292</string>
+      <string>uni0293</string>
+      <string>uni0294</string>
+      <string>uni0295</string>
+      <string>uni0296</string>
+      <string>uni0297</string>
+      <string>uni0298</string>
+      <string>uni0299</string>
+      <string>uni029A</string>
+      <string>uni029B</string>
+      <string>uni029C</string>
+      <string>uni029D</string>
+      <string>uni029E</string>
+      <string>uni029F</string>
+      <string>uni02A0</string>
+      <string>uni02A1</string>
+      <string>uni02A2</string>
+      <string>uni02A3</string>
+      <string>uni02A4</string>
+      <string>uni02A5</string>
+      <string>uni02A6</string>
+      <string>uni02A7</string>
+      <string>uni02A8</string>
+      <string>uni02A9</string>
+      <string>uni02AA</string>
+      <string>uni02AB</string>
+      <string>uni02AC</string>
+      <string>uni02AD</string>
+      <string>uni02AE</string>
+      <string>uni02AF</string>
+      <string>uni02B0</string>
+      <string>uni02B1</string>
+      <string>uni02B2</string>
+      <string>uni02B3</string>
+      <string>uni02B4</string>
+      <string>uni02B5</string>
+      <string>uni02B6</string>
+      <string>uni02B7</string>
+      <string>uni02B8</string>
+      <string>uni02B9</string>
+      <string>uni02BA</string>
+      <string>uni02BB</string>
+      <string>uni02BC</string>
+      <string>uni02BD</string>
+      <string>uni02BE</string>
+      <string>uni02BF</string>
+      <string>uni02C0</string>
+      <string>uni02C1</string>
+      <string>uni02C2</string>
+      <string>uni02C3</string>
+      <string>uni02C4</string>
+      <string>uni02C5</string>
+      <string>circumflex</string>
+      <string>caron</string>
+      <string>uni02C8</string>
+      <string>uni02C9</string>
+      <string>uni02CA</string>
+      <string>uni02CB</string>
+      <string>uni02CC</string>
+      <string>uni02CD</string>
+      <string>uni02CE</string>
+      <string>uni02CF</string>
+      <string>uni02D0</string>
+      <string>uni02D1</string>
+      <string>uni02D2</string>
+      <string>uni02D3</string>
+      <string>uni02D4</string>
+      <string>uni02D5</string>
+      <string>uni02D6</string>
+      <string>uni02D7</string>
+      <string>breve</string>
+      <string>dotaccent</string>
+      <string>ring</string>
+      <string>ogonek</string>
+      <string>tilde</string>
+      <string>hungarumlaut</string>
+      <string>uni02DE</string>
+      <string>uni02DF</string>
+      <string>uni02E0</string>
+      <string>uni02E1</string>
+      <string>uni02E2</string>
+      <string>uni02E3</string>
+      <string>uni02E4</string>
+      <string>uni02E5</string>
+      <string>uni02E6</string>
+      <string>uni02E7</string>
+      <string>uni02E8</string>
+      <string>uni02E9</string>
+      <string>uni02EA</string>
+      <string>uni02EB</string>
+      <string>uni02EC</string>
+      <string>uni02ED</string>
+      <string>uni02EE</string>
+      <string>uni02EF</string>
+      <string>uni02F0</string>
+      <string>uni02F1</string>
+      <string>uni02F2</string>
+      <string>uni02F3</string>
+      <string>uni02F4</string>
+      <string>uni02F5</string>
+      <string>uni02F6</string>
+      <string>uni02F7</string>
+      <string>uni02F8</string>
+      <string>uni02F9</string>
+      <string>uni02FA</string>
+      <string>uni02FB</string>
+      <string>uni02FC</string>
+      <string>uni02FD</string>
+      <string>uni02FE</string>
+      <string>uni02FF</string>
+      <string>gravecomb</string>
+      <string>acutecomb</string>
+      <string>uni0302</string>
+      <string>tildecomb</string>
+      <string>uni0304</string>
+      <string>uni0305</string>
+      <string>uni0306</string>
+      <string>uni0307</string>
+      <string>uni0308</string>
+      <string>hookabovecomb</string>
+      <string>uni030A</string>
+      <string>uni030B</string>
+      <string>uni030C</string>
+      <string>uni030D</string>
+      <string>uni030E</string>
+      <string>uni030F</string>
+      <string>uni0310</string>
+      <string>uni0311</string>
+      <string>uni0312</string>
+      <string>uni0313</string>
+      <string>uni0314</string>
+      <string>uni0315</string>
+      <string>uni0316</string>
+      <string>uni0317</string>
+      <string>uni0318</string>
+      <string>uni0319</string>
+      <string>uni031A</string>
+      <string>uni031B</string>
+      <string>uni031C</string>
+      <string>uni031D</string>
+      <string>uni031E</string>
+      <string>uni031F</string>
+      <string>uni0320</string>
+      <string>uni0321</string>
+      <string>uni0322</string>
+      <string>dotbelowcomb</string>
+      <string>uni0324</string>
+      <string>uni0325</string>
+      <string>uni0326</string>
+      <string>uni0327</string>
+      <string>uni0328</string>
+      <string>uni0329</string>
+      <string>uni032A</string>
+      <string>uni032B</string>
+      <string>uni032C</string>
+      <string>uni032D</string>
+      <string>uni032E</string>
+      <string>uni032F</string>
+      <string>uni0330</string>
+      <string>uni0331</string>
+      <string>uni0332</string>
+      <string>uni0333</string>
+      <string>uni0334</string>
+      <string>uni0335</string>
+      <string>uni0336</string>
+      <string>uni0337</string>
+      <string>uni0338</string>
+      <string>uni0339</string>
+      <string>uni033A</string>
+      <string>uni033B</string>
+      <string>uni033C</string>
+      <string>uni033D</string>
+      <string>uni033E</string>
+      <string>uni033F</string>
+      <string>uni0340</string>
+      <string>uni0341</string>
+      <string>uni0342</string>
+      <string>uni0343</string>
+      <string>uni0344</string>
+      <string>uni0345</string>
+      <string>uni0346</string>
+      <string>uni0347</string>
+      <string>uni0348</string>
+      <string>uni0349</string>
+      <string>uni034A</string>
+      <string>uni034B</string>
+      <string>uni034C</string>
+      <string>uni034D</string>
+      <string>uni034E</string>
+      <string>uni034F</string>
+      <string>uni0350</string>
+      <string>uni0351</string>
+      <string>uni0352</string>
+      <string>uni0353</string>
+      <string>uni0354</string>
+      <string>uni0355</string>
+      <string>uni0356</string>
+      <string>uni0357</string>
+      <string>uni0358</string>
+      <string>uni0359</string>
+      <string>uni035A</string>
+      <string>uni035B</string>
+      <string>uni035C</string>
+      <string>uni035D</string>
+      <string>uni035E</string>
+      <string>uni035F</string>
+      <string>uni0360</string>
+      <string>uni0361</string>
+      <string>uni0362</string>
+      <string>uni0363</string>
+      <string>uni0364</string>
+      <string>uni0365</string>
+      <string>uni0366</string>
+      <string>uni0367</string>
+      <string>uni0368</string>
+      <string>uni0369</string>
+      <string>uni036A</string>
+      <string>uni036B</string>
+      <string>uni036C</string>
+      <string>uni036D</string>
+      <string>uni036E</string>
+      <string>uni036F</string>
+      <string>uni0370</string>
+      <string>uni0371</string>
+      <string>uni0372</string>
+      <string>uni0373</string>
+      <string>uni0374</string>
+      <string>uni0375</string>
+      <string>uni0376</string>
+      <string>uni0377</string>
+      <string>uni037A</string>
+      <string>uni037B</string>
+      <string>uni037C</string>
+      <string>uni037D</string>
+      <string>uni037E</string>
+      <string>uni037F</string>
+      <string>tonos</string>
+      <string>dieresistonos</string>
+      <string>Alphatonos</string>
+      <string>anoteleia</string>
+      <string>Epsilontonos</string>
+      <string>Etatonos</string>
+      <string>Iotatonos</string>
+      <string>Omicrontonos</string>
+      <string>Upsilontonos</string>
+      <string>Omegatonos</string>
+      <string>iotadieresistonos</string>
+      <string>Alpha</string>
+      <string>Beta</string>
+      <string>Gamma</string>
+      <string>uni0394</string>
+      <string>Epsilon</string>
+      <string>Zeta</string>
+      <string>Eta</string>
+      <string>Theta</string>
+      <string>Iota</string>
+      <string>Kappa</string>
+      <string>Lambda</string>
+      <string>Mu</string>
+      <string>Nu</string>
+      <string>Xi</string>
+      <string>Omicron</string>
+      <string>Pi</string>
+      <string>Rho</string>
+      <string>Sigma</string>
+      <string>Tau</string>
+      <string>Upsilon</string>
+      <string>Phi</string>
+      <string>Chi</string>
+      <string>Psi</string>
+      <string>uni03A9</string>
+      <string>Iotadieresis</string>
+      <string>Upsilondieresis</string>
+      <string>alphatonos</string>
+      <string>epsilontonos</string>
+      <string>etatonos</string>
+      <string>iotatonos</string>
+      <string>upsilondieresistonos</string>
+      <string>alpha</string>
+      <string>beta</string>
+      <string>gamma</string>
+      <string>delta</string>
+      <string>epsilon</string>
+      <string>zeta</string>
+      <string>eta</string>
+      <string>theta</string>
+      <string>iota</string>
+      <string>kappa</string>
+      <string>lambda</string>
+      <string>uni03BC</string>
+      <string>nu</string>
+      <string>xi</string>
+      <string>omicron</string>
+      <string>pi</string>
+      <string>rho</string>
+      <string>uni03C2</string>
+      <string>sigma</string>
+      <string>tau</string>
+      <string>upsilon</string>
+      <string>phi</string>
+      <string>chi</string>
+      <string>psi</string>
+      <string>omega</string>
+      <string>iotadieresis</string>
+      <string>upsilondieresis</string>
+      <string>omicrontonos</string>
+      <string>upsilontonos</string>
+      <string>omegatonos</string>
+      <string>uni03CF</string>
+      <string>uni03D0</string>
+      <string>uni03D1</string>
+      <string>uni03D2</string>
+      <string>uni03D3</string>
+      <string>uni03D4</string>
+      <string>uni03D5</string>
+      <string>uni03D6</string>
+      <string>uni03D7</string>
+      <string>uni03D8</string>
+      <string>uni03D9</string>
+      <string>uni03DA</string>
+      <string>uni03DB</string>
+      <string>uni03DC</string>
+      <string>uni03DD</string>
+      <string>uni03DE</string>
+      <string>uni03DF</string>
+      <string>uni03E0</string>
+      <string>uni03E1</string>
+      <string>uni03F0</string>
+      <string>uni03F1</string>
+      <string>uni03F2</string>
+      <string>uni03F3</string>
+      <string>uni03F4</string>
+      <string>uni03F5</string>
+      <string>uni03F6</string>
+      <string>uni03F7</string>
+      <string>uni03F8</string>
+      <string>uni03F9</string>
+      <string>uni03FA</string>
+      <string>uni03FB</string>
+      <string>uni03FC</string>
+      <string>uni03FD</string>
+      <string>uni03FE</string>
+      <string>uni03FF</string>
+      <string>uni0485</string>
+      <string>uni0486</string>
+      <string>uni1400</string>
+      <string>uni1401</string>
+      <string>uni1402</string>
+      <string>uni1403</string>
+      <string>uni1404</string>
+      <string>uni1405</string>
+      <string>uni1406</string>
+      <string>uni1407</string>
+      <string>uni1408</string>
+      <string>uni1409</string>
+      <string>uni140A</string>
+      <string>uni140B</string>
+      <string>uni140C</string>
+      <string>uni140D</string>
+      <string>uni140E</string>
+      <string>uni140F</string>
+      <string>uni1410</string>
+      <string>uni1411</string>
+      <string>uni1412</string>
+      <string>uni1413</string>
+      <string>uni1414</string>
+      <string>uni1415</string>
+      <string>uni1416</string>
+      <string>uni1417</string>
+      <string>uni1418</string>
+      <string>uni1419</string>
+      <string>uni141A</string>
+      <string>uni141B</string>
+      <string>uni141C</string>
+      <string>uni141D</string>
+      <string>uni141E</string>
+      <string>uni141F</string>
+      <string>uni1420</string>
+      <string>uni1421</string>
+      <string>uni1422</string>
+      <string>uni1423</string>
+      <string>uni1424</string>
+      <string>uni1425</string>
+      <string>uni1426</string>
+      <string>uni1427</string>
+      <string>uni1428</string>
+      <string>uni1429</string>
+      <string>uni142A</string>
+      <string>uni142B</string>
+      <string>uni142C</string>
+      <string>uni142D</string>
+      <string>uni142E</string>
+      <string>uni142F</string>
+      <string>uni1430</string>
+      <string>uni1431</string>
+      <string>uni1432</string>
+      <string>uni1433</string>
+      <string>uni1434</string>
+      <string>uni1435</string>
+      <string>uni1436</string>
+      <string>uni1437</string>
+      <string>uni1438</string>
+      <string>uni1439</string>
+      <string>uni143A</string>
+      <string>uni143B</string>
+      <string>uni143C</string>
+      <string>uni143D</string>
+      <string>uni143E</string>
+      <string>uni143F</string>
+      <string>uni1440</string>
+      <string>uni1441</string>
+      <string>uni1442</string>
+      <string>uni1443</string>
+      <string>uni1444</string>
+      <string>uni1445</string>
+      <string>uni1446</string>
+      <string>uni1447</string>
+      <string>uni1448</string>
+      <string>uni1449</string>
+      <string>uni144A</string>
+      <string>uni144B</string>
+      <string>uni144C</string>
+      <string>uni144D</string>
+      <string>uni144E</string>
+      <string>uni144F</string>
+      <string>uni1450</string>
+      <string>uni1451</string>
+      <string>uni1452</string>
+      <string>uni1453</string>
+      <string>uni1454</string>
+      <string>uni1455</string>
+      <string>uni1456</string>
+      <string>uni1457</string>
+      <string>uni1458</string>
+      <string>uni1459</string>
+      <string>uni145A</string>
+      <string>uni145B</string>
+      <string>uni145C</string>
+      <string>uni145D</string>
+      <string>uni145E</string>
+      <string>uni145F</string>
+      <string>uni1460</string>
+      <string>uni1461</string>
+      <string>uni1462</string>
+      <string>uni1463</string>
+      <string>uni1464</string>
+      <string>uni1465</string>
+      <string>uni1466</string>
+      <string>uni1467</string>
+      <string>uni1468</string>
+      <string>uni1469</string>
+      <string>uni146A</string>
+      <string>uni146B</string>
+      <string>uni146C</string>
+      <string>uni146D</string>
+      <string>uni146E</string>
+      <string>uni146F</string>
+      <string>uni1470</string>
+      <string>uni1471</string>
+      <string>uni1472</string>
+      <string>uni1473</string>
+      <string>uni1474</string>
+      <string>uni1475</string>
+      <string>uni1476</string>
+      <string>uni1477</string>
+      <string>uni1478</string>
+      <string>uni1479</string>
+      <string>uni147A</string>
+      <string>uni147B</string>
+      <string>uni147C</string>
+      <string>uni147D</string>
+      <string>uni147E</string>
+      <string>uni147F</string>
+      <string>uni1480</string>
+      <string>uni1481</string>
+      <string>uni1482</string>
+      <string>uni1483</string>
+      <string>uni1484</string>
+      <string>uni1485</string>
+      <string>uni1486</string>
+      <string>uni1487</string>
+      <string>uni1488</string>
+      <string>uni1489</string>
+      <string>uni148A</string>
+      <string>uni148B</string>
+      <string>uni148C</string>
+      <string>uni148D</string>
+      <string>uni148E</string>
+      <string>uni148F</string>
+      <string>uni1490</string>
+      <string>uni1491</string>
+      <string>uni1492</string>
+      <string>uni1493</string>
+      <string>uni1494</string>
+      <string>uni1495</string>
+      <string>uni1496</string>
+      <string>uni1497</string>
+      <string>uni1498</string>
+      <string>uni1499</string>
+      <string>uni149A</string>
+      <string>uni149B</string>
+      <string>uni149C</string>
+      <string>uni149D</string>
+      <string>uni149E</string>
+      <string>uni149F</string>
+      <string>uni14A0</string>
+      <string>uni14A1</string>
+      <string>uni14A2</string>
+      <string>uni14A3</string>
+      <string>uni14A4</string>
+      <string>uni14A5</string>
+      <string>uni14A6</string>
+      <string>uni14A7</string>
+      <string>uni14A8</string>
+      <string>uni14A9</string>
+      <string>uni14AA</string>
+      <string>uni14AB</string>
+      <string>uni14AC</string>
+      <string>uni14AD</string>
+      <string>uni14AE</string>
+      <string>uni14AF</string>
+      <string>uni14B0</string>
+      <string>uni14B1</string>
+      <string>uni14B2</string>
+      <string>uni14B3</string>
+      <string>uni14B4</string>
+      <string>uni14B5</string>
+      <string>uni14B6</string>
+      <string>uni14B7</string>
+      <string>uni14B8</string>
+      <string>uni14B9</string>
+      <string>uni14BA</string>
+      <string>uni14BB</string>
+      <string>uni14BC</string>
+      <string>uni14BD</string>
+      <string>uni14BE</string>
+      <string>uni14BF</string>
+      <string>uni14C0</string>
+      <string>uni14C1</string>
+      <string>uni14C2</string>
+      <string>uni14C3</string>
+      <string>uni14C4</string>
+      <string>uni14C5</string>
+      <string>uni14C6</string>
+      <string>uni14C7</string>
+      <string>uni14C8</string>
+      <string>uni14C9</string>
+      <string>uni14CA</string>
+      <string>uni14CB</string>
+      <string>uni14CC</string>
+      <string>uni14CD</string>
+      <string>uni14CE</string>
+      <string>uni14CF</string>
+      <string>uni14D0</string>
+      <string>uni14D1</string>
+      <string>uni14D2</string>
+      <string>uni14D3</string>
+      <string>uni14D4</string>
+      <string>uni14D5</string>
+      <string>uni14D6</string>
+      <string>uni14D7</string>
+      <string>uni14D8</string>
+      <string>uni14D9</string>
+      <string>uni14DA</string>
+      <string>uni14DB</string>
+      <string>uni14DC</string>
+      <string>uni14DD</string>
+      <string>uni14DE</string>
+      <string>uni14DF</string>
+      <string>uni14E0</string>
+      <string>uni14E1</string>
+      <string>uni14E2</string>
+      <string>uni14E3</string>
+      <string>uni14E4</string>
+      <string>uni14E5</string>
+      <string>uni14E6</string>
+      <string>uni14E7</string>
+      <string>uni14E8</string>
+      <string>uni14E9</string>
+      <string>uni14EA</string>
+      <string>uni14EB</string>
+      <string>uni14EC</string>
+      <string>uni14ED</string>
+      <string>uni14EE</string>
+      <string>uni14EF</string>
+      <string>uni14F0</string>
+      <string>uni14F1</string>
+      <string>uni14F2</string>
+      <string>uni14F3</string>
+      <string>uni14F4</string>
+      <string>uni14F5</string>
+      <string>uni14F6</string>
+      <string>uni14F7</string>
+      <string>uni14F8</string>
+      <string>uni14F9</string>
+      <string>uni14FA</string>
+      <string>uni14FB</string>
+      <string>uni14FC</string>
+      <string>uni14FD</string>
+      <string>uni14FE</string>
+      <string>uni14FF</string>
+      <string>uni1500</string>
+      <string>uni1501</string>
+      <string>uni1502</string>
+      <string>uni1503</string>
+      <string>uni1504</string>
+      <string>uni1505</string>
+      <string>uni1506</string>
+      <string>uni1507</string>
+      <string>uni1508</string>
+      <string>uni1509</string>
+      <string>uni150A</string>
+      <string>uni150B</string>
+      <string>uni150C</string>
+      <string>uni150D</string>
+      <string>uni150E</string>
+      <string>uni150F</string>
+      <string>uni1510</string>
+      <string>uni1511</string>
+      <string>uni1512</string>
+      <string>uni1513</string>
+      <string>uni1514</string>
+      <string>uni1515</string>
+      <string>uni1516</string>
+      <string>uni1517</string>
+      <string>uni1518</string>
+      <string>uni1519</string>
+      <string>uni151A</string>
+      <string>uni151B</string>
+      <string>uni151C</string>
+      <string>uni151D</string>
+      <string>uni151E</string>
+      <string>uni151F</string>
+      <string>uni1520</string>
+      <string>uni1521</string>
+      <string>uni1522</string>
+      <string>uni1523</string>
+      <string>uni1524</string>
+      <string>uni1525</string>
+      <string>uni1526</string>
+      <string>uni1527</string>
+      <string>uni1528</string>
+      <string>uni1529</string>
+      <string>uni152A</string>
+      <string>uni152B</string>
+      <string>uni152C</string>
+      <string>uni152D</string>
+      <string>uni152E</string>
+      <string>uni152F</string>
+      <string>uni1530</string>
+      <string>uni1531</string>
+      <string>uni1532</string>
+      <string>uni1533</string>
+      <string>uni1534</string>
+      <string>uni1535</string>
+      <string>uni1536</string>
+      <string>uni1537</string>
+      <string>uni1538</string>
+      <string>uni1539</string>
+      <string>uni153A</string>
+      <string>uni153B</string>
+      <string>uni153C</string>
+      <string>uni153D</string>
+      <string>uni153E</string>
+      <string>uni153F</string>
+      <string>uni1540</string>
+      <string>uni1541</string>
+      <string>uni1542</string>
+      <string>uni1543</string>
+      <string>uni1544</string>
+      <string>uni1545</string>
+      <string>uni1546</string>
+      <string>uni1547</string>
+      <string>uni1548</string>
+      <string>uni1549</string>
+      <string>uni154A</string>
+      <string>uni154B</string>
+      <string>uni154C</string>
+      <string>uni154D</string>
+      <string>uni154E</string>
+      <string>uni154F</string>
+      <string>uni1550</string>
+      <string>uni1551</string>
+      <string>uni1552</string>
+      <string>uni1553</string>
+      <string>uni1554</string>
+      <string>uni1555</string>
+      <string>uni1556</string>
+      <string>uni1557</string>
+      <string>uni1558</string>
+      <string>uni1559</string>
+      <string>uni155A</string>
+      <string>uni155B</string>
+      <string>uni155C</string>
+      <string>uni155D</string>
+      <string>uni155E</string>
+      <string>uni155F</string>
+      <string>uni1560</string>
+      <string>uni1561</string>
+      <string>uni1562</string>
+      <string>uni1563</string>
+      <string>uni1564</string>
+      <string>uni1565</string>
+      <string>uni1566</string>
+      <string>uni1567</string>
+      <string>uni1568</string>
+      <string>uni1569</string>
+      <string>uni156A</string>
+      <string>uni156B</string>
+      <string>uni156C</string>
+      <string>uni156D</string>
+      <string>uni156E</string>
+      <string>uni156F</string>
+      <string>uni1570</string>
+      <string>uni1571</string>
+      <string>uni1572</string>
+      <string>uni1573</string>
+      <string>uni1574</string>
+      <string>uni1575</string>
+      <string>uni1576</string>
+      <string>uni1577</string>
+      <string>uni1578</string>
+      <string>uni1579</string>
+      <string>uni157A</string>
+      <string>uni157B</string>
+      <string>uni157C</string>
+      <string>uni157D</string>
+      <string>uni157E</string>
+      <string>uni157F</string>
+      <string>uni1580</string>
+      <string>uni1581</string>
+      <string>uni1582</string>
+      <string>uni1583</string>
+      <string>uni1584</string>
+      <string>uni1585</string>
+      <string>uni1586</string>
+      <string>uni1587</string>
+      <string>uni1588</string>
+      <string>uni1589</string>
+      <string>uni158A</string>
+      <string>uni158B</string>
+      <string>uni158C</string>
+      <string>uni158D</string>
+      <string>uni158E</string>
+      <string>uni158F</string>
+      <string>uni1590</string>
+      <string>uni1591</string>
+      <string>uni1592</string>
+      <string>uni1593</string>
+      <string>uni1594</string>
+      <string>uni1595</string>
+      <string>uni1596</string>
+      <string>uni1597</string>
+      <string>uni1598</string>
+      <string>uni1599</string>
+      <string>uni159A</string>
+      <string>uni159B</string>
+      <string>uni159C</string>
+      <string>uni159D</string>
+      <string>uni159E</string>
+      <string>uni159F</string>
+      <string>uni15A0</string>
+      <string>uni15A1</string>
+      <string>uni15A2</string>
+      <string>uni15A3</string>
+      <string>uni15A4</string>
+      <string>uni15A5</string>
+      <string>uni15A6</string>
+      <string>uni15A7</string>
+      <string>uni15A8</string>
+      <string>uni15A9</string>
+      <string>uni15AA</string>
+      <string>uni15AB</string>
+      <string>uni15AC</string>
+      <string>uni15AD</string>
+      <string>uni15AE</string>
+      <string>uni15AF</string>
+      <string>uni15B0</string>
+      <string>uni15B1</string>
+      <string>uni15B2</string>
+      <string>uni15B3</string>
+      <string>uni15B4</string>
+      <string>uni15B5</string>
+      <string>uni15B6</string>
+      <string>uni15B7</string>
+      <string>uni15B8</string>
+      <string>uni15B9</string>
+      <string>uni15BA</string>
+      <string>uni15BB</string>
+      <string>uni15BC</string>
+      <string>uni15BD</string>
+      <string>uni15BE</string>
+      <string>uni15BF</string>
+      <string>uni15C0</string>
+      <string>uni15C1</string>
+      <string>uni15C2</string>
+      <string>uni15C3</string>
+      <string>uni15C4</string>
+      <string>uni15C5</string>
+      <string>uni15C6</string>
+      <string>uni15C7</string>
+      <string>uni15C8</string>
+      <string>uni15C9</string>
+      <string>uni15CA</string>
+      <string>uni15CB</string>
+      <string>uni15CC</string>
+      <string>uni15CD</string>
+      <string>uni15CE</string>
+      <string>uni15CF</string>
+      <string>uni15D0</string>
+      <string>uni15D1</string>
+      <string>uni15D2</string>
+      <string>uni15D3</string>
+      <string>uni15D4</string>
+      <string>uni15D5</string>
+      <string>uni15D6</string>
+      <string>uni15D7</string>
+      <string>uni15D8</string>
+      <string>uni15D9</string>
+      <string>uni15DA</string>
+      <string>uni15DB</string>
+      <string>uni15DC</string>
+      <string>uni15DD</string>
+      <string>uni15DE</string>
+      <string>uni15DF</string>
+      <string>uni15E0</string>
+      <string>uni15E1</string>
+      <string>uni15E2</string>
+      <string>uni15E3</string>
+      <string>uni15E4</string>
+      <string>uni15E5</string>
+      <string>uni15E6</string>
+      <string>uni15E7</string>
+      <string>uni15E8</string>
+      <string>uni15E9</string>
+      <string>uni15EA</string>
+      <string>uni15EB</string>
+      <string>uni15EC</string>
+      <string>uni15ED</string>
+      <string>uni15EE</string>
+      <string>uni15EF</string>
+      <string>uni15F0</string>
+      <string>uni15F1</string>
+      <string>uni15F2</string>
+      <string>uni15F3</string>
+      <string>uni15F4</string>
+      <string>uni15F5</string>
+      <string>uni15F6</string>
+      <string>uni15F7</string>
+      <string>uni15F8</string>
+      <string>uni15F9</string>
+      <string>uni15FA</string>
+      <string>uni15FB</string>
+      <string>uni15FC</string>
+      <string>uni15FD</string>
+      <string>uni15FE</string>
+      <string>uni15FF</string>
+      <string>uni1600</string>
+      <string>uni1601</string>
+      <string>uni1602</string>
+      <string>uni1603</string>
+      <string>uni1604</string>
+      <string>uni1605</string>
+      <string>uni1606</string>
+      <string>uni1607</string>
+      <string>uni1608</string>
+      <string>uni1609</string>
+      <string>uni160A</string>
+      <string>uni160B</string>
+      <string>uni160C</string>
+      <string>uni160D</string>
+      <string>uni160E</string>
+      <string>uni160F</string>
+      <string>uni1610</string>
+      <string>uni1611</string>
+      <string>uni1612</string>
+      <string>uni1613</string>
+      <string>uni1614</string>
+      <string>uni1615</string>
+      <string>uni1616</string>
+      <string>uni1617</string>
+      <string>uni1618</string>
+      <string>uni1619</string>
+      <string>uni161A</string>
+      <string>uni161B</string>
+      <string>uni161C</string>
+      <string>uni161D</string>
+      <string>uni161E</string>
+      <string>uni161F</string>
+      <string>uni1620</string>
+      <string>uni1621</string>
+      <string>uni1622</string>
+      <string>uni1623</string>
+      <string>uni1624</string>
+      <string>uni1625</string>
+      <string>uni1626</string>
+      <string>uni1627</string>
+      <string>uni1628</string>
+      <string>uni1629</string>
+      <string>uni162A</string>
+      <string>uni162B</string>
+      <string>uni162C</string>
+      <string>uni162D</string>
+      <string>uni162E</string>
+      <string>uni162F</string>
+      <string>uni1630</string>
+      <string>uni1631</string>
+      <string>uni1632</string>
+      <string>uni1633</string>
+      <string>uni1634</string>
+      <string>uni1635</string>
+      <string>uni1636</string>
+      <string>uni1637</string>
+      <string>uni1638</string>
+      <string>uni1639</string>
+      <string>uni163A</string>
+      <string>uni163B</string>
+      <string>uni163C</string>
+      <string>uni163D</string>
+      <string>uni163E</string>
+      <string>uni163F</string>
+      <string>uni1640</string>
+      <string>uni1641</string>
+      <string>uni1642</string>
+      <string>uni1643</string>
+      <string>uni1644</string>
+      <string>uni1645</string>
+      <string>uni1646</string>
+      <string>uni1647</string>
+      <string>uni1648</string>
+      <string>uni1649</string>
+      <string>uni164A</string>
+      <string>uni164B</string>
+      <string>uni164C</string>
+      <string>uni164D</string>
+      <string>uni164E</string>
+      <string>uni164F</string>
+      <string>uni1650</string>
+      <string>uni1651</string>
+      <string>uni1652</string>
+      <string>uni1653</string>
+      <string>uni1654</string>
+      <string>uni1655</string>
+      <string>uni1656</string>
+      <string>uni1657</string>
+      <string>uni1658</string>
+      <string>uni1659</string>
+      <string>uni165A</string>
+      <string>uni165B</string>
+      <string>uni165C</string>
+      <string>uni165D</string>
+      <string>uni165E</string>
+      <string>uni165F</string>
+      <string>uni1660</string>
+      <string>uni1661</string>
+      <string>uni1662</string>
+      <string>uni1663</string>
+      <string>uni1664</string>
+      <string>uni1665</string>
+      <string>uni1666</string>
+      <string>uni1667</string>
+      <string>uni1668</string>
+      <string>uni1669</string>
+      <string>uni166A</string>
+      <string>uni166B</string>
+      <string>uni166C</string>
+      <string>uni166D</string>
+      <string>uni166E</string>
+      <string>uni166F</string>
+      <string>uni1670</string>
+      <string>uni1671</string>
+      <string>uni1672</string>
+      <string>uni1673</string>
+      <string>uni1674</string>
+      <string>uni1675</string>
+      <string>uni1676</string>
+      <string>uni1677</string>
+      <string>uni1678</string>
+      <string>uni1679</string>
+      <string>uni167A</string>
+      <string>uni167B</string>
+      <string>uni167C</string>
+      <string>uni167D</string>
+      <string>uni167E</string>
+      <string>uni167F</string>
+      <string>uni18B0</string>
+      <string>uni18B1</string>
+      <string>uni18B2</string>
+      <string>uni18B3</string>
+      <string>uni18B4</string>
+      <string>uni18B5</string>
+      <string>uni18B6</string>
+      <string>uni18B7</string>
+      <string>uni18B8</string>
+      <string>uni18B9</string>
+      <string>uni18BA</string>
+      <string>uni18BB</string>
+      <string>uni18BC</string>
+      <string>uni18BD</string>
+      <string>uni18BE</string>
+      <string>uni18BF</string>
+      <string>uni18C0</string>
+      <string>uni18C1</string>
+      <string>uni18C2</string>
+      <string>uni18C3</string>
+      <string>uni18C4</string>
+      <string>uni18C5</string>
+      <string>uni18C6</string>
+      <string>uni18C7</string>
+      <string>uni18C8</string>
+      <string>uni18C9</string>
+      <string>uni18CA</string>
+      <string>uni18CB</string>
+      <string>uni18CC</string>
+      <string>uni18CD</string>
+      <string>uni18CE</string>
+      <string>uni18CF</string>
+      <string>uni18D0</string>
+      <string>uni18D1</string>
+      <string>uni18D2</string>
+      <string>uni18D3</string>
+      <string>uni18D4</string>
+      <string>uni18D5</string>
+      <string>uni18D6</string>
+      <string>uni18D7</string>
+      <string>uni18D8</string>
+      <string>uni18D9</string>
+      <string>uni18DA</string>
+      <string>uni18DB</string>
+      <string>uni18DC</string>
+      <string>uni18DD</string>
+      <string>uni18DE</string>
+      <string>uni18DF</string>
+      <string>uni18E0</string>
+      <string>uni18E1</string>
+      <string>uni18E2</string>
+      <string>uni18E3</string>
+      <string>uni18E4</string>
+      <string>uni18E5</string>
+      <string>uni18E6</string>
+      <string>uni18E7</string>
+      <string>uni18E8</string>
+      <string>uni18E9</string>
+      <string>uni18EA</string>
+      <string>uni18EB</string>
+      <string>uni18EC</string>
+      <string>uni18ED</string>
+      <string>uni18EE</string>
+      <string>uni18EF</string>
+      <string>uni18F0</string>
+      <string>uni18F1</string>
+      <string>uni18F2</string>
+      <string>uni18F3</string>
+      <string>uni18F4</string>
+      <string>uni18F5</string>
+      <string>uni1AB0</string>
+      <string>uni1AB1</string>
+      <string>uni1AB2</string>
+      <string>uni1AB3</string>
+      <string>uni1AB4</string>
+      <string>uni1AB5</string>
+      <string>uni1AB6</string>
+      <string>uni1AB7</string>
+      <string>uni1AB8</string>
+      <string>uni1AB9</string>
+      <string>uni1ABA</string>
+      <string>uni1ABB</string>
+      <string>uni1ABC</string>
+      <string>uni1ABD</string>
+      <string>uni1ABE</string>
+      <string>uni1D00</string>
+      <string>uni1D01</string>
+      <string>uni1D02</string>
+      <string>uni1D03</string>
+      <string>uni1D04</string>
+      <string>uni1D05</string>
+      <string>uni1D06</string>
+      <string>uni1D07</string>
+      <string>uni1D08</string>
+      <string>uni1D09</string>
+      <string>uni1D0A</string>
+      <string>uni1D0B</string>
+      <string>uni1D0C</string>
+      <string>uni1D0D</string>
+      <string>uni1D0E</string>
+      <string>uni1D0F</string>
+      <string>uni1D10</string>
+      <string>uni1D11</string>
+      <string>uni1D12</string>
+      <string>uni1D13</string>
+      <string>uni1D14</string>
+      <string>uni1D15</string>
+      <string>uni1D16</string>
+      <string>uni1D17</string>
+      <string>uni1D18</string>
+      <string>uni1D19</string>
+      <string>uni1D1A</string>
+      <string>uni1D1B</string>
+      <string>uni1D1C</string>
+      <string>uni1D1D</string>
+      <string>uni1D1E</string>
+      <string>uni1D1F</string>
+      <string>uni1D20</string>
+      <string>uni1D21</string>
+      <string>uni1D22</string>
+      <string>uni1D23</string>
+      <string>uni1D24</string>
+      <string>uni1D25</string>
+      <string>uni1D26</string>
+      <string>uni1D27</string>
+      <string>uni1D28</string>
+      <string>uni1D29</string>
+      <string>uni1D2A</string>
+      <string>uni1D2C</string>
+      <string>uni1D2D</string>
+      <string>uni1D2E</string>
+      <string>uni1D2F</string>
+      <string>uni1D30</string>
+      <string>uni1D31</string>
+      <string>uni1D32</string>
+      <string>uni1D33</string>
+      <string>uni1D34</string>
+      <string>uni1D35</string>
+      <string>uni1D36</string>
+      <string>uni1D37</string>
+      <string>uni1D38</string>
+      <string>uni1D39</string>
+      <string>uni1D3A</string>
+      <string>uni1D3B</string>
+      <string>uni1D3C</string>
+      <string>uni1D3D</string>
+      <string>uni1D3E</string>
+      <string>uni1D3F</string>
+      <string>uni1D40</string>
+      <string>uni1D41</string>
+      <string>uni1D42</string>
+      <string>uni1D43</string>
+      <string>uni1D44</string>
+      <string>uni1D45</string>
+      <string>uni1D46</string>
+      <string>uni1D47</string>
+      <string>uni1D48</string>
+      <string>uni1D49</string>
+      <string>uni1D4A</string>
+      <string>uni1D4B</string>
+      <string>uni1D4C</string>
+      <string>uni1D4D</string>
+      <string>uni1D4E</string>
+      <string>uni1D4F</string>
+      <string>uni1D50</string>
+      <string>uni1D51</string>
+      <string>uni1D52</string>
+      <string>uni1D53</string>
+      <string>uni1D54</string>
+      <string>uni1D55</string>
+      <string>uni1D56</string>
+      <string>uni1D57</string>
+      <string>uni1D58</string>
+      <string>uni1D59</string>
+      <string>uni1D5A</string>
+      <string>uni1D5B</string>
+      <string>uni1D5C</string>
+      <string>uni1D5D</string>
+      <string>uni1D5E</string>
+      <string>uni1D5F</string>
+      <string>uni1D60</string>
+      <string>uni1D61</string>
+      <string>uni1D62</string>
+      <string>uni1D63</string>
+      <string>uni1D64</string>
+      <string>uni1D65</string>
+      <string>uni1D66</string>
+      <string>uni1D67</string>
+      <string>uni1D68</string>
+      <string>uni1D69</string>
+      <string>uni1D6A</string>
+      <string>uni1D6B</string>
+      <string>uni1D6C</string>
+      <string>uni1D6D</string>
+      <string>uni1D6E</string>
+      <string>uni1D6F</string>
+      <string>uni1D70</string>
+      <string>uni1D71</string>
+      <string>uni1D72</string>
+      <string>uni1D73</string>
+      <string>uni1D74</string>
+      <string>uni1D75</string>
+      <string>uni1D76</string>
+      <string>uni1D77</string>
+      <string>uni1D79</string>
+      <string>uni1D7A</string>
+      <string>uni1D7B</string>
+      <string>uni1D7C</string>
+      <string>uni1D7D</string>
+      <string>uni1D7E</string>
+      <string>uni1D7F</string>
+      <string>uni1D80</string>
+      <string>uni1D81</string>
+      <string>uni1D82</string>
+      <string>uni1D83</string>
+      <string>uni1D84</string>
+      <string>uni1D85</string>
+      <string>uni1D86</string>
+      <string>uni1D87</string>
+      <string>uni1D88</string>
+      <string>uni1D89</string>
+      <string>uni1D8A</string>
+      <string>uni1D8B</string>
+      <string>uni1D8C</string>
+      <string>uni1D8D</string>
+      <string>uni1D8E</string>
+      <string>uni1D8F</string>
+      <string>uni1D90</string>
+      <string>uni1D91</string>
+      <string>uni1D92</string>
+      <string>uni1D93</string>
+      <string>uni1D94</string>
+      <string>uni1D95</string>
+      <string>uni1D96</string>
+      <string>uni1D97</string>
+      <string>uni1D98</string>
+      <string>uni1D99</string>
+      <string>uni1D9A</string>
+      <string>uni1D9B</string>
+      <string>uni1D9C</string>
+      <string>uni1D9D</string>
+      <string>uni1D9E</string>
+      <string>uni1D9F</string>
+      <string>uni1DA0</string>
+      <string>uni1DA1</string>
+      <string>uni1DA2</string>
+      <string>uni1DA3</string>
+      <string>uni1DA4</string>
+      <string>uni1DA5</string>
+      <string>uni1DA6</string>
+      <string>uni1DA7</string>
+      <string>uni1DA8</string>
+      <string>uni1DA9</string>
+      <string>uni1DAA</string>
+      <string>uni1DAB</string>
+      <string>uni1DAC</string>
+      <string>uni1DAD</string>
+      <string>uni1DAE</string>
+      <string>uni1DAF</string>
+      <string>uni1DB0</string>
+      <string>uni1DB1</string>
+      <string>uni1DB2</string>
+      <string>uni1DB3</string>
+      <string>uni1DB4</string>
+      <string>uni1DB5</string>
+      <string>uni1DB6</string>
+      <string>uni1DB7</string>
+      <string>uni1DB8</string>
+      <string>uni1DB9</string>
+      <string>uni1DBA</string>
+      <string>uni1DBB</string>
+      <string>uni1DBC</string>
+      <string>uni1DBD</string>
+      <string>uni1DBE</string>
+      <string>uni1DBF</string>
+      <string>uni1DC0</string>
+      <string>uni1DC1</string>
+      <string>uni1DC2</string>
+      <string>uni1DC3</string>
+      <string>uni1DC4</string>
+      <string>uni1DC5</string>
+      <string>uni1DC6</string>
+      <string>uni1DC7</string>
+      <string>uni1DC8</string>
+      <string>uni1DC9</string>
+      <string>uni1DCA</string>
+      <string>uni1DCB</string>
+      <string>uni1DCC</string>
+      <string>uni1DCD</string>
+      <string>uni1DCE</string>
+      <string>uni1DCF</string>
+      <string>uni1DD0</string>
+      <string>uni1DD1</string>
+      <string>uni1DD2</string>
+      <string>uni1DD3</string>
+      <string>uni1DD4</string>
+      <string>uni1DD5</string>
+      <string>uni1DD6</string>
+      <string>uni1DD7</string>
+      <string>uni1DD8</string>
+      <string>uni1DD9</string>
+      <string>uni1DDA</string>
+      <string>uni1DDB</string>
+      <string>uni1DDC</string>
+      <string>uni1DDD</string>
+      <string>uni1DDE</string>
+      <string>uni1DDF</string>
+      <string>uni1DE0</string>
+      <string>uni1DE1</string>
+      <string>uni1DE2</string>
+      <string>uni1DE3</string>
+      <string>uni1DE4</string>
+      <string>uni1DE5</string>
+      <string>uni1DE6</string>
+      <string>uni1DE7</string>
+      <string>uni1DE8</string>
+      <string>uni1DE9</string>
+      <string>uni1DEA</string>
+      <string>uni1DEB</string>
+      <string>uni1DEC</string>
+      <string>uni1DED</string>
+      <string>uni1DEE</string>
+      <string>uni1DEF</string>
+      <string>uni1DF0</string>
+      <string>uni1DF1</string>
+      <string>uni1DF2</string>
+      <string>uni1DF3</string>
+      <string>uni1DF4</string>
+      <string>uni1DF5</string>
+      <string>uni1DFB</string>
+      <string>uni1DFC</string>
+      <string>uni1DFD</string>
+      <string>uni1DFE</string>
+      <string>uni1DFF</string>
+      <string>uni1E00</string>
+      <string>uni1E01</string>
+      <string>uni1E02</string>
+      <string>uni1E03</string>
+      <string>uni1E04</string>
+      <string>uni1E05</string>
+      <string>uni1E06</string>
+      <string>uni1E07</string>
+      <string>uni1E08</string>
+      <string>uni1E09</string>
+      <string>uni1E0A</string>
+      <string>uni1E0B</string>
+      <string>uni1E0C</string>
+      <string>uni1E0D</string>
+      <string>uni1E0E</string>
+      <string>uni1E0F</string>
+      <string>uni1E10</string>
+      <string>uni1E11</string>
+      <string>uni1E12</string>
+      <string>uni1E13</string>
+      <string>uni1E14</string>
+      <string>uni1E15</string>
+      <string>uni1E16</string>
+      <string>uni1E17</string>
+      <string>uni1E18</string>
+      <string>uni1E19</string>
+      <string>uni1E1A</string>
+      <string>uni1E1B</string>
+      <string>uni1E1C</string>
+      <string>uni1E1D</string>
+      <string>uni1E1E</string>
+      <string>uni1E1F</string>
+      <string>uni1E20</string>
+      <string>uni1E21</string>
+      <string>uni1E22</string>
+      <string>uni1E23</string>
+      <string>uni1E24</string>
+      <string>uni1E25</string>
+      <string>uni1E26</string>
+      <string>uni1E27</string>
+      <string>uni1E28</string>
+      <string>uni1E29</string>
+      <string>uni1E2A</string>
+      <string>uni1E2B</string>
+      <string>uni1E2C</string>
+      <string>uni1E2D</string>
+      <string>uni1E2E</string>
+      <string>uni1E2F</string>
+      <string>uni1E30</string>
+      <string>uni1E31</string>
+      <string>uni1E32</string>
+      <string>uni1E33</string>
+      <string>uni1E34</string>
+      <string>uni1E35</string>
+      <string>uni1E36</string>
+      <string>uni1E37</string>
+      <string>uni1E38</string>
+      <string>uni1E39</string>
+      <string>uni1E3A</string>
+      <string>uni1E3B</string>
+      <string>uni1E3C</string>
+      <string>uni1E3D</string>
+      <string>uni1E3E</string>
+      <string>uni1E3F</string>
+      <string>uni1E40</string>
+      <string>uni1E41</string>
+      <string>uni1E42</string>
+      <string>uni1E43</string>
+      <string>uni1E44</string>
+      <string>uni1E45</string>
+      <string>uni1E46</string>
+      <string>uni1E47</string>
+      <string>uni1E48</string>
+      <string>uni1E49</string>
+      <string>uni1E4A</string>
+      <string>uni1E4B</string>
+      <string>uni1E4C</string>
+      <string>uni1E4D</string>
+      <string>uni1E4E</string>
+      <string>uni1E4F</string>
+      <string>uni1E50</string>
+      <string>uni1E51</string>
+      <string>uni1E52</string>
+      <string>uni1E53</string>
+      <string>uni1E54</string>
+      <string>uni1E55</string>
+      <string>uni1E56</string>
+      <string>uni1E57</string>
+      <string>uni1E58</string>
+      <string>uni1E59</string>
+      <string>uni1E5A</string>
+      <string>uni1E5B</string>
+      <string>uni1E5C</string>
+      <string>uni1E5D</string>
+      <string>uni1E5E</string>
+      <string>uni1E5F</string>
+      <string>uni1E60</string>
+      <string>uni1E61</string>
+      <string>uni1E62</string>
+      <string>uni1E63</string>
+      <string>uni1E64</string>
+      <string>uni1E65</string>
+      <string>uni1E66</string>
+      <string>uni1E67</string>
+      <string>uni1E68</string>
+      <string>uni1E69</string>
+      <string>uni1E6A</string>
+      <string>uni1E6B</string>
+      <string>uni1E6C</string>
+      <string>uni1E6D</string>
+      <string>uni1E6E</string>
+      <string>uni1E6F</string>
+      <string>uni1E70</string>
+      <string>uni1E71</string>
+      <string>uni1E72</string>
+      <string>uni1E73</string>
+      <string>uni1E74</string>
+      <string>uni1E75</string>
+      <string>uni1E76</string>
+      <string>uni1E77</string>
+      <string>uni1E78</string>
+      <string>uni1E79</string>
+      <string>uni1E7A</string>
+      <string>uni1E7B</string>
+      <string>uni1E7C</string>
+      <string>uni1E7D</string>
+      <string>uni1E7E</string>
+      <string>uni1E7F</string>
+      <string>Wgrave</string>
+      <string>wgrave</string>
+      <string>Wacute</string>
+      <string>wacute</string>
+      <string>Wdieresis</string>
+      <string>wdieresis</string>
+      <string>uni1E86</string>
+      <string>uni1E87</string>
+      <string>uni1E88</string>
+      <string>uni1E89</string>
+      <string>uni1E8A</string>
+      <string>uni1E8B</string>
+      <string>uni1E8C</string>
+      <string>uni1E8D</string>
+      <string>uni1E8E</string>
+      <string>uni1E8F</string>
+      <string>uni1E90</string>
+      <string>uni1E91</string>
+      <string>uni1E92</string>
+      <string>uni1E93</string>
+      <string>uni1E94</string>
+      <string>uni1E95</string>
+      <string>uni1E96</string>
+      <string>uni1E97</string>
+      <string>uni1E98</string>
+      <string>uni1E99</string>
+      <string>uni1E9A</string>
+      <string>uni1E9B</string>
+      <string>uni1E9C</string>
+      <string>uni1E9D</string>
+      <string>Germandbls</string>
+      <string>uni1E9F</string>
+      <string>uni1EA0</string>
+      <string>uni1EA1</string>
+      <string>uni1EA2</string>
+      <string>uni1EA3</string>
+      <string>uni1EA4</string>
+      <string>uni1EA5</string>
+      <string>uni1EA6</string>
+      <string>uni1EA7</string>
+      <string>uni1EA8</string>
+      <string>uni1EA9</string>
+      <string>uni1EAA</string>
+      <string>uni1EAB</string>
+      <string>uni1EAC</string>
+      <string>uni1EAD</string>
+      <string>uni1EAE</string>
+      <string>uni1EAF</string>
+      <string>uni1EB0</string>
+      <string>uni1EB1</string>
+      <string>uni1EB2</string>
+      <string>uni1EB3</string>
+      <string>uni1EB4</string>
+      <string>uni1EB5</string>
+      <string>uni1EB6</string>
+      <string>uni1EB7</string>
+      <string>uni1EB8</string>
+      <string>uni1EB9</string>
+      <string>uni1EBA</string>
+      <string>uni1EBB</string>
+      <string>uni1EBC</string>
+      <string>uni1EBD</string>
+      <string>uni1EBE</string>
+      <string>uni1EBF</string>
+      <string>uni1EC0</string>
+      <string>uni1EC1</string>
+      <string>uni1EC2</string>
+      <string>uni1EC3</string>
+      <string>uni1EC4</string>
+      <string>uni1EC5</string>
+      <string>uni1EC6</string>
+      <string>uni1EC7</string>
+      <string>uni1EC8</string>
+      <string>uni1EC9</string>
+      <string>uni1ECA</string>
+      <string>uni1ECB</string>
+      <string>uni1ECC</string>
+      <string>uni1ECD</string>
+      <string>uni1ECE</string>
+      <string>uni1ECF</string>
+      <string>uni1ED0</string>
+      <string>uni1ED1</string>
+      <string>uni1ED2</string>
+      <string>uni1ED3</string>
+      <string>uni1ED4</string>
+      <string>uni1ED5</string>
+      <string>uni1ED6</string>
+      <string>uni1ED7</string>
+      <string>uni1ED8</string>
+      <string>uni1ED9</string>
+      <string>uni1EDA</string>
+      <string>uni1EDB</string>
+      <string>uni1EDC</string>
+      <string>uni1EDD</string>
+      <string>uni1EDE</string>
+      <string>uni1EDF</string>
+      <string>uni1EE0</string>
+      <string>uni1EE1</string>
+      <string>uni1EE2</string>
+      <string>uni1EE3</string>
+      <string>uni1EE4</string>
+      <string>uni1EE5</string>
+      <string>uni1EE6</string>
+      <string>uni1EE7</string>
+      <string>uni1EE8</string>
+      <string>uni1EE9</string>
+      <string>uni1EEA</string>
+      <string>uni1EEB</string>
+      <string>uni1EEC</string>
+      <string>uni1EED</string>
+      <string>uni1EEE</string>
+      <string>uni1EEF</string>
+      <string>uni1EF0</string>
+      <string>uni1EF1</string>
+      <string>Ygrave</string>
+      <string>ygrave</string>
+      <string>uni1EF4</string>
+      <string>uni1EF5</string>
+      <string>uni1EF6</string>
+      <string>uni1EF7</string>
+      <string>uni1EF8</string>
+      <string>uni1EF9</string>
+      <string>uni1EFA</string>
+      <string>uni1EFB</string>
+      <string>uni1EFC</string>
+      <string>uni1EFD</string>
+      <string>uni1EFE</string>
+      <string>uni1EFF</string>
+      <string>uni1F00</string>
+      <string>uni1F01</string>
+      <string>uni1F02</string>
+      <string>uni1F03</string>
+      <string>uni1F04</string>
+      <string>uni1F05</string>
+      <string>uni1F06</string>
+      <string>uni1F07</string>
+      <string>uni1F08</string>
+      <string>uni1F09</string>
+      <string>uni1F0A</string>
+      <string>uni1F0B</string>
+      <string>uni1F0C</string>
+      <string>uni1F0D</string>
+      <string>uni1F0E</string>
+      <string>uni1F0F</string>
+      <string>uni1F10</string>
+      <string>uni1F11</string>
+      <string>uni1F12</string>
+      <string>uni1F13</string>
+      <string>uni1F14</string>
+      <string>uni1F15</string>
+      <string>uni1F18</string>
+      <string>uni1F19</string>
+      <string>uni1F1A</string>
+      <string>uni1F1B</string>
+      <string>uni1F1C</string>
+      <string>uni1F1D</string>
+      <string>uni1F20</string>
+      <string>uni1F21</string>
+      <string>uni1F22</string>
+      <string>uni1F23</string>
+      <string>uni1F24</string>
+      <string>uni1F25</string>
+      <string>uni1F26</string>
+      <string>uni1F27</string>
+      <string>uni1F28</string>
+      <string>uni1F29</string>
+      <string>uni1F2A</string>
+      <string>uni1F2B</string>
+      <string>uni1F2C</string>
+      <string>uni1F2D</string>
+      <string>uni1F2E</string>
+      <string>uni1F2F</string>
+      <string>uni1F30</string>
+      <string>uni1F31</string>
+      <string>uni1F32</string>
+      <string>uni1F33</string>
+      <string>uni1F34</string>
+      <string>uni1F35</string>
+      <string>uni1F36</string>
+      <string>uni1F37</string>
+      <string>uni1F38</string>
+      <string>uni1F39</string>
+      <string>uni1F3A</string>
+      <string>uni1F3B</string>
+      <string>uni1F3C</string>
+      <string>uni1F3D</string>
+      <string>uni1F3E</string>
+      <string>uni1F3F</string>
+      <string>uni1F40</string>
+      <string>uni1F41</string>
+      <string>uni1F42</string>
+      <string>uni1F43</string>
+      <string>uni1F44</string>
+      <string>uni1F45</string>
+      <string>uni1F48</string>
+      <string>uni1F49</string>
+      <string>uni1F4A</string>
+      <string>uni1F4B</string>
+      <string>uni1F4C</string>
+      <string>uni1F4D</string>
+      <string>uni1F50</string>
+      <string>uni1F51</string>
+      <string>uni1F52</string>
+      <string>uni1F53</string>
+      <string>uni1F54</string>
+      <string>uni1F55</string>
+      <string>uni1F56</string>
+      <string>uni1F57</string>
+      <string>uni1F59</string>
+      <string>uni1F5B</string>
+      <string>uni1F5D</string>
+      <string>uni1F5F</string>
+      <string>uni1F60</string>
+      <string>uni1F61</string>
+      <string>uni1F62</string>
+      <string>uni1F63</string>
+      <string>uni1F64</string>
+      <string>uni1F65</string>
+      <string>uni1F66</string>
+      <string>uni1F67</string>
+      <string>uni1F68</string>
+      <string>uni1F69</string>
+      <string>uni1F6A</string>
+      <string>uni1F6B</string>
+      <string>uni1F6C</string>
+      <string>uni1F6D</string>
+      <string>uni1F6E</string>
+      <string>uni1F6F</string>
+      <string>uni1F70</string>
+      <string>uni1F71</string>
+      <string>uni1F72</string>
+      <string>uni1F73</string>
+      <string>uni1F74</string>
+      <string>uni1F75</string>
+      <string>uni1F76</string>
+      <string>uni1F77</string>
+      <string>uni1F78</string>
+      <string>uni1F79</string>
+      <string>uni1F7A</string>
+      <string>uni1F7B</string>
+      <string>uni1F7C</string>
+      <string>uni1F7D</string>
+      <string>uni1F80</string>
+      <string>uni1F81</string>
+      <string>uni1F82</string>
+      <string>uni1F83</string>
+      <string>uni1F84</string>
+      <string>uni1F85</string>
+      <string>uni1F86</string>
+      <string>uni1F87</string>
+      <string>uni1F88</string>
+      <string>uni1F89</string>
+      <string>uni1F8A</string>
+      <string>uni1F8B</string>
+      <string>uni1F8C</string>
+      <string>uni1F8D</string>
+      <string>uni1F8E</string>
+      <string>uni1F8F</string>
+      <string>uni1F90</string>
+      <string>uni1F91</string>
+      <string>uni1F92</string>
+      <string>uni1F93</string>
+      <string>uni1F94</string>
+      <string>uni1F95</string>
+      <string>uni1F96</string>
+      <string>uni1F97</string>
+      <string>uni1F98</string>
+      <string>uni1F99</string>
+      <string>uni1F9A</string>
+      <string>uni1F9B</string>
+      <string>uni1F9C</string>
+      <string>uni1F9D</string>
+      <string>uni1F9E</string>
+      <string>uni1F9F</string>
+      <string>uni1FA0</string>
+      <string>uni1FA1</string>
+      <string>uni1FA2</string>
+      <string>uni1FA3</string>
+      <string>uni1FA4</string>
+      <string>uni1FA5</string>
+      <string>uni1FA6</string>
+      <string>uni1FA7</string>
+      <string>uni1FA8</string>
+      <string>uni1FA9</string>
+      <string>uni1FAA</string>
+      <string>uni1FAB</string>
+      <string>uni1FAC</string>
+      <string>uni1FAD</string>
+      <string>uni1FAE</string>
+      <string>uni1FAF</string>
+      <string>uni1FB0</string>
+      <string>uni1FB1</string>
+      <string>uni1FB2</string>
+      <string>uni1FB3</string>
+      <string>uni1FB4</string>
+      <string>uni1FB6</string>
+      <string>uni1FB7</string>
+      <string>uni1FB8</string>
+      <string>uni1FB9</string>
+      <string>uni1FBA</string>
+      <string>uni1FBB</string>
+      <string>uni1FBC</string>
+      <string>uni1FBD</string>
+      <string>uni1FBE</string>
+      <string>uni1FBF</string>
+      <string>uni1FC0</string>
+      <string>uni1FC1</string>
+      <string>uni1FC2</string>
+      <string>uni1FC3</string>
+      <string>uni1FC4</string>
+      <string>uni1FC6</string>
+      <string>uni1FC7</string>
+      <string>uni1FC8</string>
+      <string>uni1FC9</string>
+      <string>uni1FCA</string>
+      <string>uni1FCB</string>
+      <string>uni1FCC</string>
+      <string>uni1FCD</string>
+      <string>uni1FCE</string>
+      <string>uni1FCF</string>
+      <string>uni1FD0</string>
+      <string>uni1FD1</string>
+      <string>uni1FD2</string>
+      <string>uni1FD3</string>
+      <string>uni1FD6</string>
+      <string>uni1FD7</string>
+      <string>uni1FD8</string>
+      <string>uni1FD9</string>
+      <string>uni1FDA</string>
+      <string>uni1FDB</string>
+      <string>uni1FDD</string>
+      <string>uni1FDE</string>
+      <string>uni1FDF</string>
+      <string>uni1FE0</string>
+      <string>uni1FE1</string>
+      <string>uni1FE2</string>
+      <string>uni1FE3</string>
+      <string>uni1FE4</string>
+      <string>uni1FE5</string>
+      <string>uni1FE6</string>
+      <string>uni1FE7</string>
+      <string>uni1FE8</string>
+      <string>uni1FE9</string>
+      <string>uni1FEA</string>
+      <string>uni1FEB</string>
+      <string>uni1FEC</string>
+      <string>uni1FED</string>
+      <string>uni1FEE</string>
+      <string>uni1FEF</string>
+      <string>uni1FF2</string>
+      <string>uni1FF3</string>
+      <string>uni1FF4</string>
+      <string>uni1FF6</string>
+      <string>uni1FF7</string>
+      <string>uni1FF8</string>
+      <string>uni1FF9</string>
+      <string>uni1FFA</string>
+      <string>uni1FFB</string>
+      <string>uni1FFC</string>
+      <string>uni1FFD</string>
+      <string>uni1FFE</string>
+      <string>uni2000</string>
+      <string>uni2001</string>
+      <string>uni2002</string>
+      <string>uni2003</string>
+      <string>uni2004</string>
+      <string>uni2005</string>
+      <string>uni2006</string>
+      <string>uni2007</string>
+      <string>uni2008</string>
+      <string>uni2009</string>
+      <string>uni200A</string>
+      <string>uni200B</string>
+      <string>uni200C</string>
+      <string>uni200D</string>
+      <string>uni200E</string>
+      <string>uni200F</string>
+      <string>uni2010</string>
+      <string>uni2011</string>
+      <string>figuredash</string>
+      <string>endash</string>
+      <string>emdash</string>
+      <string>uni2015</string>
+      <string>uni2016</string>
+      <string>underscoredbl</string>
+      <string>quoteleft</string>
+      <string>quoteright</string>
+      <string>quotesinglbase</string>
+      <string>quotereversed</string>
+      <string>quotedblleft</string>
+      <string>quotedblright</string>
+      <string>quotedblbase</string>
+      <string>uni201F</string>
+      <string>dagger</string>
+      <string>daggerdbl</string>
+      <string>bullet</string>
+      <string>uni2023</string>
+      <string>onedotenleader</string>
+      <string>twodotenleader</string>
+      <string>ellipsis</string>
+      <string>uni2027</string>
+      <string>uni2028</string>
+      <string>uni2029</string>
+      <string>uni202A</string>
+      <string>uni202B</string>
+      <string>uni202C</string>
+      <string>uni202D</string>
+      <string>uni202E</string>
+      <string>uni202F</string>
+      <string>perthousand</string>
+      <string>uni2031</string>
+      <string>minute</string>
+      <string>second</string>
+      <string>uni2034</string>
+      <string>uni2035</string>
+      <string>uni2036</string>
+      <string>uni2037</string>
+      <string>uni2038</string>
+      <string>guilsinglleft</string>
+      <string>guilsinglright</string>
+      <string>uni203B</string>
+      <string>exclamdbl</string>
+      <string>uni203D</string>
+      <string>uni203E</string>
+      <string>uni203F</string>
+      <string>uni2040</string>
+      <string>uni2041</string>
+      <string>uni2042</string>
+      <string>uni2043</string>
+      <string>fraction</string>
+      <string>uni2045</string>
+      <string>uni2046</string>
+      <string>uni2047</string>
+      <string>uni2048</string>
+      <string>uni2049</string>
+      <string>uni204A</string>
+      <string>uni204B</string>
+      <string>uni204C</string>
+      <string>uni204D</string>
+      <string>uni204E</string>
+      <string>uni204F</string>
+      <string>uni2050</string>
+      <string>uni2051</string>
+      <string>uni2052</string>
+      <string>uni2053</string>
+      <string>uni2054</string>
+      <string>uni2055</string>
+      <string>uni2056</string>
+      <string>uni2057</string>
+      <string>uni2058</string>
+      <string>uni2059</string>
+      <string>uni205A</string>
+      <string>uni205B</string>
+      <string>uni205C</string>
+      <string>uni205D</string>
+      <string>uni205E</string>
+      <string>uni205F</string>
+      <string>uni2060</string>
+      <string>uni2061</string>
+      <string>uni2062</string>
+      <string>uni2063</string>
+      <string>uni2064</string>
+      <string>uni2066</string>
+      <string>uni2067</string>
+      <string>uni2068</string>
+      <string>uni2069</string>
+      <string>uni206A</string>
+      <string>uni206B</string>
+      <string>uni206C</string>
+      <string>uni206D</string>
+      <string>uni206E</string>
+      <string>uni206F</string>
+      <string>uni2070</string>
+      <string>uni2071</string>
+      <string>uni2074</string>
+      <string>uni2075</string>
+      <string>uni2076</string>
+      <string>uni2077</string>
+      <string>uni2078</string>
+      <string>uni2079</string>
+      <string>uni207A</string>
+      <string>uni207B</string>
+      <string>uni207C</string>
+      <string>uni207D</string>
+      <string>uni207E</string>
+      <string>uni207F</string>
+      <string>uni2080</string>
+      <string>uni2081</string>
+      <string>uni2082</string>
+      <string>uni2083</string>
+      <string>uni2084</string>
+      <string>uni2085</string>
+      <string>uni2086</string>
+      <string>uni2087</string>
+      <string>uni2088</string>
+      <string>uni2089</string>
+      <string>uni208A</string>
+      <string>uni208B</string>
+      <string>uni208C</string>
+      <string>uni208D</string>
+      <string>uni208E</string>
+      <string>uni2090</string>
+      <string>uni2091</string>
+      <string>uni2092</string>
+      <string>uni2093</string>
+      <string>uni2094</string>
+      <string>uni2095</string>
+      <string>uni2096</string>
+      <string>uni2097</string>
+      <string>uni2098</string>
+      <string>uni2099</string>
+      <string>uni209A</string>
+      <string>uni209B</string>
+      <string>uni209C</string>
+      <string>uni20A0</string>
+      <string>colonmonetary</string>
+      <string>uni20A2</string>
+      <string>franc</string>
+      <string>lira</string>
+      <string>uni20A5</string>
+      <string>uni20A6</string>
+      <string>peseta</string>
+      <string>uni20A8</string>
+      <string>uni20A9</string>
+      <string>uni20AA</string>
+      <string>dong</string>
+      <string>Euro</string>
+      <string>uni20AD</string>
+      <string>uni20AE</string>
+      <string>uni20AF</string>
+      <string>uni20B0</string>
+      <string>uni20B1</string>
+      <string>uni20B2</string>
+      <string>uni20B3</string>
+      <string>uni20B4</string>
+      <string>uni20B5</string>
+      <string>uni20B6</string>
+      <string>uni20B7</string>
+      <string>uni20B8</string>
+      <string>uni20B9</string>
+      <string>uni20BA</string>
+      <string>uni20BB</string>
+      <string>uni20BC</string>
+      <string>uni20BD</string>
+      <string>uni20BE</string>
+      <string>uni20BF</string>
+      <string>uni20F0</string>
+      <string>uni2100</string>
+      <string>uni2101</string>
+      <string>uni2102</string>
+      <string>uni2103</string>
+      <string>uni2104</string>
+      <string>uni2105</string>
+      <string>uni2106</string>
+      <string>uni2107</string>
+      <string>uni2108</string>
+      <string>uni2109</string>
+      <string>uni210A</string>
+      <string>uni210B</string>
+      <string>uni210C</string>
+      <string>uni210D</string>
+      <string>uni210E</string>
+      <string>uni210F</string>
+      <string>uni2110</string>
+      <string>Ifraktur</string>
+      <string>uni2112</string>
+      <string>uni2113</string>
+      <string>uni2114</string>
+      <string>uni2115</string>
+      <string>uni2116</string>
+      <string>uni2117</string>
+      <string>weierstrass</string>
+      <string>uni2119</string>
+      <string>uni211A</string>
+      <string>uni211B</string>
+      <string>Rfraktur</string>
+      <string>uni211D</string>
+      <string>prescription</string>
+      <string>uni211F</string>
+      <string>uni2120</string>
+      <string>uni2121</string>
+      <string>trademark</string>
+      <string>uni2123</string>
+      <string>uni2124</string>
+      <string>uni2125</string>
+      <string>uni2126</string>
+      <string>uni2127</string>
+      <string>uni2128</string>
+      <string>uni2129</string>
+      <string>uni212A</string>
+      <string>uni212B</string>
+      <string>uni212C</string>
+      <string>uni212D</string>
+      <string>estimated</string>
+      <string>uni212F</string>
+      <string>uni2130</string>
+      <string>uni2131</string>
+      <string>uni2132</string>
+      <string>uni2133</string>
+      <string>uni2134</string>
+      <string>aleph</string>
+      <string>uni2136</string>
+      <string>uni2137</string>
+      <string>uni2138</string>
+      <string>uni2139</string>
+      <string>uni213A</string>
+      <string>uni213B</string>
+      <string>uni213C</string>
+      <string>uni213D</string>
+      <string>uni213E</string>
+      <string>uni213F</string>
+      <string>uni2140</string>
+      <string>uni2141</string>
+      <string>uni2142</string>
+      <string>uni2143</string>
+      <string>uni2144</string>
+      <string>uni2145</string>
+      <string>uni2146</string>
+      <string>uni2147</string>
+      <string>uni2148</string>
+      <string>uni2149</string>
+      <string>uni214A</string>
+      <string>uni214B</string>
+      <string>uni214C</string>
+      <string>uni214D</string>
+      <string>uni214E</string>
+      <string>uni214F</string>
+      <string>uni2150</string>
+      <string>uni2151</string>
+      <string>uni2152</string>
+      <string>onethird</string>
+      <string>twothirds</string>
+      <string>uni2155</string>
+      <string>uni2156</string>
+      <string>uni2157</string>
+      <string>uni2158</string>
+      <string>uni2159</string>
+      <string>uni215A</string>
+      <string>oneeighth</string>
+      <string>threeeighths</string>
+      <string>fiveeighths</string>
+      <string>seveneighths</string>
+      <string>uni215F</string>
+      <string>uni2184</string>
+      <string>uni2189</string>
+      <string>uni2C60</string>
+      <string>uni2C61</string>
+      <string>uni2C62</string>
+      <string>uni2C63</string>
+      <string>uni2C64</string>
+      <string>uni2C65</string>
+      <string>uni2C66</string>
+      <string>uni2C67</string>
+      <string>uni2C68</string>
+      <string>uni2C69</string>
+      <string>uni2C6A</string>
+      <string>uni2C6B</string>
+      <string>uni2C6C</string>
+      <string>uni2C6D</string>
+      <string>uni2C6E</string>
+      <string>uni2C6F</string>
+      <string>uni2C70</string>
+      <string>uni2C71</string>
+      <string>uni2C72</string>
+      <string>uni2C73</string>
+      <string>uni2C74</string>
+      <string>uni2C75</string>
+      <string>uni2C76</string>
+      <string>uni2C77</string>
+      <string>uni2C78</string>
+      <string>uni2C79</string>
+      <string>uni2C7A</string>
+      <string>uni2C7B</string>
+      <string>uni2C7C</string>
+      <string>uni2C7D</string>
+      <string>uni2C7E</string>
+      <string>uni2C7F</string>
+      <string>uni2E00</string>
+      <string>uni2E01</string>
+      <string>uni2E02</string>
+      <string>uni2E03</string>
+      <string>uni2E04</string>
+      <string>uni2E05</string>
+      <string>uni2E06</string>
+      <string>uni2E07</string>
+      <string>uni2E08</string>
+      <string>uni2E09</string>
+      <string>uni2E0A</string>
+      <string>uni2E0B</string>
+      <string>uni2E0C</string>
+      <string>uni2E0D</string>
+      <string>uni2E0E</string>
+      <string>uni2E0F</string>
+      <string>uni2E10</string>
+      <string>uni2E11</string>
+      <string>uni2E12</string>
+      <string>uni2E13</string>
+      <string>uni2E14</string>
+      <string>uni2E15</string>
+      <string>uni2E16</string>
+      <string>uni2E17</string>
+      <string>uni2E18</string>
+      <string>uni2E19</string>
+      <string>uni2E1A</string>
+      <string>uni2E1B</string>
+      <string>uni2E1C</string>
+      <string>uni2E1D</string>
+      <string>uni2E1E</string>
+      <string>uni2E1F</string>
+      <string>uni2E20</string>
+      <string>uni2E21</string>
+      <string>uni2E22</string>
+      <string>uni2E23</string>
+      <string>uni2E24</string>
+      <string>uni2E25</string>
+      <string>uni2E26</string>
+      <string>uni2E27</string>
+      <string>uni2E28</string>
+      <string>uni2E29</string>
+      <string>uni2E2A</string>
+      <string>uni2E2B</string>
+      <string>uni2E2C</string>
+      <string>uni2E2D</string>
+      <string>uni2E2E</string>
+      <string>uni2E2F</string>
+      <string>uni2E30</string>
+      <string>uni2E31</string>
+      <string>uni2E32</string>
+      <string>uni2E33</string>
+      <string>uni2E34</string>
+      <string>uni2E35</string>
+      <string>uni2E36</string>
+      <string>uni2E37</string>
+      <string>uni2E38</string>
+      <string>uni2E39</string>
+      <string>uni2E3A</string>
+      <string>uni2E3B</string>
+      <string>uni2E3C</string>
+      <string>uni2E3D</string>
+      <string>uni2E3E</string>
+      <string>uni2E3F</string>
+      <string>uni2E40</string>
+      <string>uni2E41</string>
+      <string>uni2E42</string>
+      <string>uni2E43</string>
+      <string>uni2E44</string>
+      <string>uniA700</string>
+      <string>uniA701</string>
+      <string>uniA702</string>
+      <string>uniA703</string>
+      <string>uniA704</string>
+      <string>uniA705</string>
+      <string>uniA706</string>
+      <string>uniA707</string>
+      <string>uniA708</string>
+      <string>uniA709</string>
+      <string>uniA70A</string>
+      <string>uniA70B</string>
+      <string>uniA70C</string>
+      <string>uniA70D</string>
+      <string>uniA70E</string>
+      <string>uniA70F</string>
+      <string>uniA710</string>
+      <string>uniA711</string>
+      <string>uniA712</string>
+      <string>uniA713</string>
+      <string>uniA714</string>
+      <string>uniA715</string>
+      <string>uniA716</string>
+      <string>uniA717</string>
+      <string>uniA718</string>
+      <string>uniA719</string>
+      <string>uniA71A</string>
+      <string>uniA71B</string>
+      <string>uniA71C</string>
+      <string>uniA71D</string>
+      <string>uniA71E</string>
+      <string>uniA71F</string>
+      <string>uniA720</string>
+      <string>uniA721</string>
+      <string>uniA722</string>
+      <string>uniA723</string>
+      <string>uniA724</string>
+      <string>uniA725</string>
+      <string>uniA726</string>
+      <string>uniA727</string>
+      <string>uniA728</string>
+      <string>uniA729</string>
+      <string>uniA72A</string>
+      <string>uniA72B</string>
+      <string>uniA72C</string>
+      <string>uniA72D</string>
+      <string>uniA72E</string>
+      <string>uniA72F</string>
+      <string>uniA730</string>
+      <string>uniA731</string>
+      <string>uniA732</string>
+      <string>uniA733</string>
+      <string>uniA734</string>
+      <string>uniA735</string>
+      <string>uniA736</string>
+      <string>uniA737</string>
+      <string>uniA738</string>
+      <string>uniA739</string>
+      <string>uniA73A</string>
+      <string>uniA73B</string>
+      <string>uniA73C</string>
+      <string>uniA73D</string>
+      <string>uniA73E</string>
+      <string>uniA73F</string>
+      <string>uniA740</string>
+      <string>uniA741</string>
+      <string>uniA742</string>
+      <string>uniA743</string>
+      <string>uniA744</string>
+      <string>uniA745</string>
+      <string>uniA746</string>
+      <string>uniA747</string>
+      <string>uniA748</string>
+      <string>uniA749</string>
+      <string>uniA74A</string>
+      <string>uniA74B</string>
+      <string>uniA74C</string>
+      <string>uniA74D</string>
+      <string>uniA74E</string>
+      <string>uniA74F</string>
+      <string>uniA750</string>
+      <string>uniA751</string>
+      <string>uniA752</string>
+      <string>uniA753</string>
+      <string>uniA754</string>
+      <string>uniA755</string>
+      <string>uniA756</string>
+      <string>uniA757</string>
+      <string>uniA758</string>
+      <string>uniA759</string>
+      <string>uniA75A</string>
+      <string>uniA75B</string>
+      <string>uniA75C</string>
+      <string>uniA75D</string>
+      <string>uniA75E</string>
+      <string>uniA75F</string>
+      <string>uniA760</string>
+      <string>uniA761</string>
+      <string>uniA762</string>
+      <string>uniA763</string>
+      <string>uniA764</string>
+      <string>uniA765</string>
+      <string>uniA766</string>
+      <string>uniA767</string>
+      <string>uniA768</string>
+      <string>uniA769</string>
+      <string>uniA76A</string>
+      <string>uniA76B</string>
+      <string>uniA76C</string>
+      <string>uniA76D</string>
+      <string>uniA76E</string>
+      <string>uniA76F</string>
+      <string>uniA770</string>
+      <string>uniA771</string>
+      <string>uniA772</string>
+      <string>uniA773</string>
+      <string>uniA774</string>
+      <string>uniA775</string>
+      <string>uniA776</string>
+      <string>uniA777</string>
+      <string>uniA778</string>
+      <string>uniA779</string>
+      <string>uniA77A</string>
+      <string>uniA77B</string>
+      <string>uniA77C</string>
+      <string>uniA77D</string>
+      <string>uniA77E</string>
+      <string>uniA77F</string>
+      <string>uniA780</string>
+      <string>uniA781</string>
+      <string>uniA782</string>
+      <string>uniA783</string>
+      <string>uniA784</string>
+      <string>uniA785</string>
+      <string>uniA786</string>
+      <string>uniA787</string>
+      <string>uniA788</string>
+      <string>uniA789</string>
+      <string>uniA78A</string>
+      <string>uniA78B</string>
+      <string>uniA78C</string>
+      <string>uniA78D</string>
+      <string>uniA78E</string>
+      <string>uniA78F</string>
+      <string>uniA790</string>
+      <string>uniA791</string>
+      <string>uniA792</string>
+      <string>uniA793</string>
+      <string>uniA794</string>
+      <string>uniA795</string>
+      <string>uniA796</string>
+      <string>uniA797</string>
+      <string>uniA798</string>
+      <string>uniA799</string>
+      <string>uniA79A</string>
+      <string>uniA79B</string>
+      <string>uniA79C</string>
+      <string>uniA79D</string>
+      <string>uniA79E</string>
+      <string>uniA79F</string>
+      <string>uniA7A0</string>
+      <string>uniA7A1</string>
+      <string>uniA7A2</string>
+      <string>uniA7A3</string>
+      <string>uniA7A4</string>
+      <string>uniA7A5</string>
+      <string>uniA7A6</string>
+      <string>uniA7A7</string>
+      <string>uniA7A8</string>
+      <string>uniA7A9</string>
+      <string>uniA7AA</string>
+      <string>uniA7AB</string>
+      <string>uniA7AC</string>
+      <string>uniA7AD</string>
+      <string>uniA7AE</string>
+      <string>uniA7B0</string>
+      <string>uniA7B1</string>
+      <string>uniA7B2</string>
+      <string>uniA7B3</string>
+      <string>uniA7B4</string>
+      <string>uniA7B5</string>
+      <string>uniA7B6</string>
+      <string>uniA7B7</string>
+      <string>uniA7F7</string>
+      <string>uniA7F8</string>
+      <string>uniA7F9</string>
+      <string>uniA7FA</string>
+      <string>uniA7FB</string>
+      <string>uniA7FC</string>
+      <string>uniA7FD</string>
+      <string>uniA7FE</string>
+      <string>uniA7FF</string>
+      <string>uniA92E</string>
+      <string>uniAB30</string>
+      <string>uniAB31</string>
+      <string>uniAB32</string>
+      <string>uniAB33</string>
+      <string>uniAB34</string>
+      <string>uniAB35</string>
+      <string>uniAB36</string>
+      <string>uniAB37</string>
+      <string>uniAB38</string>
+      <string>uniAB39</string>
+      <string>uniAB3A</string>
+      <string>uniAB3B</string>
+      <string>uniAB3C</string>
+      <string>uniAB3D</string>
+      <string>uniAB3E</string>
+      <string>uniAB3F</string>
+      <string>uniAB40</string>
+      <string>uniAB41</string>
+      <string>uniAB42</string>
+      <string>uniAB43</string>
+      <string>uniAB44</string>
+      <string>uniAB45</string>
+      <string>uniAB46</string>
+      <string>uniAB47</string>
+      <string>uniAB48</string>
+      <string>uniAB49</string>
+      <string>uniAB4A</string>
+      <string>uniAB4B</string>
+      <string>uniAB4C</string>
+      <string>uniAB4D</string>
+      <string>uniAB4E</string>
+      <string>uniAB4F</string>
+      <string>uniAB50</string>
+      <string>uniAB51</string>
+      <string>uniAB52</string>
+      <string>uniAB53</string>
+      <string>uniAB54</string>
+      <string>uniAB55</string>
+      <string>uniAB56</string>
+      <string>uniAB57</string>
+      <string>uniAB58</string>
+      <string>uniAB59</string>
+      <string>uniAB5A</string>
+      <string>uniAB5B</string>
+      <string>uniAB5C</string>
+      <string>uniAB5D</string>
+      <string>uniAB5E</string>
+      <string>uniAB5F</string>
+      <string>uniAB60</string>
+      <string>uniAB61</string>
+      <string>uniAB62</string>
+      <string>uniAB63</string>
+      <string>uniAB64</string>
+      <string>uniAB65</string>
+      <string>f_f</string>
+      <string>fi</string>
+      <string>fl</string>
+      <string>f_f_i</string>
+      <string>f_f_l</string>
+      <string>longs_t</string>
+      <string>s_t</string>
+      <string>uniFE00</string>
+      <string>uniFE20</string>
+      <string>uniFE21</string>
+      <string>uniFE22</string>
+      <string>uniFE23</string>
+      <string>uniFE24</string>
+      <string>uniFE25</string>
+      <string>uniFE26</string>
+      <string>uniFE27</string>
+      <string>uniFE28</string>
+      <string>uniFE29</string>
+      <string>uniFE2A</string>
+      <string>uniFE2B</string>
+      <string>uniFE2C</string>
+      <string>uniFE2D</string>
+      <string>uniFEFF</string>
+      <string>uniFFFC</string>
+      <string>uniFFFD</string>
+      <string>exclam.sc</string>
+      <string>ampersand.sc</string>
+      <string>parenleft.sc</string>
+      <string>parenright.sc</string>
+      <string>zero.dnom</string>
+      <string>zero.lf</string>
+      <string>zero.numr</string>
+      <string>zero.osf</string>
+      <string>zero.slash</string>
+      <string>zero.tosf</string>
+      <string>one.dnom</string>
+      <string>one.lf</string>
+      <string>one.numr</string>
+      <string>one.osf</string>
+      <string>one.tosf</string>
+      <string>two.dnom</string>
+      <string>two.lf</string>
+      <string>two.numr</string>
+      <string>two.osf</string>
+      <string>two.tosf</string>
+      <string>three.dnom</string>
+      <string>three.lf</string>
+      <string>three.numr</string>
+      <string>three.osf</string>
+      <string>three.tosf</string>
+      <string>four.dnom</string>
+      <string>four.lf</string>
+      <string>four.numr</string>
+      <string>four.osf</string>
+      <string>four.tosf</string>
+      <string>five.dnom</string>
+      <string>five.lf</string>
+      <string>five.numr</string>
+      <string>five.osf</string>
+      <string>five.tosf</string>
+      <string>six.dnom</string>
+      <string>six.lf</string>
+      <string>six.numr</string>
+      <string>six.osf</string>
+      <string>six.tosf</string>
+      <string>seven.dnom</string>
+      <string>seven.lf</string>
+      <string>seven.numr</string>
+      <string>seven.osf</string>
+      <string>seven.tosf</string>
+      <string>eight.dnom</string>
+      <string>eight.lf</string>
+      <string>eight.numr</string>
+      <string>eight.osf</string>
+      <string>eight.tosf</string>
+      <string>nine.dnom</string>
+      <string>nine.lf</string>
+      <string>nine.numr</string>
+      <string>nine.osf</string>
+      <string>nine.tosf</string>
+      <string>question.sc</string>
+      <string>bracketleft.sc</string>
+      <string>bracketright.sc</string>
+      <string>a.sc</string>
+      <string>b.sc</string>
+      <string>c.sc</string>
+      <string>d.sc</string>
+      <string>e.sc</string>
+      <string>f.sc</string>
+      <string>g.sc</string>
+      <string>h.sc</string>
+      <string>i.sc</string>
+      <string>j.sc</string>
+      <string>k.sc</string>
+      <string>l.sc</string>
+      <string>m.sc</string>
+      <string>n.sc</string>
+      <string>o.sc</string>
+      <string>p.sc</string>
+      <string>q.sc</string>
+      <string>r.sc</string>
+      <string>s.sc</string>
+      <string>t.sc</string>
+      <string>u.sc</string>
+      <string>v.sc</string>
+      <string>w.sc</string>
+      <string>x.sc</string>
+      <string>y.sc</string>
+      <string>z.sc</string>
+      <string>braceleft.sc</string>
+      <string>braceright.sc</string>
+      <string>exclamdown.sc</string>
+      <string>macron.sc</string>
+      <string>questiondown.sc</string>
+      <string>germandbls.sc</string>
+      <string>agrave.sc</string>
+      <string>aacute.sc</string>
+      <string>acircumflex.sc</string>
+      <string>atilde.sc</string>
+      <string>adieresis.sc</string>
+      <string>aring.sc</string>
+      <string>ae.sc</string>
+      <string>ccedilla.sc</string>
+      <string>egrave.sc</string>
+      <string>eacute.sc</string>
+      <string>ecircumflex.sc</string>
+      <string>edieresis.sc</string>
+      <string>igrave.sc</string>
+      <string>iacute.sc</string>
+      <string>icircumflex.sc</string>
+      <string>idieresis.sc</string>
+      <string>eth.sc</string>
+      <string>ntilde.sc</string>
+      <string>ograve.sc</string>
+      <string>oacute.sc</string>
+      <string>ocircumflex.sc</string>
+      <string>otilde.sc</string>
+      <string>odieresis.sc</string>
+      <string>oslash.sc</string>
+      <string>ugrave.sc</string>
+      <string>uacute.sc</string>
+      <string>ucircumflex.sc</string>
+      <string>udieresis.sc</string>
+      <string>yacute.sc</string>
+      <string>thorn.sc</string>
+      <string>ydieresis.sc</string>
+      <string>amacron.sc</string>
+      <string>abreve.sc</string>
+      <string>Aogonek.loclNAV</string>
+      <string>aogonek.loclNAV</string>
+      <string>aogonek.sc</string>
+      <string>cacute.sc</string>
+      <string>ccircumflex.sc</string>
+      <string>cdotaccent.sc</string>
+      <string>ccaron.sc</string>
+      <string>dcaron.sc</string>
+      <string>dcroat.sc</string>
+      <string>emacron.sc</string>
+      <string>ebreve.sc</string>
+      <string>edotaccent.sc</string>
+      <string>Eogonek.loclNAV</string>
+      <string>eogonek.loclNAV</string>
+      <string>eogonek.sc</string>
+      <string>ecaron.sc</string>
+      <string>gcircumflex.sc</string>
+      <string>gbreve.sc</string>
+      <string>gdotaccent.sc</string>
+      <string>uni0123.sc</string>
+      <string>hcircumflex.sc</string>
+      <string>hbar.sc</string>
+      <string>itilde.sc</string>
+      <string>imacron.sc</string>
+      <string>ibreve.sc</string>
+      <string>Iogonek.loclNAV</string>
+      <string>iogonek.loclNAV</string>
+      <string>iogonek.sc</string>
+      <string>ij.sc</string>
+      <string>jcircumflex.sc</string>
+      <string>uni0137.sc</string>
+      <string>lacute.sc</string>
+      <string>uni013B.loclMAH</string>
+      <string>uni013C.loclMAH</string>
+      <string>uni013C.sc</string>
+      <string>lcaron.sc</string>
+      <string>ldot.sc</string>
+      <string>lslash.sc</string>
+      <string>nacute.sc</string>
+      <string>uni0145.loclMAH</string>
+      <string>uni0146.loclMAH</string>
+      <string>uni0146.sc</string>
+      <string>ncaron.sc</string>
+      <string>Eng.alt1</string>
+      <string>Eng.alt2</string>
+      <string>Eng.alt3</string>
+      <string>eng.sc</string>
+      <string>omacron.sc</string>
+      <string>obreve.sc</string>
+      <string>ohungarumlaut.sc</string>
+      <string>oe.sc</string>
+      <string>racute.sc</string>
+      <string>uni0157.sc</string>
+      <string>rcaron.sc</string>
+      <string>sacute.sc</string>
+      <string>scircumflex.sc</string>
+      <string>scedilla.sc</string>
+      <string>scaron.sc</string>
+      <string>uni0163.sc</string>
+      <string>tcaron.sc</string>
+      <string>tbar.sc</string>
+      <string>utilde.sc</string>
+      <string>umacron.sc</string>
+      <string>ubreve.sc</string>
+      <string>uring.sc</string>
+      <string>uhungarumlaut.sc</string>
+      <string>Uogonek.loclNAV</string>
+      <string>uogonek.loclNAV</string>
+      <string>uogonek.sc</string>
+      <string>wcircumflex.sc</string>
+      <string>ycircumflex.sc</string>
+      <string>zacute.sc</string>
+      <string>zdotaccent.sc</string>
+      <string>zcaron.sc</string>
+      <string>aringacute.sc</string>
+      <string>aeacute.sc</string>
+      <string>oslashacute.sc</string>
+      <string>uni0219.sc</string>
+      <string>uni021B.sc</string>
+      <string>uni02BC_1</string>
+      <string>uni02E502E502E6</string>
+      <string>uni02E502E502E7</string>
+      <string>uni02E502E502E8</string>
+      <string>uni02E502E502E9</string>
+      <string>uni02E502E6</string>
+      <string>uni02E502E602E5</string>
+      <string>uni02E502E602E6</string>
+      <string>uni02E502E602E7</string>
+      <string>uni02E502E602E8</string>
+      <string>uni02E502E602E9</string>
+      <string>uni02E502E7</string>
+      <string>uni02E502E702E5</string>
+      <string>uni02E502E702E6</string>
+      <string>uni02E502E702E7</string>
+      <string>uni02E502E702E8</string>
+      <string>uni02E502E702E9</string>
+      <string>uni02E502E8</string>
+      <string>uni02E502E802E5</string>
+      <string>uni02E502E802E6</string>
+      <string>uni02E502E802E7</string>
+      <string>uni02E502E802E8</string>
+      <string>uni02E502E802E9</string>
+      <string>uni02E502E9</string>
+      <string>uni02E502E902E5</string>
+      <string>uni02E502E902E6</string>
+      <string>uni02E502E902E7</string>
+      <string>uni02E502E902E8</string>
+      <string>uni02E502E902E9</string>
+      <string>uni02E602E5</string>
+      <string>uni02E602E502E5</string>
+      <string>uni02E602E502E6</string>
+      <string>uni02E602E502E7</string>
+      <string>uni02E602E502E8</string>
+      <string>uni02E602E502E9</string>
+      <string>uni02E602E602E5</string>
+      <string>uni02E602E602E7</string>
+      <string>uni02E602E602E8</string>
+      <string>uni02E602E602E9</string>
+      <string>uni02E602E7</string>
+      <string>uni02E602E702E5</string>
+      <string>uni02E602E702E6</string>
+      <string>uni02E602E702E7</string>
+      <string>uni02E602E702E8</string>
+      <string>uni02E602E702E9</string>
+      <string>uni02E602E8</string>
+      <string>uni02E602E802E5</string>
+      <string>uni02E602E802E6</string>
+      <string>uni02E602E802E7</string>
+      <string>uni02E602E802E8</string>
+      <string>uni02E602E802E9</string>
+      <string>uni02E602E9</string>
+      <string>uni02E602E902E5</string>
+      <string>uni02E602E902E6</string>
+      <string>uni02E602E902E7</string>
+      <string>uni02E602E902E8</string>
+      <string>uni02E602E902E9</string>
+      <string>uni02E702E5</string>
+      <string>uni02E702E502E5</string>
+      <string>uni02E702E502E6</string>
+      <string>uni02E702E502E7</string>
+      <string>uni02E702E502E8</string>
+      <string>uni02E702E502E9</string>
+      <string>uni02E702E6</string>
+      <string>uni02E702E602E5</string>
+      <string>uni02E702E602E6</string>
+      <string>uni02E702E602E7</string>
+      <string>uni02E702E602E8</string>
+      <string>uni02E702E602E9</string>
+      <string>uni02E702E702E5</string>
+      <string>uni02E702E702E6</string>
+      <string>uni02E702E702E8</string>
+      <string>uni02E702E702E9</string>
+      <string>uni02E702E8</string>
+      <string>uni02E702E802E5</string>
+      <string>uni02E702E802E6</string>
+      <string>uni02E702E802E7</string>
+      <string>uni02E702E802E8</string>
+      <string>uni02E702E802E9</string>
+      <string>uni02E702E9</string>
+      <string>uni02E702E902E5</string>
+      <string>uni02E702E902E6</string>
+      <string>uni02E702E902E7</string>
+      <string>uni02E702E902E8</string>
+      <string>uni02E702E902E9</string>
+      <string>uni02E802E5</string>
+      <string>uni02E802E502E5</string>
+      <string>uni02E802E502E6</string>
+      <string>uni02E802E502E7</string>
+      <string>uni02E802E502E8</string>
+      <string>uni02E802E502E9</string>
+      <string>uni02E802E6</string>
+      <string>uni02E802E602E5</string>
+      <string>uni02E802E602E6</string>
+      <string>uni02E802E602E7</string>
+      <string>uni02E802E602E8</string>
+      <string>uni02E802E602E9</string>
+      <string>uni02E802E7</string>
+      <string>uni02E802E702E5</string>
+      <string>uni02E802E702E6</string>
+      <string>uni02E802E702E7</string>
+      <string>uni02E802E702E8</string>
+      <string>uni02E802E702E9</string>
+      <string>uni02E802E802E5</string>
+      <string>uni02E802E802E6</string>
+      <string>uni02E802E802E7</string>
+      <string>uni02E802E802E9</string>
+      <string>uni02E802E9</string>
+      <string>uni02E802E902E5</string>
+      <string>uni02E802E902E6</string>
+      <string>uni02E802E902E7</string>
+      <string>uni02E802E902E8</string>
+      <string>uni02E802E902E9</string>
+      <string>uni02E902E5</string>
+      <string>uni02E902E502E5</string>
+      <string>uni02E902E502E6</string>
+      <string>uni02E902E502E7</string>
+      <string>uni02E902E502E8</string>
+      <string>uni02E902E502E9</string>
+      <string>uni02E902E6</string>
+      <string>uni02E902E602E5</string>
+      <string>uni02E902E602E6</string>
+      <string>uni02E902E602E7</string>
+      <string>uni02E902E602E8</string>
+      <string>uni02E902E602E9</string>
+      <string>uni02E902E7</string>
+      <string>uni02E902E702E5</string>
+      <string>uni02E902E702E6</string>
+      <string>uni02E902E702E7</string>
+      <string>uni02E902E702E8</string>
+      <string>uni02E902E702E9</string>
+      <string>uni02E902E8</string>
+      <string>uni02E902E802E5</string>
+      <string>uni02E902E802E6</string>
+      <string>uni02E902E802E7</string>
+      <string>uni02E902E802E8</string>
+      <string>uni02E902E802E9</string>
+      <string>uni02E902E902E5</string>
+      <string>uni02E902E902E6</string>
+      <string>uni02E902E902E7</string>
+      <string>uni02E902E902E8</string>
+      <string>gravecomb.sc</string>
+      <string>acutecomb.sc</string>
+      <string>uni0302.sc</string>
+      <string>tildecomb.sc</string>
+      <string>uni0304.sc</string>
+      <string>uni0306.sc</string>
+      <string>uni0307.sc</string>
+      <string>uni0308.sc</string>
+      <string>uni030A.sc</string>
+      <string>uni030B.sc</string>
+      <string>uni030C.sc</string>
+      <string>uni0313_1</string>
+      <string>uni0313_curly</string>
+      <string>uni0315_1</string>
+      <string>uni0315_2</string>
+      <string>uni0328.sc</string>
+      <string>uni03D0.alt</string>
+      <string>uni141F.1</string>
+      <string>uni1420.1</string>
+      <string>uni1421.1</string>
+      <string>uni1423.1</string>
+      <string>uni1425.1</string>
+      <string>uni1426.1</string>
+      <string>uni142A.1</string>
+      <string>uni144A.1</string>
+      <string>uni144B.1</string>
+      <string>uni14A1.1</string>
+      <string>uni14BC.1</string>
+      <string>uni1506.1</string>
+      <string>uni1513.salt</string>
+      <string>uni1514.salt</string>
+      <string>uni1515.salt</string>
+      <string>uni1516.salt</string>
+      <string>uni151D.salt</string>
+      <string>uni151E.salt</string>
+      <string>uni151F.salt</string>
+      <string>uni1520.salt</string>
+      <string>uni1521.salt</string>
+      <string>uni1522.salt</string>
+      <string>uni1523.salt</string>
+      <string>uni1524.salt</string>
+      <string>uni1595.salt</string>
+      <string>uni15EE.1</string>
+      <string>uni1601.1</string>
+      <string>uni1604.1</string>
+      <string>uni1605.1</string>
+      <string>uni1606.1</string>
+      <string>uni1607.1</string>
+      <string>uni1617.1</string>
+      <string>uni1618.1</string>
+      <string>uni1619.1</string>
+      <string>uni161B.1</string>
+      <string>uni161E.1</string>
+      <string>uni161F.1</string>
+      <string>uni1620.1</string>
+      <string>uni1621.1</string>
+      <string>uni1622.1</string>
+      <string>uni1623.1</string>
+      <string>uni1628.1</string>
+      <string>uni1629.1</string>
+      <string>uni1634.1</string>
+      <string>uni1635.1</string>
+      <string>uni1646.1</string>
+      <string>uni1647.1</string>
+      <string>uni165A.1</string>
+      <string>uni18C0.salt</string>
+      <string>uni18C1.salt</string>
+      <string>uni18C2.salt</string>
+      <string>uni18DF.1</string>
+      <string>uni18F5.1</string>
+      <string>wgrave.sc</string>
+      <string>wacute.sc</string>
+      <string>wdieresis.sc</string>
+      <string>ygrave.sc</string>
+      <string>uni1FED.1</string>
+      <string>uni1FEE.1</string>
+      <string>guilsinglleft.sc</string>
+      <string>guilsinglright.sc</string>
+      <string>exclamdbl.sc</string>
+      <string>uni2140.mir</string>
+      <string>uni2440</string>
+      <string>afii10103dotless</string>
+      <string>afii10105dotless</string>
+      <string>breveacutecomb</string>
+      <string>brevegravecomb</string>
+      <string>brevehookcomb</string>
+      <string>brevetildecomb</string>
+      <string>caroncommaaccent</string>
+      <string>carondot</string>
+      <string>circumflexacutecomb</string>
+      <string>circumflexgravecomb</string>
+      <string>circumflexhookcomb</string>
+      <string>circumflextildecomb</string>
+      <string>commaaccentrotate</string>
+      <string>cyrillicbighookUC</string>
+      <string>cyrillicbreve</string>
+      <string>cyrillichookleft</string>
+      <string>dieresiscaron</string>
+      <string>dieresismacron</string>
+      <string>dotacute</string>
+      <string>dotmacron</string>
+      <string>iogonekdotless</string>
+      <string>macronacute</string>
+      <string>macrondieresis</string>
+      <string>macrongrave</string>
+      <string>ogonekcentering</string>
+      <string>tildeacute</string>
+      <string>tildedieresis</string>
+      <string>tildemacron</string>
+      <string>uni0249dotless</string>
+      <string>uni029Ddotless</string>
+      <string>uni02B2dotless</string>
+      <string>gravecomb_uni0304_uni0308</string>
+      <string>gravecomb_uni0306_uni0308</string>
+      <string>acutecomb_uni0304_uni0308</string>
+      <string>acutecomb_uni0306_uni0308</string>
+      <string>alpha_uni0304_uni0313_gravecomb</string>
+      <string>alpha_uni0304_uni0313_acutecomb</string>
+      <string>alpha_uni0304_uni0314_gravecomb</string>
+      <string>alpha_uni0304_uni0314_acutecomb</string>
+      <string>alpha_uni0306_uni0313_gravecomb</string>
+      <string>alpha_uni0306_uni0313_acutecomb</string>
+      <string>alpha_uni0306_uni0314_gravecomb</string>
+      <string>alpha_uni0306_uni0314_acutecomb</string>
+      <string>iota_uni0304_uni0313_gravecomb</string>
+      <string>iota_uni0304_uni0313_acutecomb</string>
+      <string>iota_uni0304_uni0314_gravecomb</string>
+      <string>iota_uni0304_uni0314_acutecomb</string>
+      <string>iota_uni0306_uni0313_gravecomb</string>
+      <string>iota_uni0306_uni0313_acutecomb</string>
+      <string>iota_uni0306_uni0314_gravecomb</string>
+      <string>iota_uni0306_uni0314_acutecomb</string>
+      <string>iota_uni0308_uni0304_gravecomb</string>
+      <string>iota_uni0308_uni0304_acutecomb</string>
+      <string>iota_uni0308_uni0306_gravecomb</string>
+      <string>iota_uni0308_uni0306_acutecomb</string>
+      <string>upsilon_uni0304_uni0313_gravecomb</string>
+      <string>upsilon_uni0304_uni0313_acutecomb</string>
+      <string>upsilon_uni0304_uni0314_gravecomb</string>
+      <string>upsilon_uni0304_uni0314_acutecomb</string>
+      <string>upsilon_uni0306_uni0313_gravecomb</string>
+      <string>upsilon_uni0306_uni0313_acutecomb</string>
+      <string>upsilon_uni0306_uni0314_gravecomb</string>
+      <string>upsilon_uni0306_uni0314_acutecomb</string>
+      <string>upsilon_uni0308_uni0304_gravecomb</string>
+      <string>upsilon_uni0308_uni0304_acutecomb</string>
+      <string>upsilon_uni0308_uni0306_gravecomb</string>
+      <string>upsilon_uni0308_uni0306_acutecomb</string>
+      <string>uni03F3dotless</string>
+      <string>uni1D62dotless</string>
+      <string>uni1D96dotless</string>
+      <string>uni1DA4dotless</string>
+      <string>uni1DA8dotless</string>
+      <string>uni1E2Ddotless</string>
+      <string>uni1ECBdotless</string>
+      <string>uni1FCD02C9</string>
+      <string>uni1FCD0306</string>
+      <string>uni1FCE02C9</string>
+      <string>uni1FCE0306</string>
+      <string>uni1FDD02C9</string>
+      <string>uni1FDD0306</string>
+      <string>uni1FDE02C9</string>
+      <string>uni1FDE0306</string>
+      <string>dotmacron.cap</string>
+      <string>cyrillic_otmark</string>
+      <string>idotaccent.sc</string>
+    </array>
+    <key>public.openTypeHeadModified</key>
+    <string>2023/03/12 22:43:40</string>
+    <key>public.openTypePostUnderlinePosition</key>
+    <integer>-100</integer>
+    <key>public.truetype.instructions</key>
+    <dict>
+      <key>controlValue</key>
+      <dict>
+        <key>0</key>
+        <integer>20</integer>
+        <key>1</key>
+        <integer>105</integer>
+        <key>10</key>
+        <integer>10</integer>
+        <key>11</key>
+        <integer>714</integer>
+        <key>12</key>
+        <integer>11</integer>
+        <key>13</key>
+        <integer>10</integer>
+        <key>14</key>
+        <integer>105</integer>
+        <key>15</key>
+        <integer>93</integer>
+        <key>16</key>
+        <integer>124</integer>
+        <key>17</key>
+        <integer>66</integer>
+        <key>18</key>
+        <integer>125</integer>
+        <key>19</key>
+        <integer>149</integer>
+        <key>2</key>
+        <integer>151</integer>
+        <key>20</key>
+        <integer>0</integer>
+        <key>21</key>
+        <integer>10</integer>
+        <key>22</key>
+        <integer>-240</integer>
+        <key>23</key>
+        <integer>0</integer>
+        <key>24</key>
+        <integer>546</integer>
+        <key>25</key>
+        <integer>10</integer>
+        <key>26</key>
+        <integer>582</integer>
+        <key>27</key>
+        <integer>9</integer>
+        <key>28</key>
+        <integer>714</integer>
+        <key>29</key>
+        <integer>11</integer>
+        <key>3</key>
+        <integer>66</integer>
+        <key>4</key>
+        <integer>149</integer>
+        <key>5</key>
+        <integer>0</integer>
+        <key>6</key>
+        <integer>10</integer>
+        <key>7</key>
+        <integer>-240</integer>
+        <key>8</key>
+        <integer>0</integer>
+        <key>9</key>
+        <integer>546</integer>
+      </dict>
+      <key>controlValueProgram</key>
+      <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+4 16 12
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 8 values pushed */
+17 84 69 54 38 20 0 18
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 8 values pushed */
+18 44 35 27 19 13 0 18
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 8 values pushed */
+19 37 35 27 19 13 0 18
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 8 values pushed */
+14 53 46 36 26 13 0 18
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 8 values pushed */
+15 60 46 36 26 20 0 18
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 8 values pushed */
+16 45 35 27 19 13 0 18
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+20 5 17
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+13
+DUP[ ]	/* DuplicateTopStack */
+RCVT[ ]	/* ReadCVT */
+RDTG[ ]	/* RoundDownToGrid */
+ROUND[01]	/* Round */
+RTG[ ]	/* RoundToGrid */
+WCVTP[ ]	/* WriteCVTInPixels */
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+1 2 2
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+3 2 2
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 8 values pushed */
+3 84 69 54 38 23 0 8
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 8 values pushed */
+4 37 31 24 17 12 0 8
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 8 values pushed */
+1 53 43 34 24 12 0 8
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 8 values pushed */
+2 37 31 24 17 12 0 8
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+5 4 7
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+0
+DUP[ ]	/* DuplicateTopStack */
+RCVT[ ]	/* ReadCVT */
+RDTG[ ]	/* RoundDownToGrid */
+ROUND[01]	/* Round */
+RTG[ ]	/* RoundToGrid */
+WCVTP[ ]	/* WriteCVTInPixels */
+</string>
+      <key>fontProgram</key>
+      <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+FDEF[ ]	/* FunctionDefinition */
+  MPPEM[ ]	/* MeasurePixelPerEm */
+  PUSHW[ ]	/* 1 value pushed */
+  9
+  LT[ ]	/* LessThan */
+  IF[ ]	/* If */
+    PUSHB[ ]	/* 2 values pushed */
+    1 1
+    INSTCTRL[ ]	/* SetInstrExecControl */
+  EIF[ ]	/* EndIf */
+  PUSHW[ ]	/* 1 value pushed */
+  511
+  SCANCTRL[ ]	/* ScanConversionControl */
+  PUSHW[ ]	/* 1 value pushed */
+  68
+  SCVTCI[ ]	/* SetCVTCutIn */
+  PUSHW[ ]	/* 2 values pushed */
+  9 3
+  SDS[ ]	/* SetDeltaShiftInGState */
+  SDB[ ]	/* SetDeltaBaseInGState */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+1
+FDEF[ ]	/* FunctionDefinition */
+  DUP[ ]	/* DuplicateTopStack */
+  DUP[ ]	/* DuplicateTopStack */
+  RCVT[ ]	/* ReadCVT */
+  ROUND[01]	/* Round */
+  WCVTP[ ]	/* WriteCVTInPixels */
+  PUSHB[ ]	/* 1 value pushed */
+  1
+  ADD[ ]	/* Add */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+2
+FDEF[ ]	/* FunctionDefinition */
+  PUSHW[ ]	/* 1 value pushed */
+  1
+  LOOPCALL[ ]	/* LoopAndCallFunction */
+  POP[ ]	/* PopTopStack */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+3
+FDEF[ ]	/* FunctionDefinition */
+  DUP[ ]	/* DuplicateTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  CINDEX[ ]	/* CopyXToTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  GT[ ]	/* GreaterThan */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+  EIF[ ]	/* EndIf */
+  DUP[ ]	/* DuplicateTopStack */
+  ROLL[ ]	/* RollTopThreeStack */
+  DUP[ ]	/* DuplicateTopStack */
+  ROLL[ ]	/* RollTopThreeStack */
+  MD[0]	/* MeasureDistance */
+  ABS[ ]	/* Absolute */
+  ROLL[ ]	/* RollTopThreeStack */
+  DUP[ ]	/* DuplicateTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  DUP[ ]	/* DuplicateTopStack */
+  ROUND[00]	/* Round */
+  SUB[ ]	/* Subtract */
+  ABS[ ]	/* Absolute */
+  PUSHB[ ]	/* 1 value pushed */
+  4
+  CINDEX[ ]	/* CopyXToTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  DUP[ ]	/* DuplicateTopStack */
+  ROUND[00]	/* Round */
+  SUB[ ]	/* Subtract */
+  ABS[ ]	/* Absolute */
+  GT[ ]	/* GreaterThan */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    NEG[ ]	/* Negate */
+    ROLL[ ]	/* RollTopThreeStack */
+  EIF[ ]	/* EndIf */
+  MDAP[1]	/* MoveDirectAbsPt */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  0
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    ROUND[01]	/* Round */
+    DUP[ ]	/* DuplicateTopStack */
+    PUSHB[ ]	/* 1 value pushed */
+    0
+    EQ[ ]	/* Equal */
+    IF[ ]	/* If */
+      POP[ ]	/* PopTopStack */
+      PUSHB[ ]	/* 1 value pushed */
+      64
+    EIF[ ]	/* EndIf */
+  ELSE[ ]	/* Else */
+    ROUND[01]	/* Round */
+    DUP[ ]	/* DuplicateTopStack */
+    PUSHB[ ]	/* 1 value pushed */
+    0
+    EQ[ ]	/* Equal */
+    IF[ ]	/* If */
+      POP[ ]	/* PopTopStack */
+      PUSHB[ ]	/* 1 value pushed */
+      64
+      NEG[ ]	/* Negate */
+    EIF[ ]	/* EndIf */
+  EIF[ ]	/* EndIf */
+  MSIRP[0]	/* MoveStackIndirRelPt */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+4
+FDEF[ ]	/* FunctionDefinition */
+  DUP[ ]	/* DuplicateTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  PUSHB[ ]	/* 1 value pushed */
+  4
+  CINDEX[ ]	/* CopyXToTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  GT[ ]	/* GreaterThan */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    ROLL[ ]	/* RollTopThreeStack */
+  EIF[ ]	/* EndIf */
+  DUP[ ]	/* DuplicateTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  DUP[ ]	/* DuplicateTopStack */
+  ROUND[10]	/* Round */
+  SUB[ ]	/* Subtract */
+  ABS[ ]	/* Absolute */
+  PUSHB[ ]	/* 1 value pushed */
+  4
+  CINDEX[ ]	/* CopyXToTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  DUP[ ]	/* DuplicateTopStack */
+  ROUND[10]	/* Round */
+  SUB[ ]	/* Subtract */
+  ABS[ ]	/* Absolute */
+  GT[ ]	/* GreaterThan */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    ROLL[ ]	/* RollTopThreeStack */
+  EIF[ ]	/* EndIf */
+  MDAP[1]	/* MoveDirectAbsPt */
+  MIRP[11101]	/* MoveIndirectRelPt */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+5
+FDEF[ ]	/* FunctionDefinition */
+  MPPEM[ ]	/* MeasurePixelPerEm */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  LT[ ]	/* LessThan */
+  IF[ ]	/* If */
+    LTEQ[ ]	/* LessThenOrEqual */
+    IF[ ]	/* If */
+      PUSHB[ ]	/* 1 value pushed */
+      128
+      WCVTP[ ]	/* WriteCVTInPixels */
+    ELSE[ ]	/* Else */
+      PUSHB[ ]	/* 1 value pushed */
+      64
+      WCVTP[ ]	/* WriteCVTInPixels */
+    EIF[ ]	/* EndIf */
+  ELSE[ ]	/* Else */
+    POP[ ]	/* PopTopStack */
+    POP[ ]	/* PopTopStack */
+    DUP[ ]	/* DuplicateTopStack */
+    RCVT[ ]	/* ReadCVT */
+    PUSHB[ ]	/* 1 value pushed */
+    192
+    LT[ ]	/* LessThan */
+    IF[ ]	/* If */
+      PUSHB[ ]	/* 1 value pushed */
+      192
+      WCVTP[ ]	/* WriteCVTInPixels */
+    ELSE[ ]	/* Else */
+      POP[ ]	/* PopTopStack */
+    EIF[ ]	/* EndIf */
+  EIF[ ]	/* EndIf */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+6
+FDEF[ ]	/* FunctionDefinition */
+  DUP[ ]	/* DuplicateTopStack */
+  DUP[ ]	/* DuplicateTopStack */
+  RCVT[ ]	/* ReadCVT */
+  ROUND[01]	/* Round */
+  WCVTP[ ]	/* WriteCVTInPixels */
+  PUSHB[ ]	/* 1 value pushed */
+  1
+  ADD[ ]	/* Add */
+  DUP[ ]	/* DuplicateTopStack */
+  DUP[ ]	/* DuplicateTopStack */
+  RCVT[ ]	/* ReadCVT */
+  RDTG[ ]	/* RoundDownToGrid */
+  ROUND[01]	/* Round */
+  RTG[ ]	/* RoundToGrid */
+  WCVTP[ ]	/* WriteCVTInPixels */
+  PUSHB[ ]	/* 1 value pushed */
+  1
+  ADD[ ]	/* Add */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+7
+FDEF[ ]	/* FunctionDefinition */
+  PUSHW[ ]	/* 1 value pushed */
+  6
+  LOOPCALL[ ]	/* LoopAndCallFunction */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+8
+FDEF[ ]	/* FunctionDefinition */
+  MPPEM[ ]	/* MeasurePixelPerEm */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    PUSHB[ ]	/* 1 value pushed */
+    64
+  ELSE[ ]	/* Else */
+    PUSHB[ ]	/* 1 value pushed */
+    0
+  EIF[ ]	/* EndIf */
+  ROLL[ ]	/* RollTopThreeStack */
+  ROLL[ ]	/* RollTopThreeStack */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    POP[ ]	/* PopTopStack */
+    PUSHB[ ]	/* 1 value pushed */
+    128
+    ROLL[ ]	/* RollTopThreeStack */
+    ROLL[ ]	/* RollTopThreeStack */
+  ELSE[ ]	/* Else */
+    ROLL[ ]	/* RollTopThreeStack */
+    SWAP[ ]	/* SwapTopStack */
+  EIF[ ]	/* EndIf */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    POP[ ]	/* PopTopStack */
+    PUSHW[ ]	/* 1 value pushed */
+    192
+    ROLL[ ]	/* RollTopThreeStack */
+    ROLL[ ]	/* RollTopThreeStack */
+  ELSE[ ]	/* Else */
+    ROLL[ ]	/* RollTopThreeStack */
+    SWAP[ ]	/* SwapTopStack */
+  EIF[ ]	/* EndIf */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    POP[ ]	/* PopTopStack */
+    PUSHW[ ]	/* 1 value pushed */
+    256
+    ROLL[ ]	/* RollTopThreeStack */
+    ROLL[ ]	/* RollTopThreeStack */
+  ELSE[ ]	/* Else */
+    ROLL[ ]	/* RollTopThreeStack */
+    SWAP[ ]	/* SwapTopStack */
+  EIF[ ]	/* EndIf */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    POP[ ]	/* PopTopStack */
+    PUSHW[ ]	/* 1 value pushed */
+    320
+    ROLL[ ]	/* RollTopThreeStack */
+    ROLL[ ]	/* RollTopThreeStack */
+  ELSE[ ]	/* Else */
+    ROLL[ ]	/* RollTopThreeStack */
+    SWAP[ ]	/* SwapTopStack */
+  EIF[ ]	/* EndIf */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHW[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    PUSHB[ ]	/* 1 value pushed */
+    3
+    CINDEX[ ]	/* CopyXToTopStack */
+    RCVT[ ]	/* ReadCVT */
+    PUSHW[ ]	/* 1 value pushed */
+    384
+    LT[ ]	/* LessThan */
+    IF[ ]	/* If */
+      SWAP[ ]	/* SwapTopStack */
+      POP[ ]	/* PopTopStack */
+      PUSHW[ ]	/* 1 value pushed */
+      384
+      SWAP[ ]	/* SwapTopStack */
+      POP[ ]	/* PopTopStack */
+    ELSE[ ]	/* Else */
+      PUSHB[ ]	/* 1 value pushed */
+      3
+      CINDEX[ ]	/* CopyXToTopStack */
+      RCVT[ ]	/* ReadCVT */
+      SWAP[ ]	/* SwapTopStack */
+      POP[ ]	/* PopTopStack */
+      SWAP[ ]	/* SwapTopStack */
+      POP[ ]	/* PopTopStack */
+    EIF[ ]	/* EndIf */
+  ELSE[ ]	/* Else */
+    POP[ ]	/* PopTopStack */
+  EIF[ ]	/* EndIf */
+  WCVTP[ ]	/* WriteCVTInPixels */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+9
+FDEF[ ]	/* FunctionDefinition */
+  MPPEM[ ]	/* MeasurePixelPerEm */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    RCVT[ ]	/* ReadCVT */
+    WCVTP[ ]	/* WriteCVTInPixels */
+  ELSE[ ]	/* Else */
+    POP[ ]	/* PopTopStack */
+    POP[ ]	/* PopTopStack */
+  EIF[ ]	/* EndIf */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+10
+FDEF[ ]	/* FunctionDefinition */
+  MPPEM[ ]	/* MeasurePixelPerEm */
+  PUSHW[ ]	/* 1 value pushed */
+  9
+  LT[ ]	/* LessThan */
+  IF[ ]	/* If */
+    PUSHB[ ]	/* 2 values pushed */
+    1 1
+    INSTCTRL[ ]	/* SetInstrExecControl */
+  EIF[ ]	/* EndIf */
+  PUSHW[ ]	/* 1 value pushed */
+  511
+  SCANCTRL[ ]	/* ScanConversionControl */
+  PUSHW[ ]	/* 1 value pushed */
+  68
+  SCVTCI[ ]	/* SetCVTCutIn */
+  PUSHW[ ]	/* 2 values pushed */
+  9 3
+  SDS[ ]	/* SetDeltaShiftInGState */
+  SDB[ ]	/* SetDeltaBaseInGState */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+11
+FDEF[ ]	/* FunctionDefinition */
+  DUP[ ]	/* DuplicateTopStack */
+  DUP[ ]	/* DuplicateTopStack */
+  RCVT[ ]	/* ReadCVT */
+  ROUND[01]	/* Round */
+  WCVTP[ ]	/* WriteCVTInPixels */
+  PUSHB[ ]	/* 1 value pushed */
+  1
+  ADD[ ]	/* Add */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+12
+FDEF[ ]	/* FunctionDefinition */
+  PUSHW[ ]	/* 1 value pushed */
+  11
+  LOOPCALL[ ]	/* LoopAndCallFunction */
+  POP[ ]	/* PopTopStack */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+13
+FDEF[ ]	/* FunctionDefinition */
+  DUP[ ]	/* DuplicateTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  CINDEX[ ]	/* CopyXToTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  GT[ ]	/* GreaterThan */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+  EIF[ ]	/* EndIf */
+  DUP[ ]	/* DuplicateTopStack */
+  ROLL[ ]	/* RollTopThreeStack */
+  DUP[ ]	/* DuplicateTopStack */
+  ROLL[ ]	/* RollTopThreeStack */
+  MD[0]	/* MeasureDistance */
+  ABS[ ]	/* Absolute */
+  ROLL[ ]	/* RollTopThreeStack */
+  DUP[ ]	/* DuplicateTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  DUP[ ]	/* DuplicateTopStack */
+  ROUND[00]	/* Round */
+  SUB[ ]	/* Subtract */
+  ABS[ ]	/* Absolute */
+  PUSHB[ ]	/* 1 value pushed */
+  4
+  CINDEX[ ]	/* CopyXToTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  DUP[ ]	/* DuplicateTopStack */
+  ROUND[00]	/* Round */
+  SUB[ ]	/* Subtract */
+  ABS[ ]	/* Absolute */
+  GT[ ]	/* GreaterThan */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    NEG[ ]	/* Negate */
+    ROLL[ ]	/* RollTopThreeStack */
+  EIF[ ]	/* EndIf */
+  MDAP[1]	/* MoveDirectAbsPt */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  0
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    ROUND[01]	/* Round */
+    DUP[ ]	/* DuplicateTopStack */
+    PUSHB[ ]	/* 1 value pushed */
+    0
+    EQ[ ]	/* Equal */
+    IF[ ]	/* If */
+      POP[ ]	/* PopTopStack */
+      PUSHB[ ]	/* 1 value pushed */
+      64
+    EIF[ ]	/* EndIf */
+  ELSE[ ]	/* Else */
+    ROUND[01]	/* Round */
+    DUP[ ]	/* DuplicateTopStack */
+    PUSHB[ ]	/* 1 value pushed */
+    0
+    EQ[ ]	/* Equal */
+    IF[ ]	/* If */
+      POP[ ]	/* PopTopStack */
+      PUSHB[ ]	/* 1 value pushed */
+      64
+      NEG[ ]	/* Negate */
+    EIF[ ]	/* EndIf */
+  EIF[ ]	/* EndIf */
+  MSIRP[0]	/* MoveStackIndirRelPt */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+14
+FDEF[ ]	/* FunctionDefinition */
+  DUP[ ]	/* DuplicateTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  PUSHB[ ]	/* 1 value pushed */
+  4
+  CINDEX[ ]	/* CopyXToTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  GT[ ]	/* GreaterThan */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    ROLL[ ]	/* RollTopThreeStack */
+  EIF[ ]	/* EndIf */
+  DUP[ ]	/* DuplicateTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  DUP[ ]	/* DuplicateTopStack */
+  ROUND[10]	/* Round */
+  SUB[ ]	/* Subtract */
+  ABS[ ]	/* Absolute */
+  PUSHB[ ]	/* 1 value pushed */
+  4
+  CINDEX[ ]	/* CopyXToTopStack */
+  GC[0]	/* GetCoordOnPVector */
+  DUP[ ]	/* DuplicateTopStack */
+  ROUND[10]	/* Round */
+  SUB[ ]	/* Subtract */
+  ABS[ ]	/* Absolute */
+  GT[ ]	/* GreaterThan */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    ROLL[ ]	/* RollTopThreeStack */
+  EIF[ ]	/* EndIf */
+  MDAP[1]	/* MoveDirectAbsPt */
+  MIRP[11101]	/* MoveIndirectRelPt */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+15
+FDEF[ ]	/* FunctionDefinition */
+  MPPEM[ ]	/* MeasurePixelPerEm */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  LT[ ]	/* LessThan */
+  IF[ ]	/* If */
+    LTEQ[ ]	/* LessThenOrEqual */
+    IF[ ]	/* If */
+      PUSHB[ ]	/* 1 value pushed */
+      128
+      WCVTP[ ]	/* WriteCVTInPixels */
+    ELSE[ ]	/* Else */
+      PUSHB[ ]	/* 1 value pushed */
+      64
+      WCVTP[ ]	/* WriteCVTInPixels */
+    EIF[ ]	/* EndIf */
+  ELSE[ ]	/* Else */
+    POP[ ]	/* PopTopStack */
+    POP[ ]	/* PopTopStack */
+    DUP[ ]	/* DuplicateTopStack */
+    RCVT[ ]	/* ReadCVT */
+    PUSHB[ ]	/* 1 value pushed */
+    192
+    LT[ ]	/* LessThan */
+    IF[ ]	/* If */
+      PUSHB[ ]	/* 1 value pushed */
+      192
+      WCVTP[ ]	/* WriteCVTInPixels */
+    ELSE[ ]	/* Else */
+      POP[ ]	/* PopTopStack */
+    EIF[ ]	/* EndIf */
+  EIF[ ]	/* EndIf */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+16
+FDEF[ ]	/* FunctionDefinition */
+  DUP[ ]	/* DuplicateTopStack */
+  DUP[ ]	/* DuplicateTopStack */
+  RCVT[ ]	/* ReadCVT */
+  ROUND[01]	/* Round */
+  WCVTP[ ]	/* WriteCVTInPixels */
+  PUSHB[ ]	/* 1 value pushed */
+  1
+  ADD[ ]	/* Add */
+  DUP[ ]	/* DuplicateTopStack */
+  DUP[ ]	/* DuplicateTopStack */
+  RCVT[ ]	/* ReadCVT */
+  RDTG[ ]	/* RoundDownToGrid */
+  ROUND[01]	/* Round */
+  RTG[ ]	/* RoundToGrid */
+  WCVTP[ ]	/* WriteCVTInPixels */
+  PUSHB[ ]	/* 1 value pushed */
+  1
+  ADD[ ]	/* Add */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+17
+FDEF[ ]	/* FunctionDefinition */
+  PUSHW[ ]	/* 1 value pushed */
+  16
+  LOOPCALL[ ]	/* LoopAndCallFunction */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+18
+FDEF[ ]	/* FunctionDefinition */
+  MPPEM[ ]	/* MeasurePixelPerEm */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    PUSHB[ ]	/* 1 value pushed */
+    64
+  ELSE[ ]	/* Else */
+    PUSHB[ ]	/* 1 value pushed */
+    0
+  EIF[ ]	/* EndIf */
+  ROLL[ ]	/* RollTopThreeStack */
+  ROLL[ ]	/* RollTopThreeStack */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    POP[ ]	/* PopTopStack */
+    PUSHB[ ]	/* 1 value pushed */
+    128
+    ROLL[ ]	/* RollTopThreeStack */
+    ROLL[ ]	/* RollTopThreeStack */
+  ELSE[ ]	/* Else */
+    ROLL[ ]	/* RollTopThreeStack */
+    SWAP[ ]	/* SwapTopStack */
+  EIF[ ]	/* EndIf */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    POP[ ]	/* PopTopStack */
+    PUSHW[ ]	/* 1 value pushed */
+    192
+    ROLL[ ]	/* RollTopThreeStack */
+    ROLL[ ]	/* RollTopThreeStack */
+  ELSE[ ]	/* Else */
+    ROLL[ ]	/* RollTopThreeStack */
+    SWAP[ ]	/* SwapTopStack */
+  EIF[ ]	/* EndIf */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    POP[ ]	/* PopTopStack */
+    PUSHW[ ]	/* 1 value pushed */
+    256
+    ROLL[ ]	/* RollTopThreeStack */
+    ROLL[ ]	/* RollTopThreeStack */
+  ELSE[ ]	/* Else */
+    ROLL[ ]	/* RollTopThreeStack */
+    SWAP[ ]	/* SwapTopStack */
+  EIF[ ]	/* EndIf */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHB[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    SWAP[ ]	/* SwapTopStack */
+    POP[ ]	/* PopTopStack */
+    PUSHW[ ]	/* 1 value pushed */
+    320
+    ROLL[ ]	/* RollTopThreeStack */
+    ROLL[ ]	/* RollTopThreeStack */
+  ELSE[ ]	/* Else */
+    ROLL[ ]	/* RollTopThreeStack */
+    SWAP[ ]	/* SwapTopStack */
+  EIF[ ]	/* EndIf */
+  DUP[ ]	/* DuplicateTopStack */
+  PUSHW[ ]	/* 1 value pushed */
+  3
+  MINDEX[ ]	/* MoveXToTopStack */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    PUSHB[ ]	/* 1 value pushed */
+    3
+    CINDEX[ ]	/* CopyXToTopStack */
+    RCVT[ ]	/* ReadCVT */
+    PUSHW[ ]	/* 1 value pushed */
+    384
+    LT[ ]	/* LessThan */
+    IF[ ]	/* If */
+      SWAP[ ]	/* SwapTopStack */
+      POP[ ]	/* PopTopStack */
+      PUSHW[ ]	/* 1 value pushed */
+      384
+      SWAP[ ]	/* SwapTopStack */
+      POP[ ]	/* PopTopStack */
+    ELSE[ ]	/* Else */
+      PUSHB[ ]	/* 1 value pushed */
+      3
+      CINDEX[ ]	/* CopyXToTopStack */
+      RCVT[ ]	/* ReadCVT */
+      SWAP[ ]	/* SwapTopStack */
+      POP[ ]	/* PopTopStack */
+      SWAP[ ]	/* SwapTopStack */
+      POP[ ]	/* PopTopStack */
+    EIF[ ]	/* EndIf */
+  ELSE[ ]	/* Else */
+    POP[ ]	/* PopTopStack */
+  EIF[ ]	/* EndIf */
+  WCVTP[ ]	/* WriteCVTInPixels */
+ENDF[ ]	/* EndFunctionDefinition */
+PUSHW[ ]	/* 1 value pushed */
+19
+FDEF[ ]	/* FunctionDefinition */
+  MPPEM[ ]	/* MeasurePixelPerEm */
+  GTEQ[ ]	/* GreaterThanOrEqual */
+  IF[ ]	/* If */
+    RCVT[ ]	/* ReadCVT */
+    WCVTP[ ]	/* WriteCVTInPixels */
+  ELSE[ ]	/* Else */
+    POP[ ]	/* PopTopStack */
+    POP[ ]	/* PopTopStack */
+  EIF[ ]	/* EndIf */
+ENDF[ ]	/* EndFunctionDefinition */
+</string>
+      <key>formatVersion</key>
+      <string>1</string>
+      <key>maxFunctionDefs</key>
+      <integer>20</integer>
+      <key>maxInstructionDefs</key>
+      <integer>0</integer>
+      <key>maxStackElements</key>
+      <integer>512</integer>
+      <key>maxStorage</key>
+      <integer>0</integer>
+      <key>maxTwilightPoints</key>
+      <integer>0</integer>
+      <key>maxZones</key>
+      <integer>1</integer>
+    </dict>
+  </dict>
+</plist>

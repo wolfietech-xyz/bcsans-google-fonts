@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1428" format="2">
+  <advance width="446"/>
+  <unicode hex="1428"/>
+  <outline>
+    <contour>
+      <point x="39" y="568" type="line"/>
+      <point x="407" y="568" type="line"/>
+      <point x="407" y="500" type="line"/>
+      <point x="39" y="500" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+1 2 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w446l39+568l407+568l407+500l39+500|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

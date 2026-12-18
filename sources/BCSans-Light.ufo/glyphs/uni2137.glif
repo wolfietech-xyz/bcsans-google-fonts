@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2137" format="2">
+  <advance width="364"/>
+  <unicode hex="2137"/>
+  <outline>
+    <contour>
+      <point x="10" y="-21" type="line"/>
+      <point x="10" y="29" type="line"/>
+      <point x="68" y="68"/>
+      <point x="137" y="118"/>
+      <point x="171" y="162"/>
+      <point x="182" y="215"/>
+      <point x="182" y="256" type="qcurve"/>
+      <point x="182" y="418" type="line"/>
+      <point x="182" y="464"/>
+      <point x="158" y="502"/>
+      <point x="130" y="512" type="qcurve"/>
+      <point x="48" y="544" type="line"/>
+      <point x="48" y="592" type="line"/>
+      <point x="160" y="550" type="line"/>
+      <point x="201" y="534"/>
+      <point x="230" y="473"/>
+      <point x="230" y="408" type="qcurve"/>
+      <point x="230" y="284" type="line"/>
+      <point x="230" y="260"/>
+      <point x="239" y="219"/>
+      <point x="245" y="199" type="qcurve"/>
+      <point x="305" y="0" type="line"/>
+      <point x="256" y="0" type="line"/>
+      <point x="208" y="177" type="line"/>
+      <point x="207" y="150"/>
+      <point x="173" y="92"/>
+      <point x="140" y="69" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  21
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  21 5
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+17 6 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+23 6 17
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>8d2796d830bf350e060260bc567d61b999c47ad751822ddcef9b5a2753b4864474dc82c11d62f26713ccbe5563f7383c2cd2a673b1a362734f976a233243fe29</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

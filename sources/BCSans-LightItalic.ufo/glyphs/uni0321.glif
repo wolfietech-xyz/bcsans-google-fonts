@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0321" format="2">
+  <unicode hex="0321"/>
+  <anchor x="-72" y="0" name="_Anchor-2"/>
+  <anchor x="0" y="0" name="Anchor-4"/>
+  <anchor x="-124" y="-239" name="Anchor-5"/>
+  <anchor x="-72" y="0" name="_Anchor-5"/>
+  <anchor x="0" y="0" name="Anchor-6"/>
+  <anchor x="0" y="0" name="Anchor-7"/>
+  <outline>
+    <contour>
+      <point x="-140" y="-239" type="qcurve"/>
+      <point x="-156" y="-239"/>
+      <point x="-183" y="-233"/>
+      <point x="-190" y="-229" type="qcurve"/>
+      <point x="-190" y="-178" type="line"/>
+      <point x="-177" y="-188"/>
+      <point x="-147" y="-188" type="qcurve"/>
+      <point x="-122" y="-188"/>
+      <point x="-94" y="-161"/>
+      <point x="-88" y="-130" type="qcurve"/>
+      <point x="-52" y="38" type="line"/>
+      <point x="2" y="38" type="line"/>
+      <point x="-34" y="-134" type="line"/>
+      <point x="-44" y="-186"/>
+      <point x="-95" y="-239"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 7
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+6
+MDRP[11100]	/* MoveDirectRelPt */
+NPUSHW[ ]	/* 27 values pushed */
+7 6 23 6 39 6 55 6 71 6 87 6 103 6 119 6 135 6 151 6 167 6 183 6 199 6 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+214 6 230 6 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+11 4 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0q-140-239o-156-239o-183-233q-190-229l-190-178o-177-188q-147-188o-122-188o-94-161q-88-130l-52+38l2+38l-34-134o-44-186o-95-239|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

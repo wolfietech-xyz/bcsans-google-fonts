@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni14A1" format="2">
+  <advance width="381"/>
+  <unicode hex="14A1"/>
+  <outline>
+    <contour>
+      <point x="157" y="510" type="line"/>
+      <point x="150" y="480"/>
+      <point x="150" y="459" type="qcurve"/>
+      <point x="150" y="439"/>
+      <point x="169" y="402"/>
+      <point x="205" y="402" type="qcurve"/>
+      <point x="239" y="402"/>
+      <point x="287" y="450"/>
+      <point x="297" y="498" type="qcurve"/>
+      <point x="302" y="520" type="line"/>
+      <point x="377" y="520" type="line"/>
+      <point x="371" y="495" type="line"/>
+      <point x="355" y="418"/>
+      <point x="259" y="334"/>
+      <point x="190" y="334" type="qcurve"/>
+      <point x="118" y="334"/>
+      <point x="74" y="405"/>
+      <point x="74" y="446" type="qcurve"/>
+      <point x="74" y="471"/>
+      <point x="80" y="501" type="qcurve"/>
+      <point x="125" y="714" type="line"/>
+      <point x="200" y="714" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  20
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  20 26
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+5 14 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+2 17 13
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 27 values pushed */
+6 2 22 2 38 2 54 2 70 2 86 2 102 2 118 2 134 2 150 2 166 2 182 2 198 2 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 2 229 2 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>c929d53dc79ad6a56a4a2ebd6e03b1c1d4d17c69f3371dc811c44e0322062dbde25fce7983d9c7b0ee5f823033dce01e16a1f20234eda6ae1da46c457f0f30e1</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

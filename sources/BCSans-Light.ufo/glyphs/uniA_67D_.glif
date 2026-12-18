@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA67D" format="2">
+  <unicode hex="A67D"/>
+  <anchor x="-1" y="532" name="_Anchor-0"/>
+  <anchor x="-1" y="532" name="_Anchor-5"/>
+  <outline>
+    <contour>
+      <point x="106" y="807" type="line"/>
+      <point x="54" y="619" type="line"/>
+      <point x="10" y="619" type="line"/>
+      <point x="30" y="692" type="line"/>
+      <point x="20" y="687"/>
+      <point x="-13" y="679"/>
+      <point x="-34" y="679" type="qcurve"/>
+      <point x="-70" y="679"/>
+      <point x="-108" y="715"/>
+      <point x="-108" y="757" type="qcurve"/>
+      <point x="-108" y="807" type="line"/>
+      <point x="-62" y="807" type="line"/>
+      <point x="-62" y="760" type="line"/>
+      <point x="-62" y="718"/>
+      <point x="-26" y="718" type="qcurve"/>
+      <point x="10" y="718"/>
+      <point x="42" y="735" type="qcurve"/>
+      <point x="62" y="807" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  14
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  14 13
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+6
+MDRP[11100]	/* MoveDirectRelPt */
+NPUSHW[ ]	/* 5 values pushed */
+217 6 233 6 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+8 6 24 6 40 6 56 6 72 6 88 6 104 6 120 6 136 6 152 6 168 6 184 6 200 6 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+PUSHW[ ]	/* 3 values pushed */
+3 14 6
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+12 9 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>e0ee74acf9053d9d267d2dc4954fc8caa0569e873615c7e6970df21fbea1ea39ca165a57e44d4af444d5e9d6769bcacf1344bacb7eceabd5aa376fb6776927fc</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0322" format="2">
+  <unicode hex="0322"/>
+  <anchor x="89" y="0" name="_Anchor-2"/>
+  <anchor x="89" y="-238" name="Anchor-4"/>
+  <anchor x="89" y="0" name="_Anchor-4"/>
+  <outline>
+    <contour>
+      <point x="117" y="-238" type="qcurve"/>
+      <point x="57" y="-238"/>
+      <point x="0" y="-171"/>
+      <point x="0" y="-105" type="qcurve"/>
+      <point x="0" y="42" type="line"/>
+      <point x="79" y="42" type="line"/>
+      <point x="79" y="-110" type="line"/>
+      <point x="79" y="-162"/>
+      <point x="127" y="-162" type="qcurve"/>
+      <point x="143" y="-162"/>
+      <point x="169" y="-156"/>
+      <point x="177" y="-153" type="qcurve"/>
+      <point x="177" y="-226" type="line"/>
+      <point x="167" y="-230"/>
+      <point x="136" y="-238"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 8
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+8
+MDRP[11100]	/* MoveDirectRelPt */
+NPUSHW[ ]	/* 27 values pushed */
+7 8 23 8 39 8 55 8 71 8 87 8 103 8 119 8 135 8 151 8 167 8 183 8 199 8 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+214 8 230 8 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+6 3 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0q117-238o57-238o0-171q0-105l0+42l79+42l79-110o79-162q127-162o143-162o169-156q177-153l177-226o167-230o136-238|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

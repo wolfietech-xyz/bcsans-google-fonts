@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA788" format="2">
+  <advance width="418"/>
+  <unicode hex="A788"/>
+  <outline>
+    <contour>
+      <point x="40" y="-199" type="line"/>
+      <point x="53" y="-185"/>
+      <point x="88" y="-147"/>
+      <point x="123" y="-106"/>
+      <point x="154" y="-66"/>
+      <point x="163" y="-50" type="qcurve"/>
+      <point x="253" y="-50" type="line"/>
+      <point x="262" y="-66"/>
+      <point x="292" y="-106"/>
+      <point x="328" y="-147"/>
+      <point x="364" y="-185"/>
+      <point x="378" y="-199" type="qcurve"/>
+      <point x="378" y="-210" type="line"/>
+      <point x="316" y="-210" type="line"/>
+      <point x="290" y="-194"/>
+      <point x="234" y="-147"/>
+      <point x="207" y="-120" type="qcurve"/>
+      <point x="180" y="-147"/>
+      <point x="126" y="-194"/>
+      <point x="100" y="-210" type="qcurve"/>
+      <point x="40" y="-210" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+11 12 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+12
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+6
+MDRP[11100]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+12
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+19
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+13
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+20
+MDRP[10000]	/* MoveDirectRelPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>1b87faa606ebacdc823bb138775c5e488bc82f4dc7f2caed3e05f198ea80e2c9f706b1ce11c2739ca2c871d10bc5cfa4d6f0b43a9a3b4b94087e34799dc442ef</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemotleft" format="2">
+  <advance width="477"/>
+  <unicode hex="00AB"/>
+  <outline>
+    <contour>
+      <point x="154" y="54" type="line"/>
+      <point x="42" y="271" type="line"/>
+      <point x="42" y="284" type="line"/>
+      <point x="234" y="471" type="line"/>
+      <point x="277" y="428" type="line"/>
+      <point x="133" y="268" type="line"/>
+      <point x="215" y="80" type="line"/>
+    </contour>
+    <contour>
+      <point x="344" y="54" type="line"/>
+      <point x="239" y="251" type="line"/>
+      <point x="239" y="265" type="line"/>
+      <point x="420" y="466" type="line"/>
+      <point x="467" y="428" type="line"/>
+      <point x="329" y="251" type="line"/>
+      <point x="405" y="80" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+3 0 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w477l154+54l42+271l42+284l234+471l277+428l133+268l215+80|l344+54l239+251l239+265l420+466l467+428l329+251l405+80|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

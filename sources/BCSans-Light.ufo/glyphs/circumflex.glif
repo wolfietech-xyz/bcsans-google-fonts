@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflex" format="2">
+  <advance width="375"/>
+  <unicode hex="02C6"/>
+  <outline>
+    <contour>
+      <point x="215" y="764" type="line"/>
+      <point x="227" y="743"/>
+      <point x="270" y="688"/>
+      <point x="316" y="634"/>
+      <point x="335" y="614" type="qcurve"/>
+      <point x="335" y="606" type="line"/>
+      <point x="294" y="606" type="line"/>
+      <point x="267" y="628"/>
+      <point x="211" y="686"/>
+      <point x="187" y="714" type="qcurve"/>
+      <point x="163" y="686"/>
+      <point x="107" y="628"/>
+      <point x="80" y="606" type="qcurve"/>
+      <point x="40" y="606" type="line"/>
+      <point x="40" y="614" type="line"/>
+      <point x="58" y="634"/>
+      <point x="105" y="688"/>
+      <point x="147" y="743"/>
+      <point x="160" y="764" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+18 9 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+5 13 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>28a5792f3770004547c56e1e356811c19a00241e8d8c0caa24735b60684ebc2f2b4899b6f56a4e96cf644ff7c3ce67b9026d2a2a2d03b49e2788f9f177b7a2db</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

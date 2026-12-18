@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1505" format="2">
+  <advance width="352"/>
+  <unicode hex="1505"/>
+  <outline>
+    <contour>
+      <point x="237" y="342" type="line"/>
+      <point x="237" y="383" type="line"/>
+      <point x="237" y="427"/>
+      <point x="222" y="480"/>
+      <point x="189" y="509"/>
+      <point x="135" y="518"/>
+      <point x="96" y="518" type="qcurve"/>
+      <point x="39" y="518" type="line"/>
+      <point x="39" y="714" type="line"/>
+      <point x="114" y="714" type="line"/>
+      <point x="114" y="585" type="line"/>
+      <point x="130" y="585" type="line"/>
+      <point x="226" y="585"/>
+      <point x="313" y="494"/>
+      <point x="313" y="395" type="qcurve"/>
+      <point x="313" y="342" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  8
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  8 12
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+10 6 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+16
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+16
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+7
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+7
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+10
+MDRP[11100]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+0
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+15
+MDRP[11100]	/* MoveDirectRelPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>9e0489a46be61baa3a9cfc35b57970b97b0212857fc2ac575dcac80b6ff37420f0935609f8973a72e5bf56a2eb67e3e2121ee1ec8e97205c73190bc5f0bb407c</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

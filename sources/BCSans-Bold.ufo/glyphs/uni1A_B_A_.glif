@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1ABA" format="2">
+  <unicode hex="1ABA"/>
+  <anchor x="-4" y="0" name="_Anchor-2"/>
+  <anchor x="-2" y="-233" name="Anchor-4"/>
+  <anchor x="-4" y="0" name="_Anchor-4"/>
+  <outline>
+    <contour>
+      <point x="19" y="40" type="line"/>
+      <point x="97" y="40" type="line"/>
+      <point x="14" y="-134" type="line"/>
+      <point x="27" y="-151"/>
+      <point x="27" y="-176" type="qcurve"/>
+      <point x="27" y="-209"/>
+      <point x="-14" y="-241"/>
+      <point x="-42" y="-241" type="qcurve"/>
+      <point x="-70" y="-241"/>
+      <point x="-110" y="-209"/>
+      <point x="-110" y="-176" type="qcurve"/>
+      <point x="-110" y="-145"/>
+      <point x="-77" y="-113"/>
+      <point x="-52" y="-111" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+14
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  7
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  7 22
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+13
+MDRP[11100]	/* MoveDirectRelPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+4 10 13
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 27 values pushed */
+6 4 22 4 38 4 54 4 70 4 86 4 102 4 118 4 134 4 150 4 166 4 182 4 198 4 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 4 229 4 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0l19+40l97+40l14-134o27-151q27-176o27-209o-14-241q-42-241o-70-241o-110-209q-110-176o-110-145o-77-113q-52-111|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA725" format="2">
+  <advance width="401"/>
+  <unicode hex="A725"/>
+  <outline>
+    <contour>
+      <point x="302" y="153" type="line"/>
+      <point x="230" y="153"/>
+      <point x="131" y="184"/>
+      <point x="70" y="237"/>
+      <point x="43" y="310"/>
+      <point x="43" y="352" type="qcurve"/>
+      <point x="43" y="442"/>
+      <point x="161" y="551"/>
+      <point x="283" y="551" type="qcurve"/>
+      <point x="352" y="551" type="line"/>
+      <point x="352" y="475" type="line"/>
+      <point x="287" y="475" type="line"/>
+      <point x="116" y="475"/>
+      <point x="116" y="344" type="qcurve"/>
+      <point x="116" y="307"/>
+      <point x="144" y="252"/>
+      <point x="195" y="216"/>
+      <point x="266" y="199"/>
+      <point x="308" y="199" type="qcurve"/>
+      <point x="322" y="199" type="line"/>
+      <point x="322" y="153" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+18 0 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+9 10 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+13 5 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 27 values pushed */
+6 13 22 13 38 13 54 13 70 13 86 13 102 13 118 13 134 13 150 13 166 13 182 13 198 13 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 13 229 13 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>48aba383c63c386edb3ab5fc6f91573cc48c7abdcc78dcd34f2c9d0f77d4652f01ba2e31853dce108f4c236c07defa09fa77ab4df210eb079006b48c999b0a49</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA92E" format="2">
+  <advance width="485"/>
+  <unicode hex="A92E"/>
+  <outline>
+    <contour>
+      <point x="24" y="203" type="line"/>
+      <point x="51" y="278"/>
+      <point x="168" y="342"/>
+      <point x="242" y="342" type="qcurve"/>
+      <point x="323" y="342"/>
+      <point x="438" y="275"/>
+      <point x="460" y="203" type="qcurve"/>
+      <point x="422" y="203" type="line"/>
+      <point x="406" y="249"/>
+      <point x="311" y="299"/>
+      <point x="243" y="299" type="qcurve"/>
+      <point x="181" y="299"/>
+      <point x="83" y="254"/>
+      <point x="63" y="203" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+3 10 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w485l24+203o51+278o168+342q242+342o323+342o438+275q460+203l422+203o406+249o311+299q243+299o181+299o83+254q63+203|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

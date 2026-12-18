@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA717" format="2">
+  <advance width="341"/>
+  <unicode hex="A717"/>
+  <outline>
+    <contour>
+      <point x="307" y="641" type="line"/>
+      <point x="307" y="922" type="line"/>
+      <point x="380" y="922" type="line"/>
+      <point x="380" y="641" type="line"/>
+    </contour>
+    <contour>
+      <point x="203" y="727" type="qcurve"/>
+      <point x="181" y="727"/>
+      <point x="151" y="754"/>
+      <point x="151" y="783" type="qcurve"/>
+      <point x="151" y="812"/>
+      <point x="181" y="839"/>
+      <point x="203" y="839" type="qcurve"/>
+      <point x="224" y="839"/>
+      <point x="255" y="812"/>
+      <point x="255" y="783" type="qcurve"/>
+      <point x="255" y="754"/>
+      <point x="224" y="727"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+1 0 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+10 4 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+16
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+3
+MDRP[11100]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+16
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+7
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+7
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 1 value pushed */
+13
+MDRP[11100]	/* MoveDirectRelPt */
+NPUSHW[ ]	/* 27 values pushed */
+6 13 22 13 38 13 54 13 70 13 86 13 102 13 118 13 134 13 150 13 166 13 182 13 198 13 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 13 229 13 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>5d60895b246b50a6361fc7911b333f0f5123bd2da95f1f5228e7eb0ea46de929e405ec7d555b9fe4a2a331d2872b9e00bba9aedb4681b78f4b51d08f64eb88d7</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

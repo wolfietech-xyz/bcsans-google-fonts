@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="exclamdown.sc" format="2">
+  <advance width="198"/>
+  <outline>
+    <contour>
+      <point x="138" y="388" type="qcurve"/>
+      <point x="138" y="346"/>
+      <point x="100" y="346" type="qcurve"/>
+      <point x="60" y="346"/>
+      <point x="60" y="388" type="qcurve"/>
+      <point x="60" y="430"/>
+      <point x="100" y="430" type="qcurve"/>
+      <point x="138" y="430"/>
+    </contour>
+    <contour>
+      <point x="130" y="-142" type="line"/>
+      <point x="67" y="-142" type="line"/>
+      <point x="76" y="269" type="line"/>
+      <point x="121" y="269" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+6 2 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+0 4 3
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 27 values pushed */
+6 0 22 0 38 0 54 0 70 0 86 0 102 0 118 0 134 0 150 0 166 0 182 0 198 0 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+213 0 229 0 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+PUSHW[ ]	/* 1 value pushed */
+4
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+9
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+9
+MDAP[1]	/* MoveDirectAbsPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w198q138+388o138+346q100+346o60+346q60+388o60+430q100+430o138+430|l130-142l67-142l76+269l121+269|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

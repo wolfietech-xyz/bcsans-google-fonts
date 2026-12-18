@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cyrillichookleft" format="2">
+  <advance width="206"/>
+  <outline>
+    <contour>
+      <point x="100" y="-111" type="qcurve"/>
+      <point x="100" y="-86"/>
+      <point x="62" y="-32"/>
+      <point x="28" y="0" type="qcurve"/>
+      <point x="115" y="0" type="line"/>
+      <point x="152" y="-27"/>
+      <point x="203" y="-86"/>
+      <point x="203" y="-128" type="qcurve"/>
+      <point x="203" y="-178"/>
+      <point x="137" y="-240"/>
+      <point x="81" y="-240" type="qcurve"/>
+      <point x="57" y="-240"/>
+      <point x="21" y="-234"/>
+      <point x="5" y="-229" type="qcurve"/>
+      <point x="5" y="-142" type="line"/>
+      <point x="15" y="-145"/>
+      <point x="45" y="-151"/>
+      <point x="61" y="-151" type="qcurve"/>
+      <point x="78" y="-151"/>
+      <point x="100" y="-131"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+14
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  10
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  10 22
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+17
+MDRP[11100]	/* MoveDirectRelPt */
+NPUSHW[ ]	/* 27 values pushed */
+7 17 23 17 39 17 55 17 71 17 87 17 103 17 119 17 135 17 151 17 167 17 183 17 199 17 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 5 values pushed */
+214 17 230 17 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+7 0 13
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 0 234 0 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 0 25 0 41 0 57 0 73 0 89 0 105 0 121 0 137 0 153 0 169 0 185 0 201 0 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>0a0e39dd196a2c69042f7d2d5bf05b3cf5251e3dc18af72823da4fe95358e95ae1ecc8a39f662ca6a64fafaa6ffa27c249da22a7933f33d3dbfdbc9cc1ff544c</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2E21" format="2">
+  <advance width="551"/>
+  <unicode hex="2E21"/>
+  <outline>
+    <contour>
+      <point x="169" y="222" type="line"/>
+      <point x="169" y="297" type="line"/>
+      <point x="310" y="297" type="line"/>
+      <point x="310" y="760" type="line"/>
+      <point x="394" y="760" type="line"/>
+      <point x="394" y="-240" type="line"/>
+      <point x="310" y="-240" type="line"/>
+      <point x="310" y="222" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+1 0 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+4 3 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+3
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+6
+MDRP[10000]	/* MoveDirectRelPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w551l169+222l169+297l310+297l310+760l394+760l394-240l310-240l310+222|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

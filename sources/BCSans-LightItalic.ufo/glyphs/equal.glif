@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equal" format="2">
+  <advance width="571"/>
+  <unicode hex="003D"/>
+  <outline>
+    <contour>
+      <point x="76" y="430" type="line"/>
+      <point x="76" y="477" type="line"/>
+      <point x="534" y="477" type="line"/>
+      <point x="534" y="430" type="line"/>
+    </contour>
+    <contour>
+      <point x="76" y="228" type="line"/>
+      <point x="76" y="276" type="line"/>
+      <point x="534" y="276" type="line"/>
+      <point x="534" y="228" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+5 4 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+1 0 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w571l76+430l76+477l534+477l534+430|l76+228l76+276l534+276l534+228|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

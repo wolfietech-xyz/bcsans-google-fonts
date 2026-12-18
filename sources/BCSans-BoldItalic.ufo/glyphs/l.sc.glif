@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l.sc" format="2">
+  <advance width="444"/>
+  <anchor x="118" y="572" name="Anchor-0"/>
+  <anchor x="235" y="572" name="Anchor-1"/>
+  <anchor x="243" y="0" name="Anchor-2"/>
+  <anchor x="220" y="286" name="Anchor-3"/>
+  <outline>
+    <contour>
+      <point x="17" y="0" type="line"/>
+      <point x="140" y="582" type="line"/>
+      <point x="289" y="582" type="line"/>
+      <point x="190" y="122" type="line"/>
+      <point x="394" y="122" type="line"/>
+      <point x="369" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 20
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+3
+MDRP[11100]	/* MoveDirectRelPt */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w444l17+0l140+582l289+582l190+122l394+122l369+0|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

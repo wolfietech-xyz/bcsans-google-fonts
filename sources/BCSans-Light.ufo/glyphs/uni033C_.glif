@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni033C" format="2">
+  <unicode hex="033C"/>
+  <anchor x="1" y="0" name="_Anchor-2"/>
+  <anchor x="2" y="-170" name="Anchor-4"/>
+  <anchor x="1" y="0" name="_Anchor-4"/>
+  <anchor x="0" y="0" name="Anchor-5"/>
+  <anchor x="0" y="0" name="Anchor-6"/>
+  <anchor x="0" y="0" name="Anchor-7"/>
+  <outline>
+    <contour>
+      <point x="-177" y="-170" type="line"/>
+      <point x="-177" y="-114"/>
+      <point x="-120" y="-61"/>
+      <point x="-78" y="-61" type="qcurve"/>
+      <point x="-50" y="-61"/>
+      <point x="-10" y="-84"/>
+      <point x="1" y="-103" type="qcurve"/>
+      <point x="12" y="-84"/>
+      <point x="51" y="-61"/>
+      <point x="78" y="-61" type="qcurve"/>
+      <point x="122" y="-61"/>
+      <point x="178" y="-116"/>
+      <point x="178" y="-170" type="qcurve"/>
+      <point x="136" y="-170" type="line"/>
+      <point x="136" y="-104"/>
+      <point x="80" y="-104" type="qcurve"/>
+      <point x="54" y="-104"/>
+      <point x="22" y="-136"/>
+      <point x="22" y="-170" type="qcurve"/>
+      <point x="-19" y="-170" type="line"/>
+      <point x="-19" y="-104"/>
+      <point x="-78" y="-104" type="qcurve"/>
+      <point x="-103" y="-104"/>
+      <point x="-135" y="-136"/>
+      <point x="-135" y="-170" type="qcurve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+9 15 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+9
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+3
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 3 values pushed */
+6 15 9
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+PUSHW[ ]	/* 1 value pushed */
+15
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+21
+MDRP[10000]	/* MoveDirectRelPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+24 0 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+18 19 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+12 13 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+6 19 18
+SRP1[ ]	/* SetRefPoint1 */
+SRP2[ ]	/* SetRefPoint2 */
+IP[ ]	/* InterpolatePts */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>b6dea413510e05aa13c7715cce2bf7a57153bbd407a650cc1a7a19610461b435aa5fd2f045ca29adc402f39c6fea45aa7d8922bb838d706f975302a2c80efd38</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

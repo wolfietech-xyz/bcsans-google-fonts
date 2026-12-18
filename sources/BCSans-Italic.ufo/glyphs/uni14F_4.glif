@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni14F4" format="2">
+  <advance width="577"/>
+  <unicode hex="14F4"/>
+  <outline>
+    <contour>
+      <point x="364" y="0" type="line"/>
+      <point x="378" y="67" type="line"/>
+      <point x="392" y="134"/>
+      <point x="392" y="186" type="qcurve"/>
+      <point x="392" y="266"/>
+      <point x="304" y="387"/>
+      <point x="152" y="387" type="qcurve"/>
+      <point x="74" y="387" type="line"/>
+      <point x="144" y="714" type="line"/>
+      <point x="222" y="714" type="line"/>
+      <point x="168" y="458" type="line"/>
+      <point x="189" y="458" type="line"/>
+      <point x="359" y="458"/>
+      <point x="474" y="298"/>
+      <point x="474" y="201" type="qcurve"/>
+      <point x="474" y="148"/>
+      <point x="461" y="85" type="qcurve"/>
+      <point x="443" y="0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  8
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  8 26
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+13
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  0
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  0 18
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+10 6 13
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+14 3 13
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 3 234 3 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 3 25 3 41 3 57 3 73 3 89 3 105 3 121 3 137 3 153 3 169 3 185 3 201 3 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>4afce952da4d3c86366af2c5b62c2e65c26271ed8620c6079cd934005b0cbad296005aa901e320ddda13f44cfe8032bd9574c85d4ceaf59fc14a373d75f1e892</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni031F" format="2">
+  <unicode hex="031F"/>
+  <anchor x="0" y="0" name="_Anchor-2"/>
+  <anchor x="0" y="0" name="Anchor-4"/>
+  <anchor x="2" y="-228" name="Anchor-5"/>
+  <anchor x="0" y="0" name="_Anchor-5"/>
+  <anchor x="0" y="0" name="Anchor-6"/>
+  <anchor x="0" y="0" name="Anchor-7"/>
+  <outline>
+    <contour>
+      <point x="-188" y="-158" type="line"/>
+      <point x="-175" y="-98" type="line"/>
+      <point x="-103" y="-98" type="line"/>
+      <point x="-88" y="-28" type="line"/>
+      <point x="-23" y="-28" type="line"/>
+      <point x="-38" y="-98" type="line"/>
+      <point x="34" y="-98" type="line"/>
+      <point x="21" y="-158" type="line"/>
+      <point x="-50" y="-158" type="line"/>
+      <point x="-65" y="-228" type="line"/>
+      <point x="-131" y="-228" type="line"/>
+      <point x="-116" y="-158" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+1 0 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+1
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+5
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+0
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+7
+MDRP[10000]	/* MoveDirectRelPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+6 0 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w0l-188-158l-175-98l-103-98l-88-28l-23-28l-38-98l34-98l21-158l-50-158l-65-228l-131-228l-116-158|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

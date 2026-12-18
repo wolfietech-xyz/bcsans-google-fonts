@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="underscoredbl" format="2">
+  <advance width="383"/>
+  <unicode hex="2017"/>
+  <outline>
+    <contour>
+      <point x="-74" y="-86" type="line"/>
+      <point x="-64" y="-42" type="line"/>
+      <point x="320" y="-42" type="line"/>
+      <point x="310" y="-86" type="line"/>
+    </contour>
+    <contour>
+      <point x="-98" y="-204" type="line"/>
+      <point x="-88" y="-159" type="line"/>
+      <point x="296" y="-159" type="line"/>
+      <point x="286" y="-204" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+5 4 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+1 0 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w383l-74-86l-64-42l320-42l310-86|l-98-204l-88-159l296-159l286-204|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2040" format="2">
+  <advance width="609"/>
+  <unicode hex="2040"/>
+  <outline>
+    <contour>
+      <point x="64" y="578" type="qcurve"/>
+      <point x="20" y="604" type="line"/>
+      <point x="118" y="792"/>
+      <point x="305" y="792" type="qcurve"/>
+      <point x="494" y="792"/>
+      <point x="589" y="604" type="qcurve"/>
+      <point x="544" y="578" type="line"/>
+      <point x="506" y="658"/>
+      <point x="377" y="727"/>
+      <point x="305" y="727" type="qcurve"/>
+      <point x="231" y="727"/>
+      <point x="102" y="658"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+3 9 13
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w609q64+578l20+604o118+792q305+792o494+792q589+604l544+578o506+658o377+727q305+727o231+727o102+658|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

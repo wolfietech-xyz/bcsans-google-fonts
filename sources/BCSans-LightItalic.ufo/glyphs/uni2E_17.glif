@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2E17" format="2">
+  <advance width="328"/>
+  <unicode hex="2E17"/>
+  <outline>
+    <contour>
+      <point x="57" y="272" type="line"/>
+      <point x="32" y="310" type="line"/>
+      <point x="290" y="466" type="line"/>
+      <point x="314" y="428" type="line"/>
+    </contour>
+    <contour>
+      <point x="41" y="123" type="line"/>
+      <point x="16" y="161" type="line"/>
+      <point x="274" y="317" type="line"/>
+      <point x="299" y="278" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+2 4 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+3 5 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w328l57+272l32+310l290+466l314+428|l41+123l16+161l274+317l299+278|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

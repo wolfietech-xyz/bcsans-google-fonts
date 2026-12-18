@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni1529" format="2">
+  <advance width="562"/>
+  <unicode hex="1529"/>
+  <outline>
+    <contour>
+      <point x="397" y="335" type="line"/>
+      <point x="114" y="682" type="line"/>
+      <point x="170" y="726" type="line"/>
+      <point x="523" y="292" type="line"/>
+      <point x="523" y="265" type="line"/>
+      <point x="137" y="265" type="line"/>
+      <point x="137" y="0" type="line"/>
+      <point x="59" y="0" type="line"/>
+      <point x="59" y="335" type="line"/>
+    </contour>
+    <contour>
+      <point x="171" y="924" type="qcurve"/>
+      <point x="195" y="924"/>
+      <point x="230" y="889"/>
+      <point x="230" y="865" type="qcurve"/>
+      <point x="230" y="840"/>
+      <point x="195" y="806"/>
+      <point x="171" y="806" type="qcurve"/>
+      <point x="146" y="806"/>
+      <point x="111" y="840"/>
+      <point x="111" y="865" type="qcurve"/>
+      <point x="111" y="889"/>
+      <point x="146" y="924"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  2
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  2 12
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 1 value pushed */
+0
+RCVT[ ]	/* ReadCVT */
+IF[ ]	/* If */
+  PUSHW[ ]	/* 1 value pushed */
+  6
+  MDAP[1]	/* MoveDirectAbsPt */
+ELSE[ ]	/* Else */
+  PUSHW[ ]	/* 2 values pushed */
+  6 6
+  MIAP[0]	/* MoveIndirectAbsPt */
+EIF[ ]	/* EndIf */
+PUSHW[ ]	/* 3 values pushed */
+0 4 3
+CALL[ ]	/* CallFunction */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+6 7 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>3ee261809293737c662009aa38ce0d52b5bbf410fd094363d69f35a5eeca44dc6743498424bd741ad50f85a14fd77a25872c8afb9ecb37b765671b13d78df654</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

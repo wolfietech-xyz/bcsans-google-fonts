@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2440" format="2">
+  <outline>
+    <contour>
+      <point x="-281" y="590" type="line"/>
+      <point x="-271" y="678" type="line"/>
+      <point x="-228" y="686"/>
+      <point x="-181" y="711"/>
+      <point x="-181" y="734" type="qcurve"/>
+      <point x="-181" y="754"/>
+      <point x="-211" y="766"/>
+      <point x="-236" y="766" type="qcurve"/>
+      <point x="-250" y="766"/>
+      <point x="-276" y="763"/>
+      <point x="-283" y="762" type="qcurve"/>
+      <point x="-283" y="813" type="line"/>
+      <point x="-271" y="817"/>
+      <point x="-241" y="820"/>
+      <point x="-225" y="820" type="qcurve"/>
+      <point x="-174" y="820"/>
+      <point x="-111" y="780"/>
+      <point x="-111" y="740" type="qcurve"/>
+      <point x="-111" y="700"/>
+      <point x="-166" y="653"/>
+      <point x="-213" y="642" type="qcurve"/>
+      <point x="-226" y="590" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+10
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 1 value pushed */
+0
+MDAP[1]	/* MoveDirectAbsPt */
+PUSHW[ ]	/* 3 values pushed */
+14 7 13
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 1 value pushed */
+7
+SRP0[ ]	/* SetRefPoint0 */
+PUSHW[ ]	/* 1 value pushed */
+10
+MDRP[10000]	/* MoveDirectRelPt */
+PUSHW[ ]	/* 1 value pushed */
+10
+MDAP[1]	/* MoveDirectAbsPt */
+SVTCA[1]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+17 4 13
+CALL[ ]	/* CallFunction */
+NPUSHW[ ]	/* 5 values pushed */
+218 4 234 4 2
+DELTAP1[ ]	/* DeltaExceptionP1 */
+NPUSHW[ ]	/* 27 values pushed */
+9 4 25 4 41 4 57 4 73 4 89 4 105 4 121 4 137 4 153 4 169 4 185 4 201 4 13
+DELTAP1[ ]	/* DeltaExceptionP1 */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>9b4769ce29539f5f70d07960c4f0b08e303bbc7db275ccb53a7e531905ac5791728f3f88f8f33467dc88f64876f9565ed8368c0a5711febe54faafbeba8f847e</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>

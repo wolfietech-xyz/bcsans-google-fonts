@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni01EA" format="2">
+  <advance width="718"/>
+  <unicode hex="01EA"/>
+  <anchor x="455" y="714" name="Anchor-0"/>
+  <anchor x="794" y="714" name="Anchor-1"/>
+  <anchor x="267" y="-217" name="Anchor-2"/>
+  <anchor x="388" y="357" name="Anchor-3"/>
+  <outline>
+    <component base="O" identifier="component0"/>
+    <component base="ogonek" xOffset="274" identifier="component1"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.objectLibs</key>
+      <dict>
+        <key>component0</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+        <key>component1</key>
+        <dict>
+          <key>public.truetype.roundOffsetToGrid</key>
+          <false/>
+          <key>public.truetype.useMyMetrics</key>
+          <false/>
+        </dict>
+      </dict>
+      <key>public.truetype.overlap</key>
+      <false/>
+    </dict>
+  </lib>
+</glyph>

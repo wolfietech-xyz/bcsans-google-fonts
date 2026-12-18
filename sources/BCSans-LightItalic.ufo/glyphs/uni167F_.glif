@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni167F" format="2">
+  <advance width="433"/>
+  <unicode hex="167F"/>
+  <outline>
+    <contour>
+      <point x="137" y="439" type="line"/>
+      <point x="147" y="485" type="line"/>
+      <point x="492" y="485" type="line"/>
+      <point x="482" y="439" type="line"/>
+    </contour>
+    <contour>
+      <point x="168" y="585" type="line"/>
+      <point x="178" y="631" type="line"/>
+      <point x="523" y="631" type="line"/>
+      <point x="513" y="585" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.truetype.instructions</key>
+      <dict>
+        <key>assembly</key>
+        <string>
+PUSHW[ ]	/* 1 value pushed */
+0
+CALL[ ]	/* CallFunction */
+SVTCA[0]	/* SetFPVectorToAxis */
+PUSHW[ ]	/* 3 values pushed */
+1 0 3
+CALL[ ]	/* CallFunction */
+PUSHW[ ]	/* 3 values pushed */
+5 4 3
+CALL[ ]	/* CallFunction */
+IUP[0]	/* InterpolateUntPts */
+IUP[1]	/* InterpolateUntPts */
+</string>
+        <key>formatVersion</key>
+        <string>1</string>
+        <key>id</key>
+        <string>w433l137+439l147+485l492+485l482+439|l168+585l178+631l523+631l513+585|</string>
+      </dict>
+    </dict>
+  </lib>
+</glyph>
