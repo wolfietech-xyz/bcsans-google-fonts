@@ -1,0 +1,7 @@
+fonttools[woff,ufo]>=4.50.0
+ufoLib2>=0.16.0
+ufo-extractor>=0.8.0
+defcon>=0.10.3
+fontmake>=3.8.0
+uharfbuzz>=0.39.0
+pytest>=8.0.0
