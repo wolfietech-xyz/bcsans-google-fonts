@@ -33,6 +33,7 @@ All official BC Sans 2.0 binaries are preserved unchanged under `reference/` wit
 ```text
 bcsans-google-fonts/
 ├── AUTHORS.txt         # Official copyright holders (Google Fonts UFR)
+├── BUILDING.md         # Toolchain setup, build pipelines, and script reference
 ├── CONTRIBUTORS.txt    # Project contributors (Google Fonts UFR)
 ├── CONTRIBUTING.md     # Provenance, versioning & regression-testing guidelines
 ├── OFL.txt             # Original SIL Open Font License v1.1
