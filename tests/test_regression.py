@@ -268,3 +268,30 @@ def test_harfbuzz_authoritative_corpora_equivalent(style, corpus_name):
             if len(mismatches) >= 5:
                 break
     assert not mismatches, f"HarfBuzz corpus mismatch on {style} [{corpus_name}]: {mismatches}"
+
+
+@pytest.mark.parametrize("style", available_styles())
+def test_legacy_compat_build_matches_reference_dsig_and_mac_cmap(style, tmp_path):
+    """Verify opt-in scripts/08_build_legacy.py reproduces reference DSIG bytes
+    and Mac Roman (platformID=1, format=6) cmap identically."""
+    import importlib.util
+
+    spec = importlib.util.spec_from_file_location(
+        "build_legacy", REPO / "scripts" / "08_build_legacy.py"
+    )
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+
+    out_ttf = tmp_path / f"{style}.ttf"
+    mod.build_legacy_ttf(FONTS_DIR / f"{style}.ttf", out_ttf)
+
+    ref = load_ttfont(REF_PRINT / STYLE_MAP[style])
+    leg = TTFont(out_ttf)
+
+    assert leg.getTableData("DSIG") == ref.getTableData("DSIG")
+
+    ref_mac = [t for t in ref["cmap"].tables if t.platformID == 1 and t.platEncID == 0]
+    leg_mac = [t for t in leg["cmap"].tables if t.platformID == 1 and t.platEncID == 0]
+    assert len(ref_mac) == 1 and len(leg_mac) == 1
+    assert leg_mac[0].format == ref_mac[0].format == 6
+    assert leg_mac[0].cmap == ref_mac[0].cmap

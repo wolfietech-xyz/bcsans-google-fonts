@@ -34,10 +34,11 @@ All official BC Sans 2.0 binaries are preserved unchanged under `reference/` wit
 bcsans-google-fonts/
 ├── AUTHORS.txt         # Official copyright holders (Google Fonts UFR)
 ├── CONTRIBUTORS.txt    # Project contributors (Google Fonts UFR)
+├── CONTRIBUTING.md     # Provenance, versioning & regression-testing guidelines
 ├── OFL.txt             # Original SIL Open Font License v1.1
 ├── FONTLOG.txt         # Original BC Sans 2.0 FONTLOG
 ├── README.md           # Project overview, provenance, build & compatibility notes
-├── documentation/      # Rendered BC Sans 2.0 specimen image & image-license.txt
+├── documentation/      # Rendered specimen PNG, image-license.txt & LEGACY_COMPAT.md
 ├── sources/            # Reconstructed editable UFO 3 sources + Google Fonts build config
 │   ├── BCSans-Light.ufo/
 │   ├── BCSans-LightItalic.ufo/
@@ -104,6 +105,7 @@ Because `fontmake` / `ufo2ft` compiles from UFO 3 for modern OpenType and Google
   - The rebuilt TTFs intentionally omit `DSIG` because current OpenType best practices and Google Fonts' `fontspector` QA checks fail on `DSIG`. *(Modern Office 2016+/365, Windows 10/11, browsers, and PDF engines ignore `DSIG`, and `.docx` files exported from Google Docs simply reference `"BC Sans"` by family name—meaning Office 2010 workstations with the official `gov.bc.ca` font installed remain unaffected.)*
 - **Missing legacy Mac Roman `cmap` subtable (`platformID=1`, Format 6):**
   - The rebuilt TTFs preserve the full Unicode (`platformID=0`) and Windows Unicode (`platformID=3`) `cmap` subtables identically, but omit the obsolete 1980s single-byte Mac Roman subtable (212 glyphs; cannot represent Indigenous characters anyway). Only pre-OS X (Classic Mac OS 9) or 1990s Mac-only parsers ever read `platformID=1`.
+- **Opt-in legacy build safeguard (`--legacy`):** If you ever modify the UFO sources in the future and need to deploy custom builds onto Office 2010–2013 or antiquated systems, see [`documentation/LEGACY_COMPAT.md`](documentation/LEGACY_COMPAT.md) (`./build.sh --legacy` / `.\build.ps1 -Legacy`, outputting to gitignored `build/legacy/`).
 
 ### Benign Compiler Differences & Verified Exact Parity
 
