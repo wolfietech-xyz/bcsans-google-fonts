@@ -1,4 +1,4 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-exec "$(cd "$(dirname "$0")" && pwd)/sources/build.sh" "$@"
+exec bash "$(cd "$(dirname "$0")" && pwd)/sources/build.sh" "$@"
