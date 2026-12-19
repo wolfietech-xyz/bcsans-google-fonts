@@ -1,8 +1,19 @@
 # BC Sans 2.0 — Reconstructed Editable Sources
 
+![BC Sans 2.0 Specimen](documentation/bcsans-specimen.png)
+
 > **Reconstructed, editable UFO 3 sources for BC Sans 2.0, derived from the publicly distributed font binaries licensed under SIL OFL 1.1.**
 >
 > These files are **not** the original B.C. Government design sources (which were authored in FontLab `FL801` and have not been published publicly). They are faithfully reconstructed editable UFO 3 sources intended to preserve BC Sans 2.0's outlines, Indigenous-language support, OpenType layout features, and metrics with a reproducible `fontmake` build pipeline and automated regression test suite.
+
+> [!IMPORTANT]
+> **Looking to download and install BC Sans?**
+> Do **not** download or hotlink font binaries from this repository for desktop or legacy enterprise use (the rebuilt `fonts/` binaries omit the legacy `DSIG` table and Mac Roman `cmap` subtable per modern OpenType / Google Fonts rules, which can affect OpenType feature activation in older software such as Microsoft Office 2010–2013).
+>
+> Instead, download the **official BC Sans 2.0 release** directly from the Province of British Columbia:
+> - **[Official BC Sans Typeface Page (`gov.bc.ca`)](https://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/bc-visual-identity/bc-sans)**
+> - **Direct Downloads:** [Print ZIP (`bcsansfont_print.zip`)](https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/policies-procedures-standards/web-content-development-guides/corporate-identity-assets/bcsansfont_print.zip) | [Web ZIP (`bcsansfont_web.zip`)](https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/policies-procedures-standards/web-content-development-guides/corporate-identity-assets/bcsansfont_web.zip)
+> - **Web Developers:** [`bcgov/bc-sans`](https://github.com/bcgov/bc-sans) / [`@bcgov/bc-sans` on npm](https://www.npmjs.com/package/@bcgov/bc-sans)
 
 ## Provenance & Reference Artifacts
 
@@ -20,25 +31,31 @@ All official BC Sans 2.0 binaries are preserved unchanged under `reference/` wit
 ## Repository Layout
 
 ```text
-bc-sans-source/
-├── reference/          # Unchanged official BC Sans 2.0 print/web binaries, docs, SHA256SUMS.txt
-├── sources/            # Reconstructed editable UFO 3 sources (6 static styles)
+bcsans-google-fonts/
+├── AUTHORS.txt         # Official copyright holders (Google Fonts UFR)
+├── CONTRIBUTORS.txt    # Project contributors (Google Fonts UFR)
+├── OFL.txt             # Original SIL Open Font License v1.1
+├── FONTLOG.txt         # Original BC Sans 2.0 FONTLOG
+├── README.md           # Project overview, provenance, build & compatibility notes
+├── documentation/      # Rendered BC Sans 2.0 specimen image & image-license.txt
+├── sources/            # Reconstructed editable UFO 3 sources + Google Fonts build config
 │   ├── BCSans-Light.ufo/
 │   ├── BCSans-LightItalic.ufo/
 │   ├── BCSans-Regular.ufo/
 │   ├── BCSans-Italic.ufo/
 │   ├── BCSans-Bold.ufo/
-│   └── BCSans-BoldItalic.ufo/
+│   ├── BCSans-BoldItalic.ufo/
+│   ├── config.yaml     # Google Fonts gftools-builder configuration
+│   └── build.sh        # One-command POSIX reproducible build script
 ├── fonts/              # Rebuilt TrueType (.ttf) fonts compiled via fontmake
-├── scripts/            # Reproducible inventory, baseline, UFO/FEA reconstruction scripts
+├── reference/          # Unchanged official BC Sans 2.0 print/web binaries, docs, SHA256SUMS.txt
+├── scripts/            # Reproducible inventory, baseline, UFO/FEA reconstruction & QA scripts
 ├── tests/              # Automated font-table, hinting, and HarfBuzz shaping regression tests
 │   └── corpora/        # Authoritative FPCC, FirstVoices, and BCGNIS Indigenous text corpora
 ├── reports/            # Phase 1 inventory, Phase 2 Noto baseline, Phase 7 QA reports
-├── build.sh            # POSIX reproducible build script
+├── build.sh            # Root convenience wrapper for sources/build.sh
 ├── build.ps1           # Windows PowerShell reproducible build script
-├── requirements.txt    # Pinned Python toolchain dependencies
-├── OFL.txt             # Original SIL Open Font License v1.1
-└── FONTLOG.txt         # Original BC Sans 2.0 FONTLOG
+└── requirements.txt    # Pinned Python toolchain dependencies
 ```
 
 ## What Was Reconstructed vs. Unavailable
@@ -50,6 +67,8 @@ bc-sans-source/
   - Original FontLab 8.0.1 (`.vfc`) editable masters, design notes, and any variable-font interpolation setup. (As recommended, the six static styles are kept as independent UFO 3 sources rather than fabricating variable-font masters.)
 
 ## Rebuilding & Verification
+
+The reconstruction and verification pipeline uses `fontTools`, `ufoLib2`, `ufo-extractor`, `fontmake`, `uharfbuzz`, and `pytest` (exact pinned versions are recorded in [`requirements.txt`](requirements.txt)).
 
 ```bash
 python3 -m venv .venv
@@ -72,14 +91,28 @@ pytest tests/test_regression.py -v
 
 ## Known Differences from Official Binaries
 
-Because `fontmake` / `ufo2ft` compiles from UFO 3 rather than FontLab 8.0.1:
-- **Binary layout & timestamps:** Binary table ordering, checksums, `head.modified` timestamps, and compiled `GSUB`/`GPOS` subtable packing differ from the FontLab binaries.
-- **Dropped `DSIG` table:** The legacy empty `DSIG` table from the reference binaries is intentionally omitted (matching current OpenType and Google Fonts recommendations).
-- **Composite component flag `0x1000` (`UNSCALED_COMPONENT_OFFSET`):** On the five non-Regular styles (`Light`, `LightItalic`, `Italic`, `Bold`, `BoldItalic`), FontLab sets the redundant `0x1000` flag on unscaled composite components while `ufo2ft` emits `0x0000` (all component glyph references and `(x, y)` offsets are identical, and rendering is unaffected).
-- **Verified exact parity across all 6 styles:**
-  - **Outlines & geometry:** Zero point coordinate, contour-endpoint, on/off-curve flag, or composite `(x, y)` offset differences across all glyphs.
+Because `fontmake` / `ufo2ft` compiles from UFO 3 for modern OpenType and Google Fonts compliance rather than FontLab 8.0.1, there are **intentional legacy-compatibility differences** alongside benign binary-packing differences.
+
+### Legacy Compatibility Differences (Important for Older Systems)
+
+> [!WARNING]
+> The rebuilt binaries in `fonts/` target **modern platforms and Google Fonts** (Windows 10/11, Office 2016+/365, macOS, Linux, browsers, HarfBuzz). They are **not** drop-in replacements for antiquated enterprise or pre-2016 desktop environments—use the [official Province of B.C. release (`gov.bc.ca`)](https://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/bc-visual-identity/bc-sans) on legacy systems.
+
+- **Missing `DSIG` table (affects Microsoft Office 2010–2013 & legacy Windows GDI apps):**
+  - The official FontLab binaries include an 8-byte empty dummy `DSIG` table (`00 00 00 01 00 00 00 00`).
+  - Older Microsoft Word / Office versions (2010–2013) and some legacy Windows font pickers checked for a `DSIG` table to identify TrueType-flavored OpenType fonts and **enable OpenType `GSUB`/`GPOS` features** (including contextual B.C. Indigenous diacritic positioning).
+  - The rebuilt TTFs intentionally omit `DSIG` because current OpenType best practices and Google Fonts' `fontspector` QA checks fail on `DSIG`. *(Modern Office 2016+/365, Windows 10/11, browsers, and PDF engines ignore `DSIG`, and `.docx` files exported from Google Docs simply reference `"BC Sans"` by family name—meaning Office 2010 workstations with the official `gov.bc.ca` font installed remain unaffected.)*
+- **Missing legacy Mac Roman `cmap` subtable (`platformID=1`, Format 6):**
+  - The rebuilt TTFs preserve the full Unicode (`platformID=0`) and Windows Unicode (`platformID=3`) `cmap` subtables identically, but omit the obsolete 1980s single-byte Mac Roman subtable (212 glyphs; cannot represent Indigenous characters anyway). Only pre-OS X (Classic Mac OS 9) or 1990s Mac-only parsers ever read `platformID=1`.
+
+### Benign Compiler Differences & Verified Exact Parity
+
+- **11 of 17 OpenType tables are byte-for-byte identical** across the compiled TTFs (`OS/2`, `hhea`, `hmtx`, `maxp`, `name`, `post`, `GDEF`, `fpgm`, `prep`, `cvt `, `gasp`).
+- **Binary packing & timestamps:** Binary table ordering, checksums, `head.modified` timestamps, and compiled `glyf` / `GSUB` / `GPOS` subtable packing differ (`fontTools` packs `glyf`, `GSUB`, and `GPOS` ~35% more compactly with zero functional or shaping differences).
+- **Verified exact parity across all 6 styles (`tests/test_regression.py`):**
+  - **Outlines, geometry & Apple CoreText composite flags:** Zero point coordinate, contour-endpoint, on/off-curve flag, composite `(x, y)` offset, transform matrix, or `0x1000` (`UNSCALED_COMPONENT_OFFSET`) flag differences across all glyphs (enforced by `scripts/06_fix_composite_flags.py`).
   - **TrueType hinting:** `fpgm`, `prep`, `cvt `, `gasp`, and every per-glyph hinting instruction bytecode are preserved byte-for-byte (`0` differences across all 6 styles).
-  - **Tables & shaping:** Unicode `cmap`, `name` records, `OS/2` (`fsSelection` and metrics), `hhea`/`head`/`hmtx` advance widths and vertical metrics, OpenType `GSUB`/`GPOS` feature sets, and HarfBuzz shaping across Latin, extended Latin, Greek, Cyrillic, Vietnamese, Unified Canadian Aboriginal Syllabics, combining marks, all 36 B.C. First Nations language names, and the authoritative FPCC / FirstVoices / BCGNIS Indigenous corpora in [`tests/corpora/`](tests/corpora/README.md) are verified identical by `tests/test_regression.py`.
+  - **Tables & shaping:** Unicode `cmap`, `name` records, `OS/2` (`fsSelection` and metrics), `hhea`/`head`/`hmtx` advance widths and vertical metrics, OpenType `GSUB`/`GPOS` feature sets, and HarfBuzz shaping across Latin, extended Latin, Greek, Cyrillic, Vietnamese, Unified Canadian Aboriginal Syllabics, combining marks, all 36 B.C. First Nations language names, and the authoritative FPCC / FirstVoices / BCGNIS Indigenous corpora in [`tests/corpora/`](tests/corpora/README.md) are verified identical.
 
 ## Licensing & Google Fonts Submission Notes
 

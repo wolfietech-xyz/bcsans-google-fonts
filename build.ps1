@@ -8,5 +8,8 @@ Get-ChildItem -Directory "sources\BCSans-*.ufo" | Sort-Object Name | ForEach-Obj
     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 }
 
+python scripts/06_fix_composite_flags.py
+if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
 Write-Host "Done. Built fonts:"
 Get-ChildItem "fonts\*.ttf" | Select-Object Name, Length

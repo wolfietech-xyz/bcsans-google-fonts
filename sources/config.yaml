@@ -1,0 +1,16 @@
+# Google Fonts gftools-builder configuration for BC Sans 2.0
+# See: https://googlefonts.github.io/gf-guide/upstream.html
+sources:
+  - BCSans-Light.ufo
+  - BCSans-LightItalic.ufo
+  - BCSans-Regular.ufo
+  - BCSans-Italic.ufo
+  - BCSans-Bold.ufo
+  - BCSans-BoldItalic.ufo
+familyName: "BC Sans"
+buildVariable: false
+buildStatic: true
+buildOTF: false
+buildWebfont: false
+autohintTTF: true
+decomposeTransformedComponents: true

@@ -194,8 +194,8 @@ def test_outline_geometry_identical(style):
             diffs.append((gn, "composite_mismatch"))
             continue
         if rg.isComposite():
-            rc = [(c.glyphName, c.x, c.y) for c in rg.components]
-            bc = [(c.glyphName, c.x, c.y) for c in bg.components]
+            rc = [(c.glyphName, c.x, c.y, getattr(c, "transform", None), c.flags) for c in rg.components]
+            bc = [(c.glyphName, c.x, c.y, getattr(c, "transform", None), c.flags) for c in bg.components]
             if rc != bc:
                 diffs.append((gn, "component_diff", rc, bc))
         elif rg.numberOfContours != bg.numberOfContours:
