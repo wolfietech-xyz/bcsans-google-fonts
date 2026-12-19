@@ -70,7 +70,7 @@ bcsans-google-fonts/
 
 ## Rebuilding & Verification
 
-The reconstruction and verification pipeline uses `fontTools`, `ufoLib2`, `ufo-extractor`, `fontmake`, `uharfbuzz`, and `pytest` (exact pinned versions are recorded in [`requirements.txt`](requirements.txt)).
+The reconstruction and verification pipeline uses `fontTools`, `ufoLib2`, `ufo-extractor`, `fontmake`, `uharfbuzz`, and `pytest` (exact pinned versions are recorded in [`requirements.txt`](requirements.txt); see [`BUILDING.md`](BUILDING.md) for the full build, QA, and script guide).
 
 ```bash
 python3 -m venv .venv
@@ -106,7 +106,7 @@ Because `fontmake` / `ufo2ft` compiles from UFO 3 for modern OpenType and Google
   - The rebuilt TTFs intentionally omit `DSIG` because current OpenType best practices and Google Fonts' `fontspector` QA checks fail on `DSIG`. *(Modern Office 2016+/365, Windows 10/11, browsers, and PDF engines ignore `DSIG`, and `.docx` files exported from Google Docs simply reference `"BC Sans"` by family name—meaning Office 2010 workstations with the official `gov.bc.ca` font installed remain unaffected.)*
 - **Missing legacy Mac Roman `cmap` subtable (`platformID=1`, Format 6):**
   - The rebuilt TTFs preserve the full Unicode (`platformID=0`) and Windows Unicode (`platformID=3`) `cmap` subtables identically, but omit the obsolete 1980s single-byte Mac Roman subtable (212 glyphs; cannot represent Indigenous characters anyway). Only pre-OS X (Classic Mac OS 9) or 1990s Mac-only parsers ever read `platformID=1`.
-- **Opt-in legacy build safeguard (`--legacy`):** If you ever modify the UFO sources in the future and need to deploy custom builds onto Office 2010–2013 or antiquated systems, see [`documentation/LEGACY_COMPAT.md`](documentation/LEGACY_COMPAT.md) (`./build.sh --legacy` / `.\build.ps1 -Legacy`, outputting to gitignored `build/legacy/`).
+- **Opt-in legacy build safeguard (`--legacy`):** First set up your build environment using [`BUILDING.md`](BUILDING.md). If you ever modify the UFO sources in the future and need to deploy custom builds onto Office 2010–2013 or antiquated systems, see [`documentation/LEGACY_COMPAT.md`](documentation/LEGACY_COMPAT.md) (`./build.sh --legacy` / `.\build.ps1 -Legacy`, outputting to gitignored `build/legacy/`).
 
 ### Benign Compiler Differences & Verified Exact Parity
 
