@@ -24,10 +24,14 @@ mkdir -p fonts
 for ufo in sources/BCSans-*.ufo; do
   name="$(basename "$ufo" .ufo)"
   echo "Building fonts/${name}.ttf from ${ufo}..."
-  fontmake -u "$ufo" -o ttf --output-path "fonts/${name}.ttf" --keep-overlaps --keep-direction
+  fontmake -u "$ufo" -o ttf --output-path "fonts/${name}.ttf" \
+    --keep-overlaps --keep-direction \
+    --filter DecomposeTransformedComponentsFilter \
+    --filter FlattenComponentsFilter
 done
 
 python3 scripts/06_fix_composite_flags.py fonts/BCSans-*.ttf
+python3 scripts/10_fix_smart_dropout.py fonts/BCSans-*.ttf
 
 echo "Done. Built modern Google Fonts TTFs:"
 ls -lh fonts/*.ttf

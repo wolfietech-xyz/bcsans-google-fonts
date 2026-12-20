@@ -2,7 +2,7 @@ name: Build and Regression Test
 
 on:
   push:
-    branches: [main, bcsans-2.0-fixes]
+    branches: [main, google-fonts-compliance]
   pull_request:
 
 jobs:
