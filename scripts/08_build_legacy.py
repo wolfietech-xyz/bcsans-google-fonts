@@ -79,7 +79,14 @@ def build_legacy_ttf(src_path: Path, dst_path: Path) -> int:
     add_dummy_dsig(font)
     mac_count = add_mac_roman_cmap(font)
     dst_path.parent.mkdir(parents=True, exist_ok=True)
-    font.save(dst_path)
+    if src_path.resolve() == dst_path.resolve():
+        tmp_path = dst_path.with_suffix(".tmp.ttf")
+        font.save(tmp_path)
+        font.close()
+        tmp_path.replace(dst_path)
+    else:
+        font.save(dst_path)
+        font.close()
     return mac_count
 
 

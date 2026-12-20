@@ -8,9 +8,7 @@
 
 > [!IMPORTANT]
 > **Looking to download and install BC Sans?**
-> Do **not** download or hotlink font binaries from this repository for desktop or legacy enterprise use (the rebuilt `fonts/` binaries omit the legacy `DSIG` table and Mac Roman `cmap` subtable per modern OpenType / Google Fonts rules, which can affect OpenType feature activation in older software such as Microsoft Office 2010–2013).
->
-> Instead, download the **official BC Sans 2.0 release** directly from the Province of British Columbia:
+> For standard desktop or enterprise installation, download the **official BC Sans 2.0 release** directly from the Province of British Columbia:
 > - **[Official BC Sans Typeface Page (`gov.bc.ca`)](https://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/bc-visual-identity/bc-sans)**
 > - **Direct Downloads:** [Print ZIP (`bcsansfont_print.zip`)](https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/policies-procedures-standards/web-content-development-guides/corporate-identity-assets/bcsansfont_print.zip) | [Web ZIP (`bcsansfont_web.zip`)](https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/policies-procedures-standards/web-content-development-guides/corporate-identity-assets/bcsansfont_web.zip)
 > - **Web Developers:** [`bcgov/bc-sans`](https://github.com/bcgov/bc-sans) / [`@bcgov/bc-sans` on npm](https://www.npmjs.com/package/@bcgov/bc-sans)
@@ -97,34 +95,24 @@ python scripts/03_reconstruct_ufo.py
 pytest tests/test_regression.py -v
 ```
 
-## Known Differences from Official Binaries
+## Known Differences & Verified Exact Parity
 
-Because `fontmake` / `ufo2ft` compiles from UFO 3 for modern OpenType and Google Fonts compliance rather than FontLab 8.0.1, there are **intentional legacy-compatibility differences** alongside benign binary-packing differences.
-
-### Legacy Compatibility Differences (Important for Older Systems)
-
-> [!WARNING]
-> The rebuilt binaries in `fonts/` target **modern platforms and Google Fonts** (Windows 10/11, Office 2016+/365, macOS, Linux, browsers, HarfBuzz). They are **not** drop-in replacements for antiquated enterprise or pre-2016 desktop environments—use the [official Province of B.C. release (`gov.bc.ca`)](https://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/bc-visual-identity/bc-sans) on legacy systems.
-
-- **Missing `DSIG` table (affects Microsoft Office 2010–2013 & legacy Windows GDI apps):**
-  - The official FontLab binaries include an 8-byte empty dummy `DSIG` table (`00 00 00 01 00 00 00 00`).
-  - Older Microsoft Word / Office versions (2010–2013) and some legacy Windows font pickers checked for a `DSIG` table to identify TrueType-flavored OpenType fonts and **enable OpenType `GSUB`/`GPOS` features** (including contextual B.C. Indigenous diacritic positioning).
-  - The rebuilt TTFs intentionally omit `DSIG` because current OpenType best practices and Google Fonts' `fontspector` QA checks fail on `DSIG`. *(Modern Office 2016+/365, Windows 10/11, browsers, and PDF engines ignore `DSIG`, and `.docx` files exported from Google Docs simply reference `"BC Sans"` by family name—meaning Office 2010 workstations with the official `gov.bc.ca` font installed remain unaffected.)*
-- **Missing legacy Mac Roman `cmap` subtable (`platformID=1`, Format 6):**
-  - The rebuilt TTFs preserve the full Unicode (`platformID=0`) and Windows Unicode (`platformID=3`) `cmap` subtables identically, but omit the obsolete 1980s single-byte Mac Roman subtable (212 glyphs; cannot represent Indigenous characters anyway). Only pre-OS X (Classic Mac OS 9) or 1990s Mac-only parsers ever read `platformID=1`.
-- **Opt-in legacy build safeguard (`--legacy`):** First set up your build environment using [`BUILDING.md`](BUILDING.md). If you ever modify the UFO sources in the future and need to deploy custom builds onto Office 2010–2013 or antiquated systems, see [`documentation/LEGACY_COMPAT.md`](documentation/LEGACY_COMPAT.md) (`./build.sh --legacy` / `.\build.ps1 -Legacy`, outputting to gitignored `build/legacy/`).
-- **Windows Font Viewer (`fontview.exe`) + Adobe PDF Printer garbled / `+3`-shifted text (affects both official `gov.bc.ca` and rebuilt TTFs):**
-  - Printing directly from Windows Font Viewer to **Adobe PDF Printer** (whether the font is installed or not) produces overlapping Courier text shifted by `+3` in ASCII (e.g., `The quick` → `Wkh#txlfn`). This is **not** a font defect — it reproduces identically on the official `gov.bc.ca` BC Sans 2.0 binaries and is caused by Adobe PDF Printer's default `"Rely on system fonts only; do not use document fonts"` setting rejecting `fontview.exe`'s GDI font handoff and substituting Courier (`GID + 32`).
-  - **Workaround:** Use **Microsoft Print to PDF**, or uncheck `"Rely on system fonts only; do not use document fonts"` under **Adobe PDF → Printing Preferences → Adobe PDF Settings**.
+Because `fontmake` / `ufo2ft` compiles from UFO 3 rather than FontLab 8.0.1, there are benign binary-packing differences while **all functional tables (including `DSIG` and Mac Roman `cmap`) match official BC Sans 2.0 identically**.
 
 ### Benign Compiler Differences & Verified Exact Parity
 
-- **11 of 17 OpenType tables are byte-for-byte identical** across the compiled TTFs (`OS/2`, `hhea`, `hmtx`, `maxp`, `name`, `post`, `GDEF`, `fpgm`, `prep`, `cvt `, `gasp`).
+- **12 of 18 OpenType tables are byte-for-byte identical** across the compiled TTFs (`OS/2`, `hhea`, `hmtx`, `maxp`, `name`, `post`, `GDEF`, `fpgm`, `prep`, `cvt `, `gasp`, `DSIG`), alongside identical Unicode and Mac Roman (`platformID=1`, Format 6) `cmap` subtables.
 - **Binary packing & timestamps:** Binary table ordering, checksums, `head.modified` timestamps, and compiled `glyf` / `GSUB` / `GPOS` subtable packing differ (`fontTools` packs `glyf`, `GSUB`, and `GPOS` ~35% more compactly with zero functional or shaping differences).
 - **Verified exact parity across all 6 styles (`tests/test_regression.py`):**
   - **Outlines, geometry & Apple CoreText composite flags:** Zero point coordinate, contour-endpoint, on/off-curve flag, composite `(x, y)` offset, transform matrix, or `0x1000` (`UNSCALED_COMPONENT_OFFSET`) flag differences across all glyphs (enforced by `scripts/06_fix_composite_flags.py`).
   - **TrueType hinting:** `fpgm`, `prep`, `cvt `, `gasp`, and every per-glyph hinting instruction bytecode are preserved byte-for-byte (`0` differences across all 6 styles).
-  - **Tables & shaping:** Unicode `cmap`, `name` records, `OS/2` (`fsSelection` and metrics), `hhea`/`head`/`hmtx` advance widths and vertical metrics, OpenType `GSUB`/`GPOS` feature sets, and HarfBuzz shaping across Latin, extended Latin, Greek, Cyrillic, Vietnamese, Unified Canadian Aboriginal Syllabics, combining marks, all 36 B.C. First Nations language names, and the authoritative FPCC / FirstVoices / BCGNIS Indigenous corpora in [`tests/corpora/`](tests/corpora/README.md) are verified identical.
+  - **Tables & shaping:** Unicode + Mac Roman `cmap`, `DSIG`, `name` records, `OS/2` (`fsSelection` and metrics), `hhea`/`head`/`hmtx` advance widths and vertical metrics, OpenType `GSUB`/`GPOS` feature sets, and HarfBuzz shaping across Latin, extended Latin, Greek, Cyrillic, Vietnamese, Unified Canadian Aboriginal Syllabics, combining marks, all 36 B.C. First Nations language names, and the authoritative FPCC / FirstVoices / BCGNIS Indigenous corpora in [`tests/corpora/`](tests/corpora/README.md) are verified identical.
+
+### Known Platform Quirks
+
+- **Windows Font Viewer (`fontview.exe`) + Adobe PDF Printer garbled / `+3`-shifted text (affects both official `gov.bc.ca` and rebuilt TTFs):**
+  - Printing directly from Windows Font Viewer to **Adobe PDF Printer** (whether the font is installed or not) produces overlapping Courier text shifted by `+3` in ASCII (e.g., `The quick` → `Wkh#txlfn`). This is **not** a font defect — it reproduces identically on the official `gov.bc.ca` BC Sans 2.0 binaries and is caused by Adobe PDF Printer's default `"Rely on system fonts only; do not use document fonts"` setting rejecting `fontview.exe`'s GDI font handoff and substituting Courier (`GID + 32`).
+  - **Workaround:** Use **Microsoft Print to PDF**, or uncheck `"Rely on system fonts only; do not use document fonts"` under **Adobe PDF → Printing Preferences → Adobe PDF Settings**.
 
 ## Licensing & Google Fonts Submission Notes
 

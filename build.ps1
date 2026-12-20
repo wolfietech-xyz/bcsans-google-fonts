@@ -1,7 +1,3 @@
-param(
-    [switch]$Legacy
-)
-
 $ErrorActionPreference = "Stop"
 New-Item -ItemType Directory -Force -Path "fonts" | Out-Null
 
@@ -15,12 +11,8 @@ Get-ChildItem -Directory "sources\BCSans-*.ufo" | Sort-Object Name | ForEach-Obj
 python scripts/06_fix_composite_flags.py
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-Write-Host "Done. Built modern Google Fonts TTFs:"
-Get-ChildItem "fonts\*.ttf" | Select-Object Name, Length
+python scripts/08_build_legacy.py --input-dir fonts --output-dir fonts
+if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-if ($Legacy) {
-    Write-Host "Building legacy-compatible TTFs (DSIG + Mac Roman cmap) into build\legacy\..."
-    python scripts/08_build_legacy.py --input-dir fonts --output-dir build\legacy
-    if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-    Get-ChildItem "build\legacy\*.ttf" | Select-Object Name, Length
-}
+Write-Host "Done. Built faithful BC Sans 2.0 TTFs (including DSIG + Mac Roman cmap):"
+Get-ChildItem "fonts\*.ttf" | Select-Object Name, Length
