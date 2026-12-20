@@ -1,0 +1,9 @@
+{
+  "description": "Audited glyph-only parity fixes on bcsans-2.0-fixes off official BC Sans 2.0 (main). All official BC Sans 2.0 vertical metrics, OS/2 flags, name records, existing outlines, composites, hinting bytecode, and B.C. Indigenous HarfBuzz shaping remain 1:1 identical to reference/print/.",
+  "allow_added_codepoints": true,
+  "require_equal_family_codepoints": true,
+  "added_codepoints_rationale": {
+    "Cyrillic (443 codepoints)": "Restored from exact parent Noto Sans v2.000 (v2017-09-19-phase3-second) in matching weights/italics to match official BCSans-Light (2g) and bcgov/inclusive-names-service bcsans_version2.csv",
+    "UCAS Extended-A / Nattilik (U+11AB0-U+11ABF)": "Restored across all six styles using weight-matched instances of Google's SIL OFL 1.1 NotoSansCanadianAboriginal (wght=300 matching official BCSans-Light 2g, wght=400 for Regular/Italic, wght=700 for Bold/BoldItalic)"
+  }
+}

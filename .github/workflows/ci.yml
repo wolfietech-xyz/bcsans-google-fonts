@@ -2,7 +2,7 @@ name: Build and Regression Test
 
 on:
   push:
-    branches: [main]
+    branches: [main, bcsans-2.0-fixes]
   pull_request:
 
 jobs:

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="u11AB7" format="2">
+  <advance width="724"/>
+  <unicode hex="11AB7"/>
+  <outline>
+    <contour>
+      <point x="574.3205887060378" y="806" type="qcurve" smooth="yes"/>
+      <point x="549.3205887060378" y="806"/>
+      <point x="521.5475118028186" y="840"/>
+      <point x="526.8614258445691" y="865" type="qcurve" smooth="yes"/>
+      <point x="531.9627833246496" y="889"/>
+      <point x="574.4022629831004" y="924"/>
+      <point x="599.4022629831004" y="924" type="qcurve" smooth="yes"/>
+      <point x="623.4022629831004" y="924"/>
+      <point x="650.9627833246496" y="889"/>
+      <point x="645.8614258445691" y="865" type="qcurve" smooth="yes"/>
+      <point x="640.5475118028186" y="840"/>
+      <point x="598.3205887060378" y="806"/>
+    </contour>
+    <contour>
+      <point x="537.3501135105647" y="665" type="line"/>
+      <point x="584.7653850323958" y="714" type="line"/>
+      <point x="727.1428736168019" y="537" type="line"/>
+      <point x="661.4522627249506" y="482" type="line"/>
+    </contour>
+    <contour>
+      <point x="585.7653850323958" y="714" type="line"/>
+      <point x="585.6254528805848" y="671" type="line"/>
+      <point x="576.698077290444" y="629" type="line" smooth="yes"/>
+      <point x="551.4038464517113" y="510"/>
+      <point x="434.90690065281757" y="343"/>
+      <point x="259.4144797875257" y="256"/>
+      <point x="145.41447978752566" y="256" type="qcurve" smooth="yes"/>
+      <point x="125.41447978752566" y="256" type="line"/>
+      <point x="71.0" y="0" type="line"/>
+      <point x="-7.0" y="0" type="line"/>
+      <point x="62.50599566609725" y="327" type="line"/>
+      <point x="140.50599566609725" y="327" type="line" smooth="yes"/>
+      <point x="241.50599566609725" y="327"/>
+      <point x="385.5347287363187" y="393"/>
+      <point x="478.5052039317918" y="534"/>
+      <point x="502.5240954005043" y="647" type="qcurve" smooth="yes"/>
+      <point x="516.7653850323958" y="714" type="line"/>
+    </contour>
+  </outline>
+</glyph>

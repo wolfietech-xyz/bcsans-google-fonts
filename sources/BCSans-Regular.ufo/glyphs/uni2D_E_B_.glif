@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2DEB" format="2">
+  <unicode hex="2DEB"/>
+  <outline>
+    <contour>
+      <point x="112.1065673828125" y="834.4130859375" type="line"/>
+      <point x="112.1065673828125" y="620.0" type="line"/>
+      <point x="72.5054931640625" y="620.0" type="line"/>
+      <point x="72.5054931640625" y="804.4112548828125" type="line"/>
+      <point x="-52.14788818359375" y="804.4112548828125" type="line"/>
+      <point x="-52.14788818359375" y="620.0" type="line"/>
+      <point x="-91.74896240234375" y="620.0" type="line"/>
+      <point x="-91.74896240234375" y="834.4130859375" type="line"/>
+    </contour>
+  </outline>
+</glyph>

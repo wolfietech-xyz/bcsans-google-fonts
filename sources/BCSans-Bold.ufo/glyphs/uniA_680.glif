@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniA680" format="2">
+  <advance width="764"/>
+  <unicode hex="A680"/>
+  <outline>
+    <contour>
+      <point x="230" y="920" type="line"/>
+      <point x="363" y="920" type="line"/>
+      <point x="363" y="714" type="line"/>
+      <point x="649" y="714" type="line"/>
+      <point x="649" y="126" type="line"/>
+      <point x="744" y="126" type="line"/>
+      <point x="744" y="-208" type="line"/>
+      <point x="598" y="-208" type="line"/>
+      <point x="598" y="0" type="line"/>
+      <point x="151" y="0" type="line"/>
+      <point x="151" y="-208" type="line"/>
+      <point x="5" y="-208" type="line"/>
+      <point x="5" y="126" type="line"/>
+      <point x="60" y="126" type="line"/>
+      <point x="96" y="198"/>
+      <point x="161" y="364"/>
+      <point x="213" y="565"/>
+      <point x="230" y="691" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="498" y="588" type="line"/>
+      <point x="353" y="588" type="line"/>
+      <point x="344" y="518"/>
+      <point x="305" y="358"/>
+      <point x="251" y="197"/>
+      <point x="219" y="126" type="qcurve"/>
+      <point x="498" y="126" type="line"/>
+    </contour>
+  </outline>
+</glyph>

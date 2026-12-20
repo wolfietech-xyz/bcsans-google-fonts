@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uniFE2E" format="2">
+  <unicode hex="FE2E"/>
+  <outline>
+    <contour>
+      <point x="-41" y="560" type="qcurve" smooth="yes"/>
+      <point x="-64" y="560"/>
+      <point x="-89" y="589"/>
+      <point x="-89" y="611" type="qcurve" smooth="yes"/>
+      <point x="-89" y="639"/>
+      <point x="-54" y="679"/>
+      <point x="-23" y="679" type="qcurve" smooth="yes"/>
+      <point x="234" y="679" type="line"/>
+      <point x="234" y="606" type="line"/>
+      <point x="19" y="606" type="line"/>
+      <point x="12" y="586"/>
+      <point x="-16" y="560"/>
+    </contour>
+  </outline>
+</glyph>

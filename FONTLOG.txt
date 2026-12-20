@@ -9,6 +9,15 @@ BC Sans is a modified version of Noto Sans, developed by Google. Modifications h
 BC Sans (2.0) comes in six styles: light, light italic, regular, italic, bold, and bold italic.
 
 Version Log:
+BC Sans Font Family Version 2.0 (bcsans-2.0-fixes branch)
+bcsans-google-fonts reconstructed source repository
+December 2026
+- Restored 443 Cyrillic codepoints from parent Noto Sans v2.000 (v2017-09-19-phase3-second)
+  into LightItalic, Regular, Italic, Bold, and BoldItalic to match BCSans-Light (2g)
+- Restored 16 Nattilik UCAS Extended-A codepoints (U+11AB0-U+11ABF) across all 6 styles
+  using weight-matched Noto Sans Canadian Aboriginal (wght=400/700, SIL OFL 1.1) while
+  preserving all official BC Sans 2.0 metrics, composites, hinting, and name records
+
 BC Sans Font Family Version 2.0
 Government of British Columbia
 May 2023
@@ -23,3 +32,7 @@ N: FirstVoices (An initiative of First Peoples' Cultural Coucil)
 E: hello@firstvoices.com
 W: https://www.firstvoices.com
 D: Contributor
+
+N: Terrence Yellowquill-Hill (dba. WolfieTech)
+W: https://github.com/wolfietech-xyz/bcsans-google-fonts
+D: UFO 3 source reconstruction, regression testing, and 2g style-parity glyph fixes
