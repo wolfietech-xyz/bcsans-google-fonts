@@ -107,6 +107,9 @@ Because `fontmake` / `ufo2ft` compiles from UFO 3 for modern OpenType and Google
 - **Missing legacy Mac Roman `cmap` subtable (`platformID=1`, Format 6):**
   - The rebuilt TTFs preserve the full Unicode (`platformID=0`) and Windows Unicode (`platformID=3`) `cmap` subtables identically, but omit the obsolete 1980s single-byte Mac Roman subtable (212 glyphs; cannot represent Indigenous characters anyway). Only pre-OS X (Classic Mac OS 9) or 1990s Mac-only parsers ever read `platformID=1`.
 - **Opt-in legacy build safeguard (`--legacy`):** First set up your build environment using [`BUILDING.md`](BUILDING.md). If you ever modify the UFO sources in the future and need to deploy custom builds onto Office 2010–2013 or antiquated systems, see [`documentation/LEGACY_COMPAT.md`](documentation/LEGACY_COMPAT.md) (`./build.sh --legacy` / `.\build.ps1 -Legacy`, outputting to gitignored `build/legacy/`).
+- **Windows Font Viewer (`fontview.exe`) + Adobe PDF Printer garbled / `+3`-shifted text (affects both official `gov.bc.ca` and rebuilt TTFs):**
+  - Printing directly from Windows Font Viewer to **Adobe PDF Printer** (whether the font is installed or not) produces overlapping Courier text shifted by `+3` in ASCII (e.g., `The quick` → `Wkh#txlfn`). This is **not** a font defect — it reproduces identically on the official `gov.bc.ca` BC Sans 2.0 binaries and is caused by Adobe PDF Printer's default `"Rely on system fonts only; do not use document fonts"` setting rejecting `fontview.exe`'s GDI font handoff and substituting Courier (`GID + 32`).
+  - **Workaround:** Use **Microsoft Print to PDF**, or uncheck `"Rely on system fonts only; do not use document fonts"` under **Adobe PDF → Printing Preferences → Adobe PDF Settings**.
 
 ### Benign Compiler Differences & Verified Exact Parity
 
