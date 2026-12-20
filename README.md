@@ -1,6 +1,6 @@
-# BC Sans 2.0 — Reconstructed Editable Sources
+# BC Sans 2.1 — Google Fonts–compliant Sources
 
-![BC Sans 2.0 Specimen](documentation/bcsans-specimen.png)
+![BC Sans 2.1 Specimen](documentation/bcsans-specimen.png)
 
 > **Reconstructed, editable UFO 3 sources for BC Sans 2.0, derived from the publicly distributed font binaries licensed under SIL OFL 1.1.**
 >
@@ -15,9 +15,9 @@
 > - **Direct Downloads:** [Print ZIP (`bcsansfont_print.zip`)](https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/policies-procedures-standards/web-content-development-guides/corporate-identity-assets/bcsansfont_print.zip) | [Web ZIP (`bcsansfont_web.zip`)](https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/policies-procedures-standards/web-content-development-guides/corporate-identity-assets/bcsansfont_web.zip)
 > - **Web Developers:** [`bcgov/bc-sans`](https://github.com/bcgov/bc-sans) / [`@bcgov/bc-sans` on npm](https://www.npmjs.com/package/@bcgov/bc-sans)
 
-## Verified Fixes on `bcsans-2.0-fixes`
+## Verified Fixes Inherited from `bcsans-2.0-fixes` (Included in BC Sans `2.101`)
 
-While preserving official BC Sans 2.0's vertical metrics, `OS/2` flags, `name` tables, existing outlines, composites, and TrueType hinting bytecode, this branch fixes two upstream BC Sans 2.0 defects across all six styles:
+In addition to Google Fonts compliance remediation (`USE_TYPO_METRICS`, expanded `usWinAscent`/`usWinDescent`, flattened transformed/nested composites, `smart_dropout`, GDEF/GPOS anchor fixes, and cleaned `name` records — audited in [`tests/intentional_diffs.json`](tests/intentional_diffs.json)), this `Version 2.101` build includes both upstream BC Sans 2.0 fixes from `bcsans-2.0-fixes`:
 
 1. **6-Style Glyph Coverage Parity (`2f` / `2g` mismatch + `U+2212`):** Restores the 443 parent Noto Sans v2.000 Cyrillic codepoints and 16 weight-matched Nattilik UCAS Extended-A codepoints (`U+11AB0`–`U+11ABF`) present in official `BCSans-Light` (`2g`) across all 6 styles, plus `U+2212` (`MINUS SIGN`) and 4 Noto Sans Latin Extended-D counterparts (`3,524` identical codepoints in every style):
 
