@@ -1,6 +1,6 @@
-# BC Sans 2.0 — Reconstructed Editable Sources
+# BC Sans 2.1 — Google Fonts–compliant Sources
 
-![BC Sans 2.0 Specimen](documentation/bcsans-specimen.png)
+![BC Sans 2.1 Specimen](documentation/bcsans-specimen.png)
 
 > **Reconstructed, editable UFO 3 sources for BC Sans 2.0, derived from the publicly distributed font binaries licensed under SIL OFL 1.1.**
 >

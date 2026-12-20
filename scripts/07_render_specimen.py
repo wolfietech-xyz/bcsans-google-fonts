@@ -1,6 +1,7 @@
 """Render a HarfBuzz-shaped PNG specimen image (`documentation/bcsans-specimen.png`)
-directly from the rebuilt BC Sans 2.0 TTF files using uharfbuzz + fontTools SVGPathPen
-+ resvg, ensuring accurate OpenType GSUB/GPOS shaping for B.C. Indigenous languages.
+directly from the rebuilt BC Sans 2.1 (v2.100) TTF files using uharfbuzz + fontTools SVGPathPen
++ resvg, ensuring accurate OpenType GSUB/GPOS shaping across all 6 weights & styles for
+B.C. Indigenous languages, UCAS, weight-matched Nattilik Extended-A, and multilingual scripts.
 """
 import subprocess
 from pathlib import Path
@@ -48,7 +49,7 @@ def render_line_svg(ttf_path: Path, text: str, x: float, y: float, size_px: floa
 
 def main() -> None:
     DOC_DIR.mkdir(parents=True, exist_ok=True)
-    w, h = 1600, 960
+    w, h = 1600, 1490
     reg = FONTS_DIR / "BCSans-Regular.ttf"
     bold = FONTS_DIR / "BCSans-Bold.ttf"
     ital = FONTS_DIR / "BCSans-Italic.ttf"
@@ -64,15 +65,15 @@ def main() -> None:
     ]
 
     # Header
-    parts.append(render_line_svg(bold, "BC Sans 2.0", 72, 118, 72, "#003366"))
+    parts.append(render_line_svg(bold, "BC Sans 2.1", 72, 114, 72, "#003366"))
     parts.append(render_line_svg(
         reg,
-        "Editable UFO 3 Source Reconstruction  •  SIL Open Font License 1.1  •  6 Static Styles",
-        74, 160, 22, "#474543",
+        "Google Fonts–Compliant Sources (v2.100)  •  SIL Open Font License 1.1  •  6 Static Styles",
+        74, 156, 22, "#474543",
     ))
-    parts.append(f'<line x1="72" y1="184" x2="{w - 72}" y2="184" stroke="#E0DDD8" stroke-width="2"/>')
+    parts.append(f'<line x1="72" y1="180" x2="{w - 72}" y2="180" stroke="#E0DDD8" stroke-width="2"/>')
 
-    # Six styles showcase
+    # 1. Six styles showcase
     styles = [
         ("Light 300", light, "British Columbia — Open, accessible public-service typography"),
         ("Light Italic 300", l_ital, "British Columbia — Open, accessible public-service typography"),
@@ -81,56 +82,72 @@ def main() -> None:
         ("Bold 700", bold, "British Columbia — Open, accessible public-service typography"),
         ("Bold Italic 700", b_ital, "British Columbia — Open, accessible public-service typography"),
     ]
-    y = 238
+    y = 232
     for label, font_path, sample in styles:
         parts.append(render_line_svg(reg, label, 72, y, 18, "#6C6A68"))
-        parts.append(render_line_svg(font_path, sample, 250, y, 28, "#2D2D2D"))
-        y += 52
+        parts.append(render_line_svg(font_path, sample, 250, y, 27, "#2D2D2D"))
+        y += 48
 
     parts.append(f'<line x1="72" y1="{y - 10}" x2="{w - 72}" y2="{y - 10}" stroke="#E0DDD8" stroke-width="2"/>')
 
-    # Indigenous languages of B.C. (HarfBuzz-shaped)
-    y += 38
-    parts.append(render_line_svg(bold, "INDIGENOUS LANGUAGES OF BRITISH COLUMBIA (HARFBUZZ-SHAPED)", 72, y, 16, "#003366"))
+    # 2. Indigenous languages of B.C. across all 6 styles (HarfBuzz-shaped)
+    y += 34
+    parts.append(render_line_svg(bold, "INDIGENOUS LANGUAGES OF BRITISH COLUMBIA — ALL 6 STYLES (HARFBUZZ-SHAPED)", 72, y, 16, "#003366"))
     y += 46
-    parts.append(render_line_svg(
-        reg,
-        "SENĆOŦEN  •  Sḵwx̱wú7mesh sníchim  •  hən̓q̓əmin̓əm̓  •  St̓át̓imcets",
-        72, y, 32, "#2D2D2D",
-    ))
-    y += 52
-    parts.append(render_line_svg(
-        reg,
-        "Nɬeʔkepmxcín  •  nuučaan̓uł  •  Haíɫzaqvḷa  •  X̱aad Kil  •  Gitsenimx̱",
-        72, y, 32, "#2D2D2D",
-    ))
-    y += 52
-    parts.append(render_line_svg(
-        reg,
-        "Dakelh (ᑕᗸᒡ)  •  Dane-ẕaa Ẕáágéʔ  •  Lək̓ʷəŋən  •  nēhiyawēwin",
-        72, y, 32, "#2D2D2D",
-    ))
+    indig_rows = [
+        ("Light 300", light, "SENĆOŦEN  •  Sḵwx̱wú7mesh sníchim  •  hən̓q̓əmin̓əm̓  •  St̓át̓imcets"),
+        ("Light Italic 300", l_ital, "Nɬeʔkepmxcín  •  nuučaan̓uł  •  Haíɫzaqvḷa  •  X̱aad Kil  •  Gitsenimx̱"),
+        ("Regular 400", reg, "SENĆOŦEN  •  Sḵwx̱wú7mesh sníchim  •  hən̓q̓əmin̓əm̓  •  St̓át̓imcets"),
+        ("Italic 400", ital, "Dakelh (ᑕᗸᒡ)  •  Dane-ẕaa Ẕáágéʔ  •  Lək̓ʷəŋən  •  nēhiyawēwin"),
+        ("Bold 700", bold, "Nɬeʔkepmxcín  •  nuučaan̓uł  •  Haíɫzaqvḷa  •  X̱aad Kil  •  Gitsenimx̱"),
+        ("Bold Italic 700", b_ital, "Dakelh (ᑕᗸᒡ)  •  Dane-ẕaa Ẕáágéʔ  •  Lək̓ʷəŋən  •  č̓ k̕w t̕s t̕ł K̕ T̕"),
+    ]
+    for label, font_path, sample in indig_rows:
+        parts.append(render_line_svg(reg, label, 72, y, 17, "#6C6A68"))
+        parts.append(render_line_svg(font_path, sample, 250, y, 28, "#2D2D2D"))
+        y += 50
 
-    # Syllabics + Latin/Greek/Cyrillic/Vietnamese
-    y += 56
-    parts.append(render_line_svg(bold, "UNIFIED CANADIAN ABORIGINAL SYLLABICS & MULTILINGUAL COVERAGE", 72, y, 16, "#003366"))
+    parts.append(f'<line x1="72" y1="{y - 8}" x2="{w - 72}" y2="{y - 8}" stroke="#E0DDD8" stroke-width="2"/>')
+
+    # 3. Unified Canadian Aboriginal Syllabics & weight-matched Nattilik Extended-A across styles
+    y += 34
+    parts.append(render_line_svg(bold, "UNIFIED CANADIAN ABORIGINAL SYLLABICS & NATTILIK EXTENDED-A (U+11AB0–11ABF)", 72, y, 16, "#003366"))
     y += 46
+    ucas_rows = [
+        ("Light 300", light, "ᐁ ᐃ ᐅ ᐊ ᐯ ᐱ ᐳ ᐸ ᑌ ᑎ ᑐ ᑕ  •  𑪰 𑪱 𑪲 𑪳 𑪴 𑪵 𑪶 𑪷 𑪸 𑪹 𑪺 𑪻 𑪼 𑪽 𑪾 𑪿"),
+        ("Light Italic 300", l_ital, "ᐊᐱᐢᒋᑲᐦᑲᐦᑳᑭᓴᐠ ᑳᐦᑭᑐᐘᐠ  •  𑪰 𑪱 𑪲 𑪳 𑪴 𑪵 𑪶 𑪷 𑪸 𑪹 𑪺 𑪻 𑪼 𑪽 𑪾 𑪿"),
+        ("Regular 400", reg, "ᐁ ᐃ ᐅ ᐊ ᐯ ᐱ ᐳ ᐸ ᑌ ᑎ ᑐ ᑕ  •  𑪰 𑪱 𑪲 𑪳 𑪴 𑪵 𑪶 𑪷 𑪸 𑪹 𑪺 𑪻 𑪼 𑪽 𑪾 𑪿"),
+        ("Italic 400", ital, "ᐊᐱᐢᒋᑲᐦᑲᐦᑳᑭᓴᐠ ᑳᐦᑭᑐᐘᐠ  •  𑪰 𑪱 𑪲 𑪳 𑪴 𑪵 𑪶 𑪷 𑪸 𑪹 𑪺 𑪻 𑪼 𑪽 𑪾 𑪿"),
+        ("Bold 700", bold, "ᐁ ᐃ ᐅ ᐊ ᐯ ᐱ ᐳ ᐸ ᑌ ᑎ ᑐ ᑕ  •  𑪰 𑪱 𑪲 𑪳 𑪴 𑪵 𑪶 𑪷 𑪸 𑪹 𑪺 𑪻 𑪼 𑪽 𑪾 𑪿"),
+        ("Bold Italic 700", b_ital, "ᐊᐱᐢᒋᑲᐦᑲᐦᑳᑭᓴᐠ ᑳᐦᑭᑐᐘᐠ  •  𑪰 𑪱 𑪲 𑪳 𑪴 𑪵 𑪶 𑪷 𑪸 𑪹 𑪺 𑪻 𑪼 𑪽 𑪾 𑪿"),
+    ]
+    for label, font_path, sample in ucas_rows:
+        parts.append(render_line_svg(reg, label, 72, y, 17, "#6C6A68"))
+        parts.append(render_line_svg(font_path, sample, 250, y, 26, "#2D2D2D"))
+        y += 48
+
+    parts.append(f'<line x1="72" y1="{y - 8}" x2="{w - 72}" y2="{y - 8}" stroke="#E0DDD8" stroke-width="2"/>')
+
+    # 4. Multilingual coverage (Latin, Vietnamese, Greek, restored Cyrillic across Regular & Bold)
+    y += 34
+    parts.append(render_line_svg(bold, "MULTILINGUAL COVERAGE — LATIN, VIETNAMESE, GREEK & RESTORED CYRILLIC", 72, y, 16, "#003366"))
+    y += 42
     parts.append(render_line_svg(
         reg,
-        "ᐁ ᐃ ᐅ ᐊ ᐯ ᐱ ᐳ ᐸ ᑌ ᑎ ᑐ ᑕ ᑫ ᑭ ᑯ ᑲ ᓀ ᓂ ᓄ ᓇ  •  ᐊᐱᐢᒋᑲᐦᑲᐦᑳᑭᓴᐠ ᑳᐦᑭᑐᐘᐠ",
-        72, y, 28, "#2D2D2D",
-    ))
-    y += 48
-    parts.append(render_line_svg(
-        reg,
-        "ABCDEFGHIJKLMNOPQRSTUVWXYZ  abcdefghijklmnopqrstuvwxyz  0123456789  ¿ɐɘ",
-        72, y, 24, "#474543",
+        "ABCDEFGHIJKLMNOPQRSTUVWXYZ  abcdefghijklmnopqrstuvwxyz  0123456789  10 − 4 = 6",
+        72, y, 23, "#474543",
     ))
     y += 40
     parts.append(render_line_svg(
         reg,
-        "Français (Éé Àà Çç Œœ)  •  Tiếng Việt (ế ề ể ễ ệ)  •  Ελληνικά (αβγδεζ)",
-        72, y, 24, "#474543",
+        "Français (Éé Àà Çç Œœ)  •  Tiếng Việt (ế ề ể ễ ệ)  •  Ελληνικά (αβγδεζ)  •  Кириллица (АБВГД)",
+        72, y, 23, "#2D2D2D",
+    ))
+    y += 40
+    parts.append(render_line_svg(
+        bold,
+        "Français (Éé Àà Çç Œœ)  •  Tiếng Việt (ế ề ể ễ ệ)  •  Ελληνικά (αβγδεζ)  •  Кириллица (АБВГД)",
+        72, y, 23, "#2D2D2D",
     ))
 
     parts.append("</svg>")
