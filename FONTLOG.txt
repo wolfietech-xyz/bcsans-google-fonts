@@ -17,6 +17,8 @@ December 2026
 - Restored 16 Nattilik UCAS Extended-A codepoints (U+11AB0-U+11ABF) across all 6 styles
   using weight-matched Noto Sans Canadian Aboriginal (wght=400/700, SIL OFL 1.1) while
   preserving all official BC Sans 2.0 metrics, composites, hinting, and name records
+- Added U+2212 MINUS SIGN and 4 Latin Extended-D glyphs (U+A7C4, U+A7C6, U+A7C7, U+A7C8)
+  from Google Fonts Noto Sans (wght=300/400/700, SIL OFL 1.1) across all 6 styles
 
 BC Sans Font Family Version 2.0
 Government of British Columbia

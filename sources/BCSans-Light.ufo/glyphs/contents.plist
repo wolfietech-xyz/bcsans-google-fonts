@@ -940,6 +940,8 @@
     <string>macrondieresis.glif</string>
     <key>macrongrave</key>
     <string>macrongrave.glif</string>
+    <key>minus</key>
+    <string>minus.glif</string>
     <key>minute</key>
     <string>minute.glif</string>
     <key>multiply</key>
@@ -7730,6 +7732,14 @@
     <string>uniA_7B_6.glif</string>
     <key>uniA7B7</key>
     <string>uniA_7B_7.glif</string>
+    <key>uniA7C4</key>
+    <string>uniA_7C_4.glif</string>
+    <key>uniA7C6</key>
+    <string>uniA_7C_6.glif</string>
+    <key>uniA7C7</key>
+    <string>uniA_7C_7.glif</string>
+    <key>uniA7C8</key>
+    <string>uniA_7C_8.glif</string>
     <key>uniA7F7</key>
     <string>uniA_7F_7.glif</string>
     <key>uniA7F8</key>

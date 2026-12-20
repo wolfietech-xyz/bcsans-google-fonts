@@ -4,6 +4,8 @@
   "require_equal_family_codepoints": true,
   "added_codepoints_rationale": {
     "Cyrillic (443 codepoints)": "Restored from exact parent Noto Sans v2.000 (v2017-09-19-phase3-second) in matching weights/italics to match official BCSans-Light (2g) and bcgov/inclusive-names-service bcsans_version2.csv",
-    "UCAS Extended-A / Nattilik (U+11AB0-U+11ABF)": "Restored across all six styles using weight-matched instances of Google's SIL OFL 1.1 NotoSansCanadianAboriginal (wght=300 matching official BCSans-Light 2g, wght=400 for Regular/Italic, wght=700 for Bold/BoldItalic)"
+    "UCAS Extended-A / Nattilik (U+11AB0-U+11ABF)": "Restored across all six styles using weight-matched instances of Google's SIL OFL 1.1 NotoSansCanadianAboriginal (wght=300 matching official BCSans-Light 2g, wght=400 for Regular/Italic, wght=700 for Bold/BoldItalic)",
+    "U+2212": "MINUS SIGN required for 100% GF_Latin_Core coverage (matched to plus width, stroke thickness, and optical center)",
+    "Latin Extended-D (U+A7C4, U+A7C6, U+A7C7, U+A7C8)": "Ported from Google Fonts SIL OFL 1.1 Noto Sans (instanced at wght=300/400/700) for case_mapping parity (U+A794/U+1D8E) and mor_Latn coverage"
   }
 }
