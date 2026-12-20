@@ -15,6 +15,12 @@
 > - **Direct Downloads:** [Print ZIP (`bcsansfont_print.zip`)](https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/policies-procedures-standards/web-content-development-guides/corporate-identity-assets/bcsansfont_print.zip) | [Web ZIP (`bcsansfont_web.zip`)](https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/policies-procedures-standards/web-content-development-guides/corporate-identity-assets/bcsansfont_web.zip)
 > - **Web Developers:** [`bcgov/bc-sans`](https://github.com/bcgov/bc-sans) / [`@bcgov/bc-sans` on npm](https://www.npmjs.com/package/@bcgov/bc-sans)
 
+> [!WARNING]
+> **Known Upstream BC Sans 2.0 Glyph Omissions (`2f` vs. `2g`):**
+> The official `gov.bc.ca` / `@bcgov/bc-sans` 2.0 release (and this strict 1:1 `main` reconstruction) has inconsistent style coverage: `Regular`, `Italic`, `Bold`, and `BoldItalic` (`2f`) are missing **459 codepoints** present in `Light` (`2g`) — **443 Cyrillic** codepoints and **16 Nattilik UCAS Extended-A** codepoints (`U+11AB0`–`U+11ABF`, with 1 missing in `LightItalic`) — and all six styles are missing **`U+2212` (`MINUS SIGN`, `−`)**, causing `.notdef` tofu boxes or serif fallback in Word and browsers.
+>
+> For BC Sans 2.0 sources & TTFs with these missing glyphs restored (preserving all official 2.0 vertical metrics, composites, hinting, and `name` tables), see the **[`bcsans-2.0-fixes`](https://github.com/wolfietech-xyz/bcsans-google-fonts/tree/bcsans-2.0-fixes)** branch (or [`google-fonts-compliance`](https://github.com/wolfietech-xyz/bcsans-google-fonts/tree/google-fonts-compliance) for the Google Fonts–compliant `v2.100` build).
+
 ## Provenance & Reference Artifacts
 
 All official BC Sans 2.0 binaries are preserved unchanged under `reference/` with verified SHA-256 checksums in [`reference/SHA256SUMS.txt`](reference/SHA256SUMS.txt):
