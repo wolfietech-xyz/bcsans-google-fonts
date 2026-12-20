@@ -9,16 +9,27 @@ BC Sans is a modified version of Noto Sans, developed by Google. Modifications h
 BC Sans (2.0) comes in six styles: light, light italic, regular, italic, bold, and bold italic.
 
 Version Log:
-BC Sans Font Family Version 2.0 (bcsans-2.0-fixes branch)
+BC Sans Font Family Version 2.101 (google-fonts-compliance branch)
+bcsans-google-fonts reconstructed source repository
+December 2026
+- Fixed 6-style U+0315 (COMBINING COMMA ABOVE RIGHT) shaping parity and ink collisions:
+  added precomposed Ḵ (U+1E34) / ḵ (U+1E35) and decomposed K+U+0331 / k+U+0331 to Kwak'wala
+  digraph rules, fixed the broken (0, 0) topright base anchor on barred lambda ƛ (U+019B),
+  and extended Regular's spacing U+0315 fallback (uni02BC_1, incl. bulbous glyph in Light)
+  across all 6 styles for non-digraph bases (0 collisions across 120/120 audited checks)
+
+BC Sans Font Family Version 2.100 (google-fonts-compliance branch)
 bcsans-google-fonts reconstructed source repository
 December 2026
 - Restored 443 Cyrillic codepoints from parent Noto Sans v2.000 (v2017-09-19-phase3-second)
-  into LightItalic, Regular, Italic, Bold, and BoldItalic to match BCSans-Light (2g)
-- Restored 16 Nattilik UCAS Extended-A codepoints (U+11AB0-U+11ABF) across all 6 styles
-  using weight-matched Noto Sans Canadian Aboriginal (wght=400/700, SIL OFL 1.1) while
-  preserving all official BC Sans 2.0 metrics, composites, hinting, and name records
-- Added U+2212 MINUS SIGN and 4 Latin Extended-D glyphs (U+A7C4, U+A7C6, U+A7C7, U+A7C8)
-  from Google Fonts Noto Sans (wght=300/400/700, SIL OFL 1.1) across all 6 styles
+  and aligned 16 Nattilik UCAS Extended-A codepoints (U+11AB0-U+11ABF) across all 6 styles
+  using weight-matched Noto Sans Canadian Aboriginal (wght=300/400/700, SIL OFL 1.1)
+- Added U+2212 MINUS SIGN, ported U+A7C4/U+A7C6/U+A7C7/U+A7C8 from Google Fonts Noto Sans,
+  fixed GDEF Mark classes (uni1ABE, uniA670-A672) and zero-width base glyphs
+  (uni2E3C, italic uniA720/uniA721), added GPOS top anchors (uniA7AE, Latin Ext-D, Cyrillic)
+- Set OS/2 USE_TYPO_METRICS (bit 7), expanded usWinAscent/usWinDescent to family bounds,
+  cleaned name-table line breaks/copyright/license format, decomposed transformed/nested
+  composites, and appended TrueType smart-dropout control to prep (see tests/intentional_diffs.json)
 
 BC Sans Font Family Version 2.0
 Government of British Columbia
@@ -37,4 +48,4 @@ D: Contributor
 
 N: Terrence Yellowquill-Hill (dba. WolfieTech)
 W: https://github.com/wolfietech-xyz/bcsans-google-fonts
-D: UFO 3 source reconstruction, regression testing, and 2g style-parity glyph fixes
+D: UFO 3 source reconstruction, regression testing, and Google Fonts remastering

@@ -8,11 +8,14 @@ New-Item -ItemType Directory -Force -Path "fonts" | Out-Null
 Get-ChildItem -Directory "sources\BCSans-*.ufo" | Sort-Object Name | ForEach-Object {
     $name = $_.Name -replace '\.ufo$', ''
     Write-Host "Building fonts\$name.ttf from $($_.FullName)..."
-    fontmake -u $_.FullName -o ttf --output-path "fonts\$name.ttf" --keep-overlaps --keep-direction
+    fontmake -u $_.FullName -o ttf --output-path "fonts\$name.ttf" --keep-overlaps --keep-direction --filter DecomposeTransformedComponentsFilter --filter FlattenComponentsFilter
     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 }
 
 python scripts/06_fix_composite_flags.py
+if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+python scripts/10_fix_smart_dropout.py
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 Write-Host "Done. Built modern Google Fonts TTFs:"

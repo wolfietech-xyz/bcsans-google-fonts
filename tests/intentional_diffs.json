@@ -1,13 +1,30 @@
 {
-  "description": "Audited parity & U+0315 shaping fixes on bcsans-2.0-fixes off official BC Sans 2.0 (main). All official BC Sans 2.0 vertical metrics, OS/2 flags, name records, existing outlines, composites, hinting bytecode, and non-U+0315 B.C. Indigenous HarfBuzz shaping remain 1:1 identical to reference/print/.",
+  "description": "Audited, intentional deviations from the frozen official BC Sans 2.0 reference binaries (reference/print/) introduced on the google-fonts-compliance branch to satisfy Google Fonts Fontspector checks while preserving all B.C. provincial Indigenous-language invariants.",
   "allow_added_codepoints": true,
   "require_equal_family_codepoints": true,
   "allow_u0315_shaping_fixes": true,
+  "allow_decomposed_transformed_and_nested_composites": true,
+  "allow_modified_prep_smart_dropout": true,
+  "allow_use_typo_metrics_bit7": true,
+  "allow_win_metrics_expansion": true,
+  "modified_name_ids": [0, 5, 9, 10, 13],
+  "modified_glyphs": {
+    "*": {
+      "uni1ABE": "Added to GDEF Mark class (Unicode General Category Me) to fix fontspector base_has_width",
+      "uniA670": "Added to GDEF Mark class (Unicode General Category Me) to fix fontspector base_has_width",
+      "uniA671": "Added to GDEF Mark class (Unicode General Category Me) to fix fontspector base_has_width",
+      "uniA672": "Added to GDEF Mark class (Unicode General Category Me) to fix fontspector base_has_width",
+      "uni2E3C": "Assigned non-zero advance width (260) and centered outline to fix fontspector base_has_width",
+      "uniA720": "Assigned non-zero advance width (438) on Italic styles matching upright styles to fix base_has_width",
+      "uniA721": "Assigned non-zero advance width (438) on Italic styles matching upright styles to fix base_has_width",
+      "uniA7AE": "Added GPOS top mark-attachment anchor to fix fontspector googlefonts/glyphsets/shape_languages (kzc_Latn U+A7AE + U+0303)"
+    }
+  },
   "added_codepoints_rationale": {
-    "Cyrillic (443 codepoints)": "Restored from exact parent Noto Sans v2.000 (v2017-09-19-phase3-second) in matching weights/italics to match official BCSans-Light (2g) and bcgov/inclusive-names-service bcsans_version2.csv",
-    "UCAS Extended-A / Nattilik (U+11AB0-U+11ABF)": "Restored across all six styles using weight-matched instances of Google's SIL OFL 1.1 NotoSansCanadianAboriginal (wght=300 matching official BCSans-Light 2g, wght=400 for Regular/Italic, wght=700 for Bold/BoldItalic)",
-    "U+2212": "MINUS SIGN required for 100% GF_Latin_Core coverage (matched to plus width, stroke thickness, and optical center)",
-    "Latin Extended-D (U+A7C4, U+A7C6, U+A7C7, U+A7C8)": "Ported from Google Fonts SIL OFL 1.1 Noto Sans (instanced at wght=300/400/700) for case_mapping parity (U+A794/U+1D8E) and mor_Latn coverage"
+    "U+2212": "MINUS SIGN required by googlefonts/glyph_coverage (matched to plus stroke weight & optical center)",
+    "Cyrillic (443 codepoints)": "Restored from exact parent Noto Sans v2.000 (v2017-09-19-phase3-second) in matching weights/italics to align Regular, Italic, Bold, BoldItalic, and LightItalic with BCSans-Light (fixes googlefonts/family/equal_codepoint_coverage), with GPOS top anchors on 12 Cyrillic vowels/bases",
+    "UCAS Extended-A (U+11AB0-U+11ABF)": "Aligned across all six styles using weight-matched instances of Google's SIL OFL 1.1 NotoSansCanadianAboriginal (wght=300 matching official BCSans-Light, wght=400 for Regular/Italic, wght=700 for Bold/BoldItalic; fixes googlefonts/family/equal_codepoint_coverage without dropping any official BC Sans 2.0 codepoints)",
+    "Latin Extended-D (U+A7C4, U+A7C6, U+A7C7, U+A7C8)": "Ported from latest Google Fonts Noto Sans (instanced at wght=300/400/700, SIL OFL 1.1) to fix mor_Latn shaping and case_mapping for U+A794/U+1D8E, alongside GPOS top anchors on uniA78D/uniA7B6/uniA7B7"
   },
   "u0315_shaping_fixes_rationale": {
     "Kwakwala_digraphs": "Added precomposed Ḵ (U+1E34) / ḵ (U+1E35) and decomposed K+U+0331 / k+U+0331 to the capital [T K] and lowercase k̕w rules across all 6 styles, matching K/k anchors and eliminating Ḵ̕w/Ḵ̕W ink collisions",

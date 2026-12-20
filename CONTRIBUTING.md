@@ -39,13 +39,8 @@ Even when glyphs or tables are intentionally improved on a compliance branch or 
 3. **Stable vertical metrics & family architecture:** `unitsPerEm` (`1000`), `hhea` / `OS/2` vertical metrics, and weight classes (`300`, `400`, `700`) must remain consistent across all six styles unless explicitly documented and justified.
 4. **Apple CoreText & Windows hinting safety:** Keep `UNSCALED_COMPONENT_OFFSET` (`0x1000`) on transformed composites (on faithful builds) or cleanly decompose transformed composites + re-autohint via `gftools-builder` / `ttfautohint` (on Google Fonts compliance builds).
 
-### 2.2 Explicit Intentional-Diff Allowlist (`tests/intentional_diffs.json`) — *Not Yet Implemented*
+### 2.2 Explicit Intentional-Diff Allowlist (`tests/intentional_diffs.json`)
 
-> [!NOTE]
-> **Status: Planned / Not yet implemented.**
-
-Currently, [`tests/test_regression.py`](tests/test_regression.py) runs in **strict 1:1 parity mode** against `reference/print/*.ttf` (every glyph outline, composite flag, hinting bytecode, metric, `name` record, and HarfBuzz output must match official BC Sans 2.0 with zero diffs).
-
-Before landing intentional glyph, outline, or metadata changes on a compliance branch or fork, the test suite should be extended with a reviewed manifest (`tests/intentional_diffs.json`) so that:
+On `main`, `tests/test_regression.py` runs in strict 1:1 parity mode (no allowlist). On compliance branches or forks (such as `google-fonts-compliance`), [`tests/intentional_diffs.json`](tests/intentional_diffs.json) declares every intentional deviation from `reference/print/*.ttf`:
 - **Unlisted glyphs and tables** remain strictly verified 1:1 against the frozen BC Sans 2.0 provincial baseline (preventing accidental collateral damage).
 - **Intentionally modified glyphs, added codepoints, or updated `name` IDs** are explicitly declared with a human-readable rationale, providing a machine-verified audit trail for both Google Fonts reviewers and B.C. Government maintainers.

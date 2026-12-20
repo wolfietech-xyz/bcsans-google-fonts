@@ -1,68 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni2E3C" format="2">
+  <advance width="260"/>
   <unicode hex="2E3C"/>
   <outline>
     <contour>
-      <point x="86" y="-99" type="line"/>
-      <point x="35" y="-151" type="line"/>
-      <point x="87" y="-202" type="line"/>
-      <point x="51" y="-238" type="line"/>
-      <point x="-1" y="-187" type="line"/>
-      <point x="-53" y="-239" type="line"/>
-      <point x="-88" y="-205" type="line"/>
-      <point x="-35" y="-152" type="line"/>
-      <point x="-86" y="-101" type="line"/>
-      <point x="-50" y="-65" type="line"/>
-      <point x="0" y="-116" type="line"/>
-      <point x="51" y="-65" type="line"/>
+      <point x="216" y="-99" type="line"/>
+      <point x="165" y="-151" type="line"/>
+      <point x="217" y="-202" type="line"/>
+      <point x="181" y="-238" type="line"/>
+      <point x="129" y="-187" type="line"/>
+      <point x="77" y="-239" type="line"/>
+      <point x="42" y="-205" type="line"/>
+      <point x="95" y="-152" type="line"/>
+      <point x="44" y="-101" type="line"/>
+      <point x="80" y="-65" type="line"/>
+      <point x="130" y="-116" type="line"/>
+      <point x="181" y="-65" type="line"/>
     </contour>
   </outline>
-  <lib>
-    <dict>
-      <key>public.truetype.instructions</key>
-      <dict>
-        <key>assembly</key>
-        <string>
-PUSHW[ ]	/* 1 value pushed */
-0
-CALL[ ]	/* CallFunction */
-SVTCA[0]	/* SetFPVectorToAxis */
-PUSHW[ ]	/* 1 value pushed */
-0
-RCVT[ ]	/* ReadCVT */
-IF[ ]	/* If */
-  PUSHW[ ]	/* 1 value pushed */
-  3
-  MDAP[1]	/* MoveDirectAbsPt */
-ELSE[ ]	/* Else */
-  PUSHW[ ]	/* 2 values pushed */
-  3 8
-  MIAP[0]	/* MoveIndirectAbsPt */
-EIF[ ]	/* EndIf */
-PUSHW[ ]	/* 1 value pushed */
-0
-RCVT[ ]	/* ReadCVT */
-IF[ ]	/* If */
-  PUSHW[ ]	/* 1 value pushed */
-  5
-  MDAP[1]	/* MoveDirectAbsPt */
-ELSE[ ]	/* Else */
-  PUSHW[ ]	/* 2 values pushed */
-  5 8
-  MIAP[0]	/* MoveIndirectAbsPt */
-EIF[ ]	/* EndIf */
-SVTCA[1]	/* SetFPVectorToAxis */
-PUSHW[ ]	/* 3 values pushed */
-2 6 3
-CALL[ ]	/* CallFunction */
-IUP[0]	/* InterpolateUntPts */
-IUP[1]	/* InterpolateUntPts */
-</string>
-        <key>formatVersion</key>
-        <string>1</string>
-        <key>id</key>
-        <string>w0l86-99l35-151l87-202l51-238l-1-187l-53-239l-88-205l-35-152l-86-101l-50-65l0-116l51-65|</string>
-      </dict>
-    </dict>
-  </lib>
 </glyph>

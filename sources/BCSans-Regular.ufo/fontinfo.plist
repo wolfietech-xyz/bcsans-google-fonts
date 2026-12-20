@@ -7,8 +7,7 @@
     <key>capHeight</key>
     <integer>714</integer>
     <key>copyright</key>
-    <string>Copyright 2015 Google Inc. All Rights Reserved.
-Copyright Province of B.C. 2019. All Rights Reserved.</string>
+    <string>Copyright 2023 The BC Sans Project Authors (https://github.com/wolfietech-xyz/bcsans-google-fonts)</string>
     <key>descender</key>
     <integer>-293</integer>
     <key>familyName</key>
@@ -53,15 +52,13 @@ Copyright Province of B.C. 2019. All Rights Reserved.</string>
     <key>openTypeHheaLineGap</key>
     <integer>0</integer>
     <key>openTypeNameDescription</key>
-    <string>Designed by Monotype design team.
-Modified by the Province of B.C.</string>
+    <string>Derived from Google Noto Sans; modified by the Province of British Columbia, FirstVoices, and Chris Harvey to support Indigenous languages of British Columbia.</string>
     <key>openTypeNameDesigner</key>
-    <string>Monotype Design Team
-Province of B.C.</string>
+    <string>Monotype Design Team; Province of B.C.; FirstVoices; Chris Harvey</string>
     <key>openTypeNameDesignerURL</key>
     <string>http://www.monotype.com/studio</string>
     <key>openTypeNameLicense</key>
-    <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.</string>
+    <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
     <key>openTypeNameLicenseURL</key>
     <string>http://scripts.sil.org/OFL</string>
     <key>openTypeNameManufacturer</key>
@@ -80,8 +77,7 @@ Province of B.C.</string>
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>Copyright 2015 Google Inc. All Rights Reserved.
-Copyright Province of B.C. 2019. All Rights Reserved.</string>
+        <string>Copyright 2023 The BC Sans Project Authors (https://github.com/wolfietech-xyz/bcsans-google-fonts)</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -177,7 +173,7 @@ Copyright Province of B.C. 2019. All Rights Reserved.</string>
         <key>platformID</key>
         <integer>1</integer>
         <key>string</key>
-        <string>Version 2.000;GOOG;noto-source:20170915:90ef993387c0</string>
+        <string>Version 2.101;bcsans-google-fonts</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -189,7 +185,7 @@ Copyright Province of B.C. 2019. All Rights Reserved.</string>
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>Version 2.000;GOOG;noto-source:20170915:90ef993387c0</string>
+        <string>Version 2.101;bcsans-google-fonts</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -249,8 +245,7 @@ Copyright Province of B.C. 2019. All Rights Reserved.</string>
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>Monotype Design Team
-Province of B.C.</string>
+        <string>Monotype Design Team; Province of B.C.; FirstVoices; Chris Harvey</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -262,8 +257,7 @@ Province of B.C.</string>
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>Designed by Monotype design team.
-Modified by the Province of B.C.</string>
+        <string>Derived from Google Noto Sans; modified by the Province of British Columbia, FirstVoices, and Chris Harvey to support Indigenous languages of British Columbia.</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -299,7 +293,7 @@ Modified by the Province of B.C.</string>
         <key>platformID</key>
         <integer>3</integer>
         <key>string</key>
-        <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.</string>
+        <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
       </dict>
       <dict>
         <key>encodingID</key>
@@ -317,7 +311,7 @@ Modified by the Province of B.C.</string>
     <key>openTypeNameUniqueID</key>
     <string>Version 2.000;GOOG;noto-source:20170915:90ef993387c0;GOOG;BCSans-Regular;2016;FL801</string>
     <key>openTypeNameVersion</key>
-    <string>Version 2.000;GOOG;noto-source:20170915:90ef993387c0</string>
+    <string>Version 2.101;bcsans-google-fonts</string>
     <key>openTypeOS2CodePageRanges</key>
     <array>
       <integer>0</integer>
@@ -343,7 +337,9 @@ Modified by the Province of B.C.</string>
       <integer>0</integer>
     </array>
     <key>openTypeOS2Selection</key>
-    <array/>
+    <array>
+      <integer>7</integer>
+    </array>
     <key>openTypeOS2StrikeoutPosition</key>
     <integer>322</integer>
     <key>openTypeOS2StrikeoutSize</key>
@@ -404,9 +400,9 @@ Modified by the Province of B.C.</string>
     <key>openTypeOS2WidthClass</key>
     <integer>5</integer>
     <key>openTypeOS2WinAscent</key>
-    <integer>1069</integer>
+    <integer>1084</integer>
     <key>openTypeOS2WinDescent</key>
-    <integer>293</integer>
+    <integer>389</integer>
     <key>postscriptFontName</key>
     <string>BCSans-Regular</string>
     <key>postscriptIsFixedPitch</key>
@@ -428,7 +424,7 @@ Modified by the Province of B.C.</string>
     <key>versionMajor</key>
     <integer>2</integer>
     <key>versionMinor</key>
-    <integer>0</integer>
+    <integer>101</integer>
     <key>xHeight</key>
     <integer>536</integer>
   </dict>
