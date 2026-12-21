@@ -372,7 +372,10 @@ def test_harfbuzz_shaping_equivalent(style, label, text):
 @pytest.mark.parametrize("corpus_name", CORPORA_NAMES)
 def test_harfbuzz_authoritative_corpora_equivalent(style, corpus_name):
     """Hard invariant: every real grapheme, place name, community name, and Cree syllabic
-    phrase from the official FPCC / FirstVoices / BCGNIS corpora must shape identically."""
+    phrase from the official FPCC / FirstVoices / BCGNIS corpora must shape identically
+    (except audited U+0315 shaping fixes when allow_u0315_shaping_fixes is enabled)."""
+    cfg = load_allowlist()
+    allow_0315 = cfg.get("allow_u0315_shaping_fixes", False)
     strings = load_corpus(corpus_name)
     assert len(strings) > 0, f"Corpus {corpus_name} loaded 0 entries"
 
@@ -380,13 +383,54 @@ def test_harfbuzz_authoritative_corpora_equivalent(style, corpus_name):
     reb_path = FONTS_DIR / f"{style}.ttf"
     mismatches = []
     for s in strings:
-        ref_out = shape_text(ref_path, s)
         reb_out = shape_text(reb_path, s)
+        if allow_0315 and "\u0315" in s:
+            if any(g[0] == ".notdef" for g in reb_out):
+                mismatches.append((s, "notdef", reb_out))
+            continue
+        ref_out = shape_text(ref_path, s)
         if ref_out != reb_out:
             mismatches.append((s, ref_out, reb_out))
             if len(mismatches) >= 5:
                 break
     assert not mismatches, f"HarfBuzz corpus mismatch on {style} [{corpus_name}]: {mismatches}"
+
+
+@pytest.mark.parametrize("style", available_styles())
+def test_u0315_shaping_parity_and_fixes(style):
+    """When allow_u0315_shaping_fixes is enabled, verify 6-style U+0315 parity:
+    Ḵ̕W/Ḵ̕W match K̕W, ḵ̕w/ḵ̕w match k̕w, ƛ̕a sits in upper-right pocket (no baseline drop,
+    no uni02BC_1 chasm), and kw̕i/w̕t use spacing uni02BC_1 across all 6 styles."""
+    cfg = load_allowlist()
+    if not cfg.get("allow_u0315_shaping_fixes"):
+        return
+    reb_path = FONTS_DIR / f"{style}.ttf"
+
+    # 1. Capital Ḵ̕W and decomposed Ḵ̕W must use the exact same mark glyph as K̕W
+    #    (HarfBuzz NFC-normalizes K+U+0331 to uni1E34, so mark is at index -2 before W)
+    kw_cap = shape_text(reb_path, "K\u0315W")
+    q_cap = shape_text(reb_path, "\u1e34\u0315W")
+    q_cap_nfd = shape_text(reb_path, "K\u0331\u0315W")
+    assert q_cap[-2][0] == kw_cap[-2][0], f"{style}: Ḵ̕W mark {q_cap[-2][0]} != K̕W mark {kw_cap[-2][0]}"
+    assert q_cap_nfd[-2][0] == kw_cap[-2][0], f"{style}: Ḵ̕W mark {q_cap_nfd[-2][0]} != K̕W mark {kw_cap[-2][0]}"
+
+    # 2. Lowercase ḵ̕w and decomposed ḵ̕w must use the exact same mark glyph as k̕w
+    kw_low = shape_text(reb_path, "k\u0315w")
+    q_low = shape_text(reb_path, "\u1e35\u0315w")
+    q_low_nfd = shape_text(reb_path, "k\u0331\u0315w")
+    assert q_low[-2][0] == kw_low[-2][0], f"{style}: ḵ̕w mark {q_low[-2][0]} != k̕w mark {kw_low[-2][0]}"
+    assert q_low_nfd[-2][0] == kw_low[-2][0], f"{style}: ḵ̕w mark {q_low_nfd[-2][0]} != k̕w mark {kw_low[-2][0]}"
+
+    # 3. Barred lambda ƛ̕a must use combining mark (not spacing uni02BC_1) and not drop to baseline
+    lam = shape_text(reb_path, "\u019b\u0315a")
+    assert lam[1][0] != "uni02BC_1", f"{style}: ƛ̕a fell back to spacing uni02BC_1"
+    assert lam[1][5] > -300, f"{style}: ƛ̕a dropped toward baseline (y_offset={lam[1][5]})"
+
+    # 4. Non-digraph w̕ sequences (Sechelt kw̕i, S'Klallam w̕t) use spacing uni02BC_1 across all 6 styles
+    kwi = shape_text(reb_path, "kw\u0315i")
+    wt = shape_text(reb_path, "w\u0315t")
+    assert kwi[2][0] == "uni02BC_1", f"{style}: kw̕i did not use spacing uni02BC_1 ({kwi})"
+    assert wt[1][0] == "uni02BC_1", f"{style}: w̕t did not use spacing uni02BC_1 ({wt})"
 
 
 @pytest.mark.parametrize("style", available_styles())

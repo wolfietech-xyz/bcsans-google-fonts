@@ -94,6 +94,10 @@ lookup GSUB_L42 {
   sub uni0313 by uni0313_1;
   sub uni0315 by uni0315_2;
 } GSUB_L42;
+
+lookup GSUB_L42_low {
+  sub uni0315 by uni0315_1;
+} GSUB_L42_low;
 lookup GSUB_L0 {
   sub uni03D0 by uni03D0.alt;
 } GSUB_L0;
@@ -106,14 +110,21 @@ lookup GSUB_L12 {
 } GSUB_L12;
 lookup GSUB_L13 {
   sub [T] [uni0315]' lookup GSUB_L42;
-  sub [K] [uni0315]' lookup GSUB_L42;
+  sub [K uni1E34] [uni0315]' lookup GSUB_L42;
+  sub [K] [uni0331] [uni0315]' lookup GSUB_L42;
   sub [ccaron] [uni0313]' lookup GSUB_L42;
   sub [Ccaron] [uni0313]' lookup GSUB_L42;
   sub [uni030C] [uni0313]' lookup GSUB_L42;
+  sub [t] [uni0315]' lookup GSUB_L42_low [lslash];
+  sub [t] [uni0315]' lookup GSUB_L42_low [l];
+  sub [t] [uni0315]' lookup GSUB_L42_low [s];
+  sub [k uni1E35] [uni0315]' lookup GSUB_L42_low [w];
+  sub [k] [uni0331] [uni0315]' lookup GSUB_L42_low [w];
+  sub [uni019B] [uni0315]' lookup GSUB_L42_low;
 } GSUB_L13;
 lookup GSUB_L14 {
   sub uni02BC by uni02BC_1;
-  sub uni0315 by uni0315_1;
+  sub uni0315 by uni02BC_1;
 } GSUB_L14;
 lookup GSUB_L15 {
   sub [D] [uni0332]' lookup GSUB_L10 [Z];
@@ -1905,7 +1916,7 @@ lookup GPOS_L0 {
   pos base uni0198 <anchor 310 714> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 310 0> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni0199 <anchor 267 765> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 267 0> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni019A <anchor 129 760> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 129 0> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
-  pos base uni019B <anchor 271 766> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 271 0> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
+  pos base uni019B <anchor 271 766> mark @MC_L0_0_0 <anchor 455 670> mark @MC_L0_0_1 <anchor 271 0> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni019C <anchor 515 714> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 515 0> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni019D <anchor 380 714> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 380 -240> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni019E <anchor 326 536> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 309 -240> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;

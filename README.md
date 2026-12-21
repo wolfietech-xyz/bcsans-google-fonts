@@ -15,6 +15,21 @@
 > - **Direct Downloads:** [Print ZIP (`bcsansfont_print.zip`)](https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/policies-procedures-standards/web-content-development-guides/corporate-identity-assets/bcsansfont_print.zip) | [Web ZIP (`bcsansfont_web.zip`)](https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/services-policies-for-government/policies-procedures-standards/web-content-development-guides/corporate-identity-assets/bcsansfont_web.zip)
 > - **Web Developers:** [`bcgov/bc-sans`](https://github.com/bcgov/bc-sans) / [`@bcgov/bc-sans` on npm](https://www.npmjs.com/package/@bcgov/bc-sans)
 
+## Verified Fixes on `bcsans-2.0-fixes`
+
+While preserving official BC Sans 2.0's vertical metrics, `OS/2` flags, `name` tables, existing outlines, composites, and TrueType hinting bytecode, this branch fixes two upstream BC Sans 2.0 defects across all six styles:
+
+1. **6-Style Glyph Coverage Parity (`2f` / `2g` mismatch + `U+2212`):** Restores the 443 parent Noto Sans v2.000 Cyrillic codepoints and 16 weight-matched Nattilik UCAS Extended-A codepoints (`U+11AB0`–`U+11ABF`) present in official `BCSans-Light` (`2g`) across all 6 styles, plus `U+2212` (`MINUS SIGN`) and 4 Noto Sans Latin Extended-D counterparts (`3,524` identical codepoints in every style):
+
+   ![BC Sans Style Parity Proof](documentation/style-parity-proof.png)
+
+2. **6-Style `U+0315` (Combining Comma Above Right) Shaping Parity & Collision Fixes:**
+   - **Kwak̕wala `ḵ̕w` / `Ḵ̕w` / `Ḵ̕W` (and decomposed `ḵ̕w` / `Ḵ̕W`):** Adds `Ḵ` (`U+1E34`) and `ḵ` (`U+1E35`) to the capital `[T K]` and lowercase `k̕w` contextual rules (matching `K`/`k` anchors & kerning), eliminating heavy ink collisions on `Ḵ̕w`/`Ḵ̕W` across 5 styles and the wide spacing fallback in Regular.
+   - **Nuu-chah-nulth / Wakashan barred lambda `ƛ̕` (`U+019B` + `U+0315`):** Replaces the broken `(0, 0)` base anchor on `uni019B` across all 6 styles so `ƛ̕a` tucks cleanly into `ƛ`'s built-in 157-unit upper-right pocket (`0` collisions, fixing both the baseline drop in 5 styles and the excessive spacing gap in Regular).
+   - **Sechelt / S'Klallam / non-digraph `U+0315` (`kw̕i`, `w̕t`, etc.):** Extends Regular's intentional spacing fallback (`uni02BC_1`, adding a matching bulbous `uni02BC_1` to `Light`) across all 6 styles so following letters (`a`, `i`, `l`, `t`) never collide (`0` collisions across 120/120 audited `U+0315` test checks).
+
+   ![BC Sans U+0315 Shaping Proof](documentation/u0315-shaping-proof.png)
+
 ## Provenance & Reference Artifacts
 
 All official BC Sans 2.0 binaries are preserved unchanged under `reference/` with verified SHA-256 checksums in [`reference/SHA256SUMS.txt`](reference/SHA256SUMS.txt):

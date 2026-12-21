@@ -82,6 +82,10 @@ lookup GSUB_L36 {
   sub uni0313 by uni0313_2;
   sub uni0315 by uni0315_21;
 } GSUB_L36;
+
+lookup GSUB_L36_low {
+  sub uni0315 by uni0315_22;
+} GSUB_L36_low;
 lookup GSUB_L0 {
   sub uni03D0 by uni03D0.alt;
 } GSUB_L0;
@@ -97,15 +101,21 @@ lookup GSUB_L10 {
 } GSUB_L10;
 lookup GSUB_L11 {
   sub [T] [uni0315]' lookup GSUB_L36;
-  sub [T] [uni0315]' lookup GSUB_L36;
-  sub [K] [uni0315]' lookup GSUB_L36;
+  sub [K uni1E34] [uni0315]' lookup GSUB_L36;
+  sub [K] [uni0331] [uni0315]' lookup GSUB_L36;
   sub [ccaron] [uni0313]' lookup GSUB_L36;
   sub [Ccaron] [uni0313]' lookup GSUB_L36;
   sub [uni030C] [uni0313]' lookup GSUB_L36;
+  sub [t] [uni0315]' lookup GSUB_L36_low [lslash];
+  sub [t] [uni0315]' lookup GSUB_L36_low [l];
+  sub [t] [uni0315]' lookup GSUB_L36_low [s];
+  sub [k uni1E35] [uni0315]' lookup GSUB_L36_low [w];
+  sub [k] [uni0331] [uni0315]' lookup GSUB_L36_low [w];
+  sub [uni019B] [uni0315]' lookup GSUB_L36_low;
 } GSUB_L11;
 lookup GSUB_L12 {
   sub uni02BC by uni02BC_1;
-  sub uni0315 by uni0315_22;
+  sub uni0315 by uni02BC_1;
 } GSUB_L12;
 lookup GSUB_L13 {
   sub A uni0328 by Aogonek;
@@ -1798,7 +1808,7 @@ lookup GPOS_L0 {
   pos base uni0198 <anchor 372 714> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 220 0> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni0199 <anchor 340 768> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 178 0> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni019A <anchor 224 760> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 62 0> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
-  pos base uni019B <anchor 344 766> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 180 0> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
+  pos base uni019B <anchor 344 766> mark @MC_L0_0_0 <anchor 486 668> mark @MC_L0_0_1 <anchor 180 0> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni019C <anchor 564 714> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 412 0> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni019D <anchor 441 714> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 244 -210> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni019E <anchor 342 532> mark @MC_L0_0_0 <anchor 0 0> mark @MC_L0_0_1 <anchor 102 -240> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
@@ -2383,7 +2393,7 @@ lookup GPOS_L0 {
   pos base uni1E31 <anchor 328 994> mark @MC_L0_0_0 <anchor 552 760> mark @MC_L0_0_1 <anchor 192 0> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni1E32 <anchor 385 714> mark @MC_L0_0_0 <anchor 628 714> mark @MC_L0_0_1 <anchor 200 -153> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni1E33 <anchor 278 760> mark @MC_L0_0_0 <anchor 552 760> mark @MC_L0_0_1 <anchor 160 -153> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
-  pos base uni1E34 <anchor 385 714> mark @MC_L0_0_0 <anchor 628 714> mark @MC_L0_0_1 <anchor 204 -136> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
+  pos base uni1E34 <anchor 385 714> mark @MC_L0_0_0 <anchor 599 714> mark @MC_L0_0_1 <anchor 204 -136> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni1E35 <anchor 278 760> mark @MC_L0_0_0 <anchor 552 760> mark @MC_L0_0_1 <anchor 166 -125> mark @MC_L0_0_2 <anchor 0 0> mark @MC_L0_0_3;
   pos base uni1E36 <anchor 297 714> mark @MC_L0_0_0 <anchor 468 714> mark @MC_L0_0_1 <anchor 174 -153> mark @MC_L0_0_2 <anchor 272 357> mark @MC_L0_0_3;
   pos base uni1E37 <anchor 220 760> mark @MC_L0_0_0 <anchor 295 760> mark @MC_L0_0_1 <anchor 28 -153> mark @MC_L0_0_2 <anchor 145 266> mark @MC_L0_0_3;

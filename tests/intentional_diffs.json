@@ -1,11 +1,17 @@
 {
-  "description": "Audited glyph-only parity fixes on bcsans-2.0-fixes off official BC Sans 2.0 (main). All official BC Sans 2.0 vertical metrics, OS/2 flags, name records, existing outlines, composites, hinting bytecode, and B.C. Indigenous HarfBuzz shaping remain 1:1 identical to reference/print/.",
+  "description": "Audited parity & U+0315 shaping fixes on bcsans-2.0-fixes off official BC Sans 2.0 (main). All official BC Sans 2.0 vertical metrics, OS/2 flags, name records, existing outlines, composites, hinting bytecode, and non-U+0315 B.C. Indigenous HarfBuzz shaping remain 1:1 identical to reference/print/.",
   "allow_added_codepoints": true,
   "require_equal_family_codepoints": true,
+  "allow_u0315_shaping_fixes": true,
   "added_codepoints_rationale": {
     "Cyrillic (443 codepoints)": "Restored from exact parent Noto Sans v2.000 (v2017-09-19-phase3-second) in matching weights/italics to match official BCSans-Light (2g) and bcgov/inclusive-names-service bcsans_version2.csv",
     "UCAS Extended-A / Nattilik (U+11AB0-U+11ABF)": "Restored across all six styles using weight-matched instances of Google's SIL OFL 1.1 NotoSansCanadianAboriginal (wght=300 matching official BCSans-Light 2g, wght=400 for Regular/Italic, wght=700 for Bold/BoldItalic)",
     "U+2212": "MINUS SIGN required for 100% GF_Latin_Core coverage (matched to plus width, stroke thickness, and optical center)",
     "Latin Extended-D (U+A7C4, U+A7C6, U+A7C7, U+A7C8)": "Ported from Google Fonts SIL OFL 1.1 Noto Sans (instanced at wght=300/400/700) for case_mapping parity (U+A794/U+1D8E) and mor_Latn coverage"
+  },
+  "u0315_shaping_fixes_rationale": {
+    "Kwakwala_digraphs": "Added precomposed Ḵ (U+1E34) / ḵ (U+1E35) and decomposed K+U+0331 / k+U+0331 to the capital [T K] and lowercase k̕w rules across all 6 styles, matching K/k anchors and eliminating Ḵ̕w/Ḵ̕W ink collisions",
+    "barred_lambda_anchor": "Replaced broken (0, 0) topright base anchor on ƛ (U+019B) across all 6 styles with upper-right pocket placement (0 collisions, no baseline drop, no 177u chasm)",
+    "spacing_fallback_parity": "Extended Regular's intentional spacing U+0315 fallback (uni02BC_1, incl. bulbous uni02BC_1 in Light) across all 6 styles for non-digraph bases (e.g. Sechelt kw̕i, S'Klallam w̕t), eliminating 4-7 ink collisions per style"
   }
 }
